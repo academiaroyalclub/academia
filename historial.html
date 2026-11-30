@@ -199,6 +199,7 @@
       <nav class="topbar-nav" aria-label="Navegación de la Liga">
         <a class="nav-btn primary" href="cronograma.html">Posiciones y Cronograma</a>
         <a class="nav-btn current" href="historial.html" aria-current="page">Historial</a>
+        <a class="nav-btn" href="playoffs.html">Playoffs</a>
         <a class="nav-btn" href="index.html">← Inicio</a>
       </nav>
     </div>
@@ -264,12 +265,13 @@
     <footer class="footer">
       © 2026 Royal Star’s Club ·
       <a href="cronograma.html">Ver Posiciones y Cronograma</a> ·
+      <a href="playoffs.html">Playoffs y Cuadros</a> ·
       <a href="liga.html">Reglamento de la Liga</a> ·
       <a href="index.html">Volver al sitio principal</a>
     </footer>
   </main>
 
-  <script src="data/historial.js"></script>
+  <script src="data/historial.js?v=20261130"></script>
   <script>
     (() => {
       'use strict';
@@ -451,7 +453,7 @@
         }
 
         const cards = [...summary.values()]
-          .sort((a, b) => b.pts - a.pts || (b.sf - b.sc) - (a.sf - a.sc) || (b.gf - b.gc) - (a.gf - a.gc))
+          .sort((a, b) => b.pts - a.pts || (b.sf - b.sc) - (a.sf - a.sc) || (b.gf - b.gc) - (a.gf - a.gc) || b.gf - a.gf)
           .map(r => `
             <div class="player-pill">
               <div>
@@ -478,8 +480,9 @@
         const wMoved = p.ganador.enTabla && (p.ganador.categoriaActual !== p.categoriaJugada || (p.zonaJugada !== 'Inter-zona' && p.ganador.zonaActual !== p.zonaJugada));
         const lMoved = p.perdedor.enTabla && (p.perdedor.categoriaActual !== p.categoriaJugada || (p.zonaJugada !== 'Inter-zona' && p.perdedor.zonaActual !== p.zonaJugada));
 
-        const wPtsLabel = !p.computado ? 'Pendiente' : (p.ganador.puntosLabel || `+${p.ganador.puntos} pts`);
-        const lPtsLabel = !p.computado ? 'Pendiente' : (p.perdedor.puntosLabel || (p.perdedor.puntos === 0 ? '0 pts (WO)' : `+${p.perdedor.puntos} pts`));
+        const uncompLabel = p.setsMarcador === 'Ganó' ? 'Sin parciales' : 'Pendiente';
+        const wPtsLabel = !p.computado ? uncompLabel : (p.ganador.puntosLabel || `+${p.ganador.puntos} pts`);
+        const lPtsLabel = !p.computado ? uncompLabel : (p.perdedor.puntosLabel || (p.perdedor.puntos === 0 ? '0 pts (WO)' : `+${p.perdedor.puntos} pts`));
         const lPtsCls = !p.computado ? 'tbd' : (p.perdedor.puntosLabel ? 'win' : (p.perdedor.puntos === 0 ? 'zero' : 'lose'));
 
         const wSub = wMoved
