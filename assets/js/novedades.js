@@ -21,6 +21,15 @@
       summary: 'Camila Mussi y Julieta Suárez comenzaron su participación en la categoría Damas Suma 11 con una victoria frente a Kusmus y Agüero en dos parciales.',
       content: 'Crónica oficial del debut de Suárez y Mussi en la primera jornada de la Liga Royal 2026.',
       url: 'nota-suarez-mussi-debut.html'
+    },
+    {
+      id: 'zona-b-septima-definicion-2026-12-04',
+      title: 'La zona más caliente de la Liga',
+      category: 'Competencia',
+      date: '2026-12-04',
+      summary: 'La Zona B de Séptima Categoría Masculina llega a la última fecha con tres parejas igualadas en 600 puntos, dos más al acecho y solo dos lugares de clasificación en juego.',
+      content: 'Informe especial de la Liga Royal 2026: previa de la definición de la Zona B de 7ma Masculina.',
+      url: 'nota-zona-b-septima-definicion.html'
     }
   ];
 
