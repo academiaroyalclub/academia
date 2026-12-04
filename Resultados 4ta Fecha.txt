@@ -7,8 +7,10 @@ REFERENCIAS:
 - Formato: [Ganador] venció a [Perdedor] | Sets (Parciales) | Pts: Gan / Per
 - [LUNES]     = Partido correspondiente a la jornada del lunes 30.
 - [CORREGIDO] = Ganador, rival, parcial, ortografía o categoría ajustada tras cruce con cronograma.
-- [REVISAR]   = Dato con observación puntual (parciales, marcador o ganador dudoso).
+- [REVISAR]   = Dato con observación puntual (parciales, reemplazo, categoría o detalle menor).
 - [PENDIENTE] = Partido programado sin resultado informado hasta el momento.
+
+RESUMEN DE CARGA: 72 partidos totales (68 con resultado válido | 4 pendientes)
 
 ================================================================================
 1. INICIADOS MASCULINO
@@ -16,38 +18,51 @@ REFERENCIAS:
 
 - Díaz / Giovane venció a Uriarte / Urquiza | 2-0 (6/3 6/2) | Pts: 300 / 40 (Zona A) [CORREGIDO]
 - Ojeda / Sayago venció a Campos / Jiménez | 2-0 (6/4 7/6) | Pts: 300 / 40 (Zona B) [CORREGIDO]
-- Abdala / Corvalán vs. Santillán / Santillán | 2-0 (6/2 6/4) | Pts: 300 / 40 (Zona B) [REVISAR]
-  Nota: Ambas parejas figuran subrayadas en la planilla manuscrita del viernes; confirmar ganador.
+- Santillán / Santillán venció a Abdala / Corvalán | 2-0 (6/2 6/4) | Pts: 300 / 40 (Zona B) [CORREGIDO]
 - Rodríguez / Goitea venció a Galeano / Castaño | 2-0 (6/1 6/3) | Pts: 300 / 40 (Zona C) [CORREGIDO]
 - Guzmán / Ponce venció a Trullenque / Ledesma | 2-1 (3/6 7/6 6/4) | Pts: 200 / 100 (Zona C)
+- Lescano / Galván venció a Alderete / Reuter | 2-0 (6/2 6/3) | Pts: 300 / 40 (Zona C) [LUNES]
+- Rodríguez / Goitea venció a Alderete / Reuter | 2-0 (6/1 6/3) | Pts: 300 / 40 (Zona C) [LUNES] [CORREGIDO]
 
 ================================================================================
 2. 8VA MASCULINA
 ================================================================================
 
 - Carmona / Banegas venció a Ruiz / Schiava | 2-1 (6/1 4/6 7/6) | Pts: 200 / 100 (Zona A) [CORREGIDO]
+- Campos / Lescano venció a Chávez / Lobo | 2-1 (6/7 6/2 7/6) | Pts: 200 / 100 (Zona B) [LUNES]
 - Escalada / Robles venció a Arias / Rojas | 2-1 (6/3 1/6 6/3) | Pts: 200 / 100 (Zona C) [CORREGIDO]
 - Storniolo / Segura venció a Guzmán / Villalba | 2-0 (6/1 6/4) | Pts: 300 / 40 (Zona D) [CORREGIDO]
+- Pappalardo / Lazarte venció a Acosta / Farías | 2-1 (6/3 4/6 6/2) | Pts: 200 / 100 (Zona E) [LUNES]
+- Rodas / Caballero venció a Salvatierra / Masferrer | 2-1 (2/6 6/2 7/5) | Pts: 200 / 100 (Zona E) [LUNES] [CORREGIDO]
 - Ramírez / Mancuello venció a Carrizo / Rodríguez | 2-1 (3/6 6/4 6/2) | Pts: 200 / 100 (Zona F)
 - Ruiz / Palmas venció a Cisneros / Robledo | 2-0 (6/3 6/1) | Pts: 300 / 40 (Zona F)
+- Almada / Cervera venció a Barraza / Barraza | 2-0 (6/0 6/3) | Pts: 300 / 40 (Zona F) [LUNES] [REVISAR]
+  Nota: Figura anotado a mano "Cisneros" debajo de Almada / Cervera en la planilla (posible reemplazo).
+- Galván / Terrera venció a Pacheco / Martínez | 2-0 (6/0 6/0 W.O.) | Pts: 300 / 40 (Zona G) [LUNES] [CORREGIDO]
 - Ramírez / Ludueña venció a Machado / Rocha | 2-1 (6/2 1/6 6/4) | Pts: 200 / 100 (Zona H)
+- Ramírez / Ludueña venció a Herrera / Ponce | 2-1 (6/4 5/7 6/3) | Pts: 200 / 100 (Zona H) [LUNES]
+- Vargas / Páez venció a Herrera / Ponce | 2-0 (6/3 7/5) | Pts: 300 / 40 (Zona H) [LUNES]
 
 ================================================================================
 3. 7MA MASCULINA
 ================================================================================
 
-- Suárez / Escalada venció a Ponti / Falcón | 2-1 (Parciales pendientes) | Pts: 200 / 100 (Zona B) [LUNES] [CORREGIDO] [REVISAR]
-  Nota: Reprogramado del sábado 28/11 al lunes 30/11 (Cancha 6); falta cargar los parciales de los 3 sets.
+- Suárez / Escalada venció a Ponti / Falcón | 2-1 (6/7 6/0 6/3) | Pts: 200 / 100 (Zona B) [LUNES] [CORREGIDO]
+- Carrillo / Urrere venció a Barrionuevo / Peralta | 2-0 (6/4 6/3) | Pts: 300 / 40 (Zona B) [LUNES] [CORREGIDO]
 - Chamorro / Hanne venció a Roldán / Lescano | 2-0 (6/0 6/0 W.O.) | Pts: 300 / 40 (Zona C) [CORREGIDO] [REVISAR]
-  Nota: Verificar ortografía del apellido Hanne / Heme.
+  Nota: Verificar ortografía del compañero de Chamorro (Hanne / Heme).
+- Roldán / Lescano venció a Abuti / Rodríguez | 2-0 (6/3 6/2) | Pts: 300 / 40 (Zona C) [LUNES] [CORREGIDO]
+- Molina / Britos venció a Carabajal / Coronel | 2-0 (6/2 6/2) | Pts: 300 / 40 (Zona D) [LUNES]
+- Díaz / Véliz venció a Troncoso / Díaz | 2-1 (6/3 2/6 6/4) | Pts: 200 / 100 (Zona D) [LUNES] [CORREGIDO]
 - González / Zanni venció a Bolañez / Avaca | 2-0 (6/1 6/1) | Pts: 300 / 40 (Zona E) [CORREGIDO]
 - Paoletti / Ruiz venció a Ferrando / Jiménez | 2-1 (7/5 3/6 6/2) | Pts: 200 / 100 (Zona E)
+- Ferrando / Jiménez venció a Bolañez / Avaca | 2-0 (6/4 6/2) | Pts: 300 / 40 (Zona E) [LUNES]
 - Rojas / Gutiérrez venció a Roldán / Díaz | 2-0 (6/4 7/6) | Pts: 300 / 40 (Zona F) [CORREGIDO]
 - Ruiz / Rojas venció a Rojas / Gutiérrez | 2-0 (6/3 6/2) | Pts: 300 / 40 (Zona F)
 - Ruiz / Rojas venció a Lucca / Ferrou | 2-1 (7/6 3/6 6/2) | Pts: 200 / 100 (Zona F)
 - Gómez / Pereyra venció a Burgos / Gómez | 2-1 (6/4 3/6 6/2) | Pts: 200 / 100 (Zona G)
 - Bustamante / Escalada venció a Ciappino / Ruiz | 2-0 (6/2 6/4) | Pts: 300 / 40 (Zona H) [CORREGIDO] [REVISAR]
-  Nota: Anotado dos veces en la hoja del viernes ("Escalada vs. Ciappino" y "Bustamante / Escalada vs. Ciappino / Ruiz o Pérez") con idéntico marcador; confirmar si es un único partido y el compañero de Ciappino.
+  Nota: Anotado dos veces el viernes ("Escalada vs. Ciappino" y "Bustamante / Escalada vs. Ciappino / Ruiz") con idéntico marcador; computado una sola vez.
 - Godoy / Torrez venció a Véliz / Mansilla | 2-0 (6/0 7/6) | Pts: 300 / 40 (Zona H)
 - Ciappino / Ruiz venció a Coria / Benac | 2-0 (7/6 7/6) | Pts: 300 / 40 (Zona H)
 
@@ -55,10 +70,11 @@ REFERENCIAS:
 4. 6TA MASCULINA
 ================================================================================
 
+- Stochetti / Ruiz venció a Acuña / Coria | 2-1 (1/6 7/5 6/2) | Pts: 200 / 100 (Zona A) [LUNES]
+- Acuña / Coria venció a Rovarini / Lludgar | 2-0 (7/5 6/2) | Pts: 300 / 40 (Zona A) [LUNES] [CORREGIDO]
 - Salvatierra / Alderete vs. Salvi / Burgos | PENDIENTE (Programado Vie 27/11 - Zona B) [PENDIENTE]
-- Orona / González venció a Salvi / Burgos | 2-1 (6/4 5/7 6/2) | Pts: 200 / 100 [CORREGIDO]
-- Corvalán / Díaz vs. Acosta / Bovatti | 2-1 (2/6 6/4 6/4) | Pts: 200 / 100 [REVISAR]
-  Nota: Anotado como "Costa / Bocatti" con ambas parejas subrayadas; confirmar ganador, apellidos y categoría.
+- Orona / González venció a Salvi / Burgos | 2-1 (6/4 5/7 6/2) | Pts: 200 / 100 (Zona B) [CORREGIDO]
+- Acosta / Bovatti venció a Corvalán / Díaz | 2-1 (2/6 6/4 6/4) | Pts: 200 / 100 [CORREGIDO]
 
 ================================================================================
 5. 5TA MASCULINA
@@ -66,31 +82,37 @@ REFERENCIAS:
 
 - Del Castillo / Curet venció a Fernández / Fernández | 2-0 (7/5 6/4) | Pts: 300 / 40 (Zona A) [CORREGIDO]
 - Beltrán / Auadt venció a Ibáñez / Hernández | 2-1 (6/3 4/6 6/4) | Pts: 200 / 100 (Zona A) [LUNES] [CORREGIDO]
-- Delgado / Ledesma venció a Lludgar / Alaimo | 2-1 (4/6 6/4 7/5) | Pts: 200 / 100 (Zona E) [CORREGIDO] [REVISAR]
-  Nota: Confirmar los parciales del 1er y 2do set por trazo manuscrito poco claro.
+- Bravo / Zambolín venció a Milet / Garnica | 2-0 (6/3 7/6) | Pts: 300 / 40 (Zona D) [LUNES]
+- Delgado / Ledesma venció a Lludgar / Alaimo | 2-1 (2/6 6/4 7/5) | Pts: 200 / 100 (Zona E) [CORREGIDO]
 
 ================================================================================
 6. SUMA 6 MASCULINA
 ================================================================================
 
 - Ruiz / Pereyra venció a Celiz / Mancuello | 2-0 (6/3 6/1) | Pts: 300 / 40 [CORREGIDO]
+- Bolomo / Bolomo venció a Nazario / Celis | 2-1 (6/4 6/7 6/2) | Pts: 200 / 100 (Zona B) [LUNES] [CORREGIDO]
 
 ================================================================================
 7. INICIADAS FEMENINO
 ================================================================================
 
 - Abdala / Gómez venció a Rocha / Tévez | 2-0 (6/1 6/3) | Pts: 300 / 40 (Zona E) [CORREGIDO]
-- Abdala / Gómez venció a Yazbek / Orellana | 2-1 (7/6 3/6 10/3 STB) | Pts: 200 / 100 (Zona E) [CORREGIDO]
+- Yazbek / Orellana venció a Abdala / Gómez | 2-1 (7/6 3/6 10/3 STB) | Pts: 200 / 100 (Zona E) [CORREGIDO]
+- Macchio / Fernández venció a Isnarde / Tévez | 2-1 (3/6 6/4 10/2 STB) | Pts: 200 / 100 (Zona E) [LUNES]
 - Rosalen / Gómez venció a Argañaraz / Jiménez | 2-0 (7/6 6/4) | Pts: 300 / 40 [CORREGIDO]
+- Argañaraz / Jiménez venció a Alegre / Marturet | 2-0 (6/1 6/1) | Pts: 300 / 40 [LUNES]
 
 ================================================================================
 8. 8VA FEMENINA
 ================================================================================
 
+- Figueroa / Leguizamón venció a Yost / Nazar | 2-0 (6/1 6/1) | Pts: 300 / 40 (Zona A) [LUNES] [CORREGIDO]
 - Salazar / Ferrau venció a Coria / Mazzoleni | 2-0 (7/6 6/4) | Pts: 300 / 40 (Zona B) [CORREGIDO]
 - Martínez / Romero venció a Salazar / Ferrau | 2-1 (7/5 6/7 6/4) | Pts: 200 / 100 (Zona B) [REVISAR]
-  Nota: El 3er set figura muy remarcado; confirmar si fue 6/4 (o 6/1) para Martínez / Romero o 6/7 para Salazar / Ferrau.
+  Nota: El 3er set figura muy remarcado en la planilla del sábado; confirmar si fue 6/4 (o 6/1) para Martínez / Romero o 6/7 para Salazar / Ferrau.
+- Arias Coman / Santillán venció a Olmedo / Orellana | 2-0 (6/3 6/1) | Pts: 300 / 40 (Zona D) [LUNES] [CORREGIDO]
 - Quevedo / Otrera vs. Torres / Olivera | PENDIENTE (Programado Vie 27/11 - Zona E) [PENDIENTE]
+- Cruz / Sydow venció a Torres / Olivera | 2-0 (6/0 6/2) | Pts: 300 / 40 (Zona E) [LUNES] [CORREGIDO]
 - Coman / Coman venció a Cresimbeni / Orellano | 2-0 (7/5 7/6) | Pts: 300 / 40 (Zona F) [CORREGIDO]
 - Suárez / Medina venció a Barbero / Infante | 2-0 (6/4 7/5) | Pts: 300 / 40 (Zona F)
 - Cresimbeni / Orellano venció a Suárez / Medina | 2-1 (6/2 4/6 6/2) | Pts: 200 / 100 (Zona F)
@@ -99,14 +121,23 @@ REFERENCIAS:
 9. 7MA FEMENINA
 ================================================================================
 
+- Chemez / Rojo venció a Micol / Chazarreta | 2-0 (6/1 7/5) | Pts: 300 / 40 (Zona A) [LUNES] [CORREGIDO]
+- Fernández / Araujo venció a Roldán / Colombres | 2-0 (6/2 7/5) | Pts: 300 / 40 (Zona A) [LUNES]
+- Galeano / Cianferoni venció a Roldán / Colombres | 2-0 (6/3 6/0) | Pts: 300 / 40 (Zona A) [LUNES] [CORREGIDO]
+- Pugliese / Gutiérrez vs. Rojas / Butiler | PENDIENTE (Programado Lun 30/11 - Zona C) [LUNES] [PENDIENTE]
 - Castañeda / Lescano venció a Paz / Bianchi | 2-1 (2/6 7/6 7/6) | Pts: 200 / 100 (Zona D) [REVISAR]
   Nota: Confirmar si el 1er set fue 2/6 o 3/6 (no altera el resultado ni los puntos).
+- Alegre / Rafael venció a Paz / Bianchi | 2-1 (4/6 6/1 6/2) | Pts: 200 / 100 (Zona D) [LUNES]
 - Paulo / Figueroa vs. Romano / Orellana | PENDIENTE (Programado Vie 27/11 - Zona E) [PENDIENTE]
+- Destéfani / Morales venció a Bertinat / Arias | 2-0 (6/2 7/6) | Pts: 300 / 40 (Zona E) [LUNES] [CORREGIDO]
 
 ================================================================================
 10. SUMA 11 FEMENINA
 ================================================================================
 
-- Sin resultados cargados hasta el momento (partidos programados en jornada del lunes 30/11 pendientes de lectura).
+- Cejas / Cisneros venció a Brunet / Skupin | 2-0 (6/2 6/3) | Pts: 300 / 40 (Zona B) [LUNES]
+- Palavecino / Tula venció a Roldán / Vivas | 2-1 (6/3 6/7 6/4) | Pts: 200 / 100 (Zona B) [LUNES]
+- Bustos / Filipi venció a Muratore / Contardi | 2-1 (6/2 0/6 7/5) | Pts: 200 / 100 [LUNES] [CORREGIDO] [REVISAR]
+  Nota: Marcador corregido; solo resta confirmar categoría (Suma 11 F o Iniciadas F) y zona.
 
 ================================================================================

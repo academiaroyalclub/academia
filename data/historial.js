@@ -1224,25 +1224,25 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Roldan / Lescano",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona C",
-      "puntos": 200,
+      "puntos": 300,
       "sets": 2,
-      "games": 18,
+      "games": 13,
       "enTabla": true
     },
     "perdedor": {
       "nombre": "Flamenco / Gerez",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona C",
-      "puntos": 100,
-      "sets": 1,
-      "games": 8,
+      "puntos": 40,
+      "sets": 0,
+      "games": 7,
       "enTabla": true
     },
-    "setsMarcador": "2-1",
-    "gamesMarcador": "18-8",
-    "parciales": "6-0 / 6-7 / 6-1",
-    "etiqueta": "Parciales ajustados",
-    "nota": "Marcador dictado 6-0 / 7-6 / 6-1 ajustado a 6-0 / 6-7 / 6-1 (2-1 en sets).",
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-7",
+    "parciales": "7-5 / 6-2",
+    "etiqueta": null,
+    "nota": "",
     "computado": true,
     "cronica": ""
   },
@@ -1881,7 +1881,7 @@ window.HISTORIAL_PARTIDOS = [
     "fecha": 1,
     "fechaLabel": "6, 7 y 9 de Noviembre",
     "categoriaJugada": "5ta Masculina",
-    "zonaJugada": "Inter-zona",
+    "zonaJugada": "Zona C",
     "categoriasInvolucradas": [
       "5ta Masculina"
     ],
@@ -1895,19 +1895,19 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Fernandez / Fernandez",
+      "nombre": "Sanchez / Terzano",
       "categoriaActual": "5ta Masculina",
-      "zonaActual": "Zona A",
+      "zonaActual": "Zona C",
       "puntos": 40,
       "sets": 0,
-      "games": 6,
+      "games": 5,
       "enTabla": true
     },
     "setsMarcador": "2-0",
-    "gamesMarcador": "12-6",
-    "parciales": "6-4 / 6-2",
-    "etiqueta": "Cruce inter-zona",
-    "nota": "Cruce entre Campos / Ruiz (Zona C) y Fernandez / Fernandez (Zona A) en 5ta Masculina.",
+    "gamesMarcador": "12-5",
+    "parciales": "6-2 / 6-3",
+    "etiqueta": null,
+    "nota": "",
     "computado": true,
     "cronica": ""
   },
@@ -2381,26 +2381,26 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Veron / Veron",
       "categoriaActual": "Iniciadas Femenino",
       "zonaActual": "Zona B",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Rival a confirmar (Zona B)",
-      "categoriaActual": "REVISAR",
-      "zonaActual": "",
-      "puntos": 0,
+      "nombre": "Lescano / Gutierrez",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona B",
+      "puntos": 40,
       "sets": 0,
-      "games": 0,
-      "enTabla": false
+      "games": 2,
+      "enTabla": true
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-2",
     "parciales": "6-1 / 6-1",
-    "etiqueta": "Rival a confirmar",
-    "nota": "Informado 6-1 / 6-1 para Veron / Veron sin rival consignado; pendiente de confirmación para computar en tabla.",
-    "computado": false,
+    "etiqueta": null,
+    "nota": "Lescano / Gutierrez figuraron inicialmente como Lescano / Dominguez.",
+    "computado": true,
     "cronica": ""
   },
   {
@@ -6159,69 +6159,34 @@ window.HISTORIAL_PARTIDOS = [
     "id": "F2-084",
     "fecha": 2,
     "fechaLabel": "13, 14 y 16 de Noviembre",
-    "categoriaJugada": "Suma 11 Femenina",
-    "zonaJugada": "Zona B",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona G",
     "categoriasInvolucradas": [
-      "Suma 11 Femenina"
+      "8va Masculina"
     ],
     "ganador": {
-      "nombre": "Brunet / Skupin",
-      "categoriaActual": "Suma 11 Femenina",
-      "zonaActual": "Zona B",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "perdedor": {
-      "nombre": "Cejas / Cisneros",
-      "categoriaActual": "Suma 11 Femenina",
-      "zonaActual": "Zona B",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Partido pendiente",
-    "etiqueta": "Pendiente",
-    "nota": "Partido pendiente de Fecha 2.",
-    "computado": false,
-    "cronica": ""
-  },
-  {
-    "id": "F2-085",
-    "fecha": 2,
-    "fechaLabel": "13, 14 y 16 de Noviembre",
-    "categoriaJugada": "6ta Masculina",
-    "zonaJugada": "Zona A",
-    "categoriasInvolucradas": [
-      "6ta Masculina"
-    ],
-    "ganador": {
-      "nombre": "Stochetti / Ruiz",
-      "categoriaActual": "6ta Masculina",
-      "zonaActual": "Zona A",
-      "puntos": 200,
+      "nombre": "Galvan / Terrera",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona G",
+      "puntos": 300,
       "sets": 2,
-      "games": 18,
+      "games": 12,
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Acuña / Coria",
-      "categoriaActual": "6ta Masculina",
-      "zonaActual": "Zona A",
-      "puntos": 100,
-      "sets": 1,
-      "games": 10,
+      "nombre": "Pedregal / Barrionuevo",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona G",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
       "enTabla": true
     },
-    "setsMarcador": "2-1",
-    "gamesMarcador": "18-10",
-    "parciales": "6-1 / 6-7 / 6-2",
-    "etiqueta": null,
-    "nota": "",
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Galvan / Terrera y 0 pts para Pedregal / Barrionuevo.",
     "computado": true,
     "cronica": ""
   },
@@ -9411,6 +9376,76 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
+    "id": "F3-091",
+    "fecha": 3,
+    "fechaLabel": "20, 21 y 23 de Noviembre",
+    "categoriaJugada": "8va Femenina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Toloza / Miranda",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Suarez / Gonzales",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 40,
+      "sets": 0,
+      "games": 10,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-10",
+    "parciales": "7-6 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F3-092",
+    "fecha": 3,
+    "fechaLabel": "20, 21 y 23 de Noviembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Gonzales / Orona",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 200,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Manzur / Cinquegrani",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 100,
+      "sets": 1,
+      "games": 13,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-13",
+    "parciales": "3-6 / 6-2 / 7-5",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
     "id": "F4-001",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
@@ -9490,7 +9525,7 @@ window.HISTORIAL_PARTIDOS = [
       "Iniciados Masculino"
     ],
     "ganador": {
-      "nombre": "Abdala / Corvalan",
+      "nombre": "Santillan / Santillan",
       "categoriaActual": "Iniciados Masculino",
       "zonaActual": "Zona B",
       "puntos": 300,
@@ -9499,7 +9534,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Santillan / Santillan",
+      "nombre": "Abdala / Corvalan",
       "categoriaActual": "Iniciados Masculino",
       "zonaActual": "Zona B",
       "puntos": 40,
@@ -9589,6 +9624,76 @@ window.HISTORIAL_PARTIDOS = [
     "id": "F4-006",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "Iniciados Masculino",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "Iniciados Masculino"
+    ],
+    "ganador": {
+      "nombre": "Lescano / Galvan",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Alderete / Reuter",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona C",
+      "puntos": 40,
+      "sets": 0,
+      "games": 5,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-5",
+    "parciales": "6-2 / 6-3",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-007",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "Iniciados Masculino",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "Iniciados Masculino"
+    ],
+    "ganador": {
+      "nombre": "Rodriguez / Goitea",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Alderete / Reuter",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona C",
+      "puntos": 40,
+      "sets": 0,
+      "games": 4,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-4",
+    "parciales": "6-1 / 6-3",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-008",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "8va Masculina",
     "zonaJugada": "Zona A",
     "categoriasInvolucradas": [
@@ -9621,7 +9726,42 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-007",
+    "id": "F4-009",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Campos / Lescano",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 200,
+      "sets": 2,
+      "games": 19,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Chavez / Lobo",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 100,
+      "sets": 1,
+      "games": 15,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "19-15",
+    "parciales": "6-7 / 6-2 / 7-6",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-010",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "8va Masculina",
@@ -9656,7 +9796,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-008",
+    "id": "F4-011",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "8va Masculina",
@@ -9691,7 +9831,42 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-009",
+    "id": "F4-012",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Rodas / Caballero",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 200,
+      "sets": 2,
+      "games": 15,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Salvatierra / Masferrer",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 100,
+      "sets": 1,
+      "games": 13,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "15-13",
+    "parciales": "2-6 / 6-2 / 7-5",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-013",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "8va Masculina",
@@ -9726,7 +9901,77 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-010",
+    "id": "F4-014",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona F",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Almada / Cervera",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Barraza / Barraza",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 40,
+      "sets": 0,
+      "games": 3,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-3",
+    "parciales": "6-0 / 6-3",
+    "etiqueta": null,
+    "nota": "Anotado con posible reemplazo 'Cisneros' en planilla del lunes 30/11.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-015",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona G",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Galvan / Terrera",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona G",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Pacheco / Martinez",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona G",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Galvan / Terrera y 0 pts para Pacheco / Martinez.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-016",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "8va Masculina",
@@ -9761,7 +10006,77 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-011",
+    "id": "F4-017",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona H",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ramirez / Ludueña",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona H",
+      "puntos": 200,
+      "sets": 2,
+      "games": 17,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Herrera / Ponce",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona H",
+      "puntos": 100,
+      "sets": 1,
+      "games": 14,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "17-14",
+    "parciales": "6-4 / 5-7 / 6-3",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-018",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona H",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Vargas / Paez",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona H",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Herrera / Ponce",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona H",
+      "puntos": 40,
+      "sets": 0,
+      "games": 8,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-8",
+    "parciales": "6-3 / 7-5",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-019",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "7ma Masculina",
@@ -9773,30 +10088,65 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Suarez / Escalada",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona B",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 200,
+      "sets": 2,
+      "games": 18,
       "enTabla": true
     },
     "perdedor": {
       "nombre": "Ponti / Falcon",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona B",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 100,
+      "sets": 1,
+      "games": 10,
       "enTabla": true
     },
-    "setsMarcador": "Ganó",
-    "gamesMarcador": "Sin games",
-    "parciales": "2-1 · Sin parciales informados",
-    "etiqueta": "Parciales a confirmar",
-    "nota": "Reprogramado al lunes 30/11 (Cancha 6): victoria confirmada de Suarez / Escalada por 2-1; omitido en tabla hasta contar con parciales.",
-    "computado": false,
+    "setsMarcador": "2-1",
+    "gamesMarcador": "18-10",
+    "parciales": "6-7 / 6-0 / 6-3",
+    "etiqueta": null,
+    "nota": "Reprogramado del sábado 28/11 al lunes 30/11 (Cancha 6).",
+    "computado": true,
     "cronica": ""
   },
   {
-    "id": "F4-012",
+    "id": "F4-020",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Carrillo / Urrere",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Barrionuevo / Peralta",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-7",
+    "parciales": "6-4 / 6-3",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-021",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "7ma Masculina",
@@ -9826,12 +10176,117 @@ window.HISTORIAL_PARTIDOS = [
     "gamesMarcador": "12-0",
     "parciales": "6-0 / 6-0",
     "etiqueta": "WO",
-    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Chamorro / Rios (registrado en planilla como Chamorro / Hanne) y 0 pts para Roldan / Lescano.",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Chamorro / Rios (anotado en planilla como Chamorro / Hanne) y 0 pts para Roldan / Lescano.",
     "computado": true,
     "cronica": ""
   },
   {
-    "id": "F4-013",
+    "id": "F4-022",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Roldan / Lescano",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Abutti / Rodriguez",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 40,
+      "sets": 0,
+      "games": 5,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-5",
+    "parciales": "6-3 / 6-2",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-023",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona D",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Molina / Britos",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Carabajal / Coronel",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 40,
+      "sets": 0,
+      "games": 4,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-4",
+    "parciales": "6-2 / 6-2",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-024",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona D",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Diaz / Veliz",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 200,
+      "sets": 2,
+      "games": 14,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Troncozo / Diaz",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 100,
+      "sets": 1,
+      "games": 13,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "14-13",
+    "parciales": "6-3 / 2-6 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-025",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "7ma Masculina",
@@ -9866,7 +10321,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-014",
+    "id": "F4-026",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "7ma Masculina",
@@ -9901,7 +10356,42 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-015",
+    "id": "F4-027",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ferrando / Jimenez",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Bolañez / Cia",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 40,
+      "sets": 0,
+      "games": 6,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-6",
+    "parciales": "6-4 / 6-2",
+    "etiqueta": null,
+    "nota": "Bolañez / Cia jugaron en planilla como Bolañez / Avaca.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-028",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "7ma Masculina",
@@ -9936,7 +10426,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-016",
+    "id": "F4-029",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "7ma Masculina",
@@ -9971,7 +10461,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-017",
+    "id": "F4-030",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "7ma Masculina",
@@ -10006,7 +10496,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-018",
+    "id": "F4-031",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "7ma Masculina",
@@ -10041,7 +10531,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-019",
+    "id": "F4-032",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "7ma Masculina",
@@ -10076,7 +10566,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-020",
+    "id": "F4-033",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "7ma Masculina",
@@ -10111,7 +10601,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-021",
+    "id": "F4-034",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "7ma Masculina",
@@ -10146,7 +10636,77 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-022",
+    "id": "F4-035",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Stochetti / Ruiz",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 200,
+      "sets": 2,
+      "games": 14,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Acuña / Coria",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 100,
+      "sets": 1,
+      "games": 13,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "14-13",
+    "parciales": "1-6 / 7-5 / 6-2",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-036",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Acuña / Coria",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Rovarini / Lludgar",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-7",
+    "parciales": "7-5 / 6-2",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-037",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "6ta Masculina",
@@ -10181,7 +10741,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-023",
+    "id": "F4-038",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "6ta Masculina",
@@ -10216,7 +10776,42 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-024",
+    "id": "F4-039",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Pappalardo / Lazarte",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 200,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Acosta / Farias",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 100,
+      "sets": 1,
+      "games": 11,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-11",
+    "parciales": "6-3 / 4-6 / 6-2",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-040",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "6ta Masculina",
@@ -10251,7 +10846,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-025",
+    "id": "F4-041",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "6ta Masculina",
@@ -10260,7 +10855,7 @@ window.HISTORIAL_PARTIDOS = [
       "6ta Masculina"
     ],
     "ganador": {
-      "nombre": "Corvalan / Diaz",
+      "nombre": "Costa / Bovatti",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona F",
       "puntos": 200,
@@ -10269,7 +10864,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Costa / Bovatti",
+      "nombre": "Corvalan / Diaz",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona F",
       "puntos": 100,
@@ -10286,7 +10881,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-026",
+    "id": "F4-042",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "5ta Masculina",
@@ -10321,7 +10916,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-027",
+    "id": "F4-043",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "5ta Masculina",
@@ -10356,7 +10951,42 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-028",
+    "id": "F4-044",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Zona D",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Bravo / Zambolin",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Milet / Garnica",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 40,
+      "sets": 0,
+      "games": 9,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-9",
+    "parciales": "6-3 / 7-6",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-045",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "5ta Masculina",
@@ -10370,7 +11000,7 @@ window.HISTORIAL_PARTIDOS = [
       "zonaActual": "Zona E",
       "puntos": 200,
       "sets": 2,
-      "games": 17,
+      "games": 15,
       "enTabla": true
     },
     "perdedor": {
@@ -10383,15 +11013,15 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "setsMarcador": "2-1",
-    "gamesMarcador": "17-15",
-    "parciales": "4-6 / 6-4 / 7-5",
+    "gamesMarcador": "15-15",
+    "parciales": "2-6 / 6-4 / 7-5",
     "etiqueta": null,
     "nota": "",
     "computado": true,
     "cronica": ""
   },
   {
-    "id": "F4-029",
+    "id": "F4-046",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "Suma 6 Masculina",
@@ -10426,7 +11056,77 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-030",
+    "id": "F4-047",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "Suma 6 Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "Suma 6 Masculina"
+    ],
+    "ganador": {
+      "nombre": "Bolomo / Bolomo",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 200,
+      "sets": 2,
+      "games": 18,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Nazario / Celis",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 100,
+      "sets": 1,
+      "games": 13,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "18-13",
+    "parciales": "6-4 / 6-7 / 6-2",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-048",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "Iniciadas Femenino",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "Iniciadas Femenino"
+    ],
+    "ganador": {
+      "nombre": "Bustos / Filipi",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona A",
+      "puntos": 200,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Muratore / Contardi",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona A",
+      "puntos": 100,
+      "sets": 1,
+      "games": 13,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "13-13",
+    "parciales": "6-2 / 0-6 / 7-5",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-049",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "Iniciadas Femenino",
@@ -10461,7 +11161,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-031",
+    "id": "F4-050",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "Iniciadas Femenino",
@@ -10470,7 +11170,7 @@ window.HISTORIAL_PARTIDOS = [
       "Iniciadas Femenino"
     ],
     "ganador": {
-      "nombre": "Abdala / Gomez",
+      "nombre": "Yazbek / Orellana",
       "categoriaActual": "Iniciadas Femenino",
       "zonaActual": "Zona E",
       "puntos": 200,
@@ -10479,7 +11179,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Yazbek / Orellana",
+      "nombre": "Abdala / Gomez",
       "categoriaActual": "Iniciadas Femenino",
       "zonaActual": "Zona E",
       "puntos": 100,
@@ -10496,7 +11196,77 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-032",
+    "id": "F4-051",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "Iniciadas Femenino",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "Iniciadas Femenino"
+    ],
+    "ganador": {
+      "nombre": "Macchio / Fernandez",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona E",
+      "puntos": 200,
+      "sets": 2,
+      "games": 10,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Isnarde / Tevez",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona E",
+      "puntos": 100,
+      "sets": 1,
+      "games": 10,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "10-10",
+    "parciales": "3-6 / 6-4 / 10-2 (STB)",
+    "etiqueta": null,
+    "nota": "Definido por Super Tie-Break (10-2 en el 3er set; computa 1 game al ganador).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-052",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "8va Femenina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Figueroa / Leguizamon",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Yost / Nazar",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 2,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-2",
+    "parciales": "6-1 / 6-1",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-053",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "8va Femenina",
@@ -10531,7 +11301,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-033",
+    "id": "F4-054",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "8va Femenina",
@@ -10566,7 +11336,42 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-034",
+    "id": "F4-055",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "8va Femenina",
+    "zonaJugada": "Zona D",
+    "categoriasInvolucradas": [
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Arias Coman / Santillan",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Olmedo / Orellana",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 40,
+      "sets": 0,
+      "games": 4,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-4",
+    "parciales": "6-3 / 6-1",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-056",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "8va Femenina",
@@ -10601,7 +11406,42 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-035",
+    "id": "F4-057",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "8va Femenina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Cruz / Sydow",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Torres / Olivera",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 40,
+      "sets": 0,
+      "games": 2,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-2",
+    "parciales": "6-0 / 6-2",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-058",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "8va Femenina",
@@ -10636,7 +11476,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-036",
+    "id": "F4-059",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "8va Femenina",
@@ -10671,7 +11511,7 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-037",
+    "id": "F4-060",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "8va Femenina",
@@ -10706,7 +11546,147 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-038",
+    "id": "F4-061",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Chemez / Rojo",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Micol / Chazarreta",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 6,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-6",
+    "parciales": "6-1 / 7-5",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-062",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Fernandez / Araujo",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Roldan / Colombres",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-7",
+    "parciales": "6-2 / 7-5",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-063",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Galeano / Cianferoni",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Roldan / Colombres",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 3,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-3",
+    "parciales": "6-3 / 6-0",
+    "etiqueta": "Cruce inter-zona",
+    "nota": "Cruce interzonal entre Galeano / Cianferoni (Zona B) y Roldan / Colombres (Zona A) en 7ma Femenina.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-064",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Pugliese / Gutierrez",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Rojas / Butiler",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "vs.",
+    "gamesMarcador": "Sin games",
+    "parciales": "Partido pendiente",
+    "etiqueta": "Pendiente",
+    "nota": "Partido pendiente de Fecha 4 (programado lunes 30/11).",
+    "computado": false,
+    "cronica": ""
+  },
+  {
+    "id": "F4-065",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "7ma Femenina",
@@ -10741,7 +11721,42 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-039",
+    "id": "F4-066",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Zona D",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Alegre / Rafael",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 200,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Paz / Bianchi",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 100,
+      "sets": 1,
+      "games": 9,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-9",
+    "parciales": "4-6 / 6-1 / 6-2",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-067",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "7ma Femenina",
@@ -10776,7 +11791,42 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-040",
+    "id": "F4-068",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Destefani / Morales",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Bertinat / Arias",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 40,
+      "sets": 0,
+      "games": 8,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-8",
+    "parciales": "6-2 / 7-6",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-069",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
     "categoriaJugada": "Suma 11 Femenina",
@@ -10805,6 +11855,111 @@ window.HISTORIAL_PARTIDOS = [
     "setsMarcador": "2-0",
     "gamesMarcador": "13-10",
     "parciales": "7-6 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-070",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "Suma 11 Femenina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "Suma 11 Femenina"
+    ],
+    "ganador": {
+      "nombre": "Argañaraz / Jimenez",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Alegre / Marturet",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 2,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-2",
+    "parciales": "6-1 / 6-1",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-071",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "Suma 11 Femenina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "Suma 11 Femenina"
+    ],
+    "ganador": {
+      "nombre": "Cejas / Cisneros",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Brunet / Skupin",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 5,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-5",
+    "parciales": "6-2 / 6-3",
+    "etiqueta": null,
+    "nota": "Partido pendiente reprogramado de Fecha 2.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-072",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "Suma 11 Femenina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "Suma 11 Femenina"
+    ],
+    "ganador": {
+      "nombre": "Palavecino / Tula",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 200,
+      "sets": 2,
+      "games": 18,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Roldan / Vivas",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 100,
+      "sets": 1,
+      "games": 14,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "18-14",
+    "parciales": "6-3 / 6-7 / 6-4",
     "etiqueta": null,
     "nota": "",
     "computado": true,
