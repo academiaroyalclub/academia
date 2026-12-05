@@ -31,7 +31,7 @@ window.HISTORIAL_FECHAS = [
   { id: 2, titulo: 'Fecha 2', subtitulo: '13, 14 y 16 de Noviembre 2026', disponible: true },
   { id: 3, titulo: 'Fecha 3', subtitulo: '20, 21 y 23 de Noviembre 2026', disponible: true },
   { id: 4, titulo: 'Fecha 4', subtitulo: '27, 28 y 30 de Noviembre 2026', disponible: true },
-  { id: 5, titulo: 'Fecha 5', subtitulo: '4 y 5 de Diciembre 2026 (Fecha doble)', disponible: false, mensajeVacio: 'Próximamente · Resultados disponibles al finalizar la jornada.' }
+  { id: 5, titulo: 'Fecha 5', subtitulo: '4 y 5 de Diciembre 2026 (Fecha doble)', disponible: true }
 ];
 
 window.HISTORIAL_PARTIDOS = [
@@ -10670,41 +10670,6 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-037",
-    "fecha": 4,
-    "fechaLabel": "27, 28 y 30 de Noviembre",
-    "categoriaJugada": "6ta Masculina",
-    "zonaJugada": "Zona B",
-    "categoriasInvolucradas": [
-      "6ta Masculina"
-    ],
-    "ganador": {
-      "nombre": "Slavatierra / Alderete",
-      "categoriaActual": "6ta Masculina",
-      "zonaActual": "Zona B",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "perdedor": {
-      "nombre": "Salvi / Burgos",
-      "categoriaActual": "6ta Masculina",
-      "zonaActual": "Zona B",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Partido pendiente",
-    "etiqueta": "Pendiente",
-    "nota": "Partido pendiente de Fecha 4.",
-    "computado": false,
-    "cronica": ""
-  },
-  {
     "id": "F4-038",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
@@ -11924,6 +11889,1196 @@ window.HISTORIAL_PARTIDOS = [
     "setsMarcador": "2-1",
     "gamesMarcador": "18-14",
     "parciales": "6-3 / 6-7 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-001",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "Iniciados Masculino",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "Iniciados Masculino"
+    ],
+    "ganador": {
+      "nombre": "Rodriguez / Goitea",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Guzman / Ponce",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona C",
+      "puntos": 40,
+      "sets": 0,
+      "games": 4,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-4",
+    "parciales": "6-0 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-002",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "Iniciados Masculino",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "Iniciados Masculino"
+    ],
+    "ganador": {
+      "nombre": "Trullenque / Ledesma",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Alderete / Reuter",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Trullenque / Ledesma y 0 pts para Alderete / Reuter.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-003",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Coria / Luna",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Navarro / Infante",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 8,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-8",
+    "parciales": "6-2 / 7-6",
+    "etiqueta": "Cruce inter-zona",
+    "nota": "Cruce interzonal entre Coria / Luna (Zona D) y Navarro / Infante (Zona A).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-004",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Hrourzek / Azar",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 14,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Campos / Lescano",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 12,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "14-12",
+    "parciales": "7-6 / 7-6",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-005",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ponce / Gerez",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Hrourzek / Azar",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-7",
+    "parciales": "6-3 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-006",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ponce / Gerez",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 200,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Chavez / Lobo",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 100,
+      "sets": 1,
+      "games": 11,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-11",
+    "parciales": "6-1 / 4-6 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-007",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona F",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Montenegro T. / Elias",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Almada / Cervera",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Montenegro T. / Elias (anotado como Montenegro / Galván) y 0 pts para Almada / Cervera.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-008",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona F",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ruiz / Palmas",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Almada / Cervera",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Ruiz / Palmas y 0 pts para Almada / Cervera.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-009",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona G",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Pacheco / Martinez",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona G",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Lopez / Diaz",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona G",
+      "puntos": 40,
+      "sets": 0,
+      "games": 9,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-9",
+    "parciales": "6-4 / 7-5",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-010",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Omill / Cisneros",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Villalba / Brizuela",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 4,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-4",
+    "parciales": "6-2 / 6-2",
+    "etiqueta": null,
+    "nota": "Anotado en planilla como Omill / Campos vs. Brizuela / Acuña.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-011",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ponti / Falcon",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Carrillo / Urrere",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 8,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-8",
+    "parciales": "6-3 / 7-5",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-012",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Suarez / Escalada",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Cura / Lopez",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 9,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-9",
+    "parciales": "6-3 / 7-6",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-013",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona H",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ciappino / Ruiz",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona H",
+      "puntos": 200,
+      "sets": 2,
+      "games": 14,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Godoy / Torrez",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona H",
+      "puntos": 100,
+      "sets": 1,
+      "games": 13,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "14-13",
+    "parciales": "2-6 / 6-4 / 6-3",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-014",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona H",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Veliz / Mansilla",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona H",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Coria / Benac",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona H",
+      "puntos": 40,
+      "sets": 0,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-7",
+    "parciales": "6-4 / 6-3",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-015",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Stochetti / Ruiz",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 200,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Serrano / Serrano",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 100,
+      "sets": 1,
+      "games": 13,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-13",
+    "parciales": "6-4 / 4-6 / 6-3",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-016",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Slavatierra / Alderete",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Salvi / Burgos",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 6,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-6",
+    "parciales": "7-5 / 6-1",
+    "etiqueta": null,
+    "nota": "Partido pendiente reprogramado de Fecha 4.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-017",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ibañez / Langhi",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Coronel / Jimenez",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Ibañez / Langhi y 0 pts para Coronel / Jimenez.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-018",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona D",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ledesma / Ledesma",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 200,
+      "sets": 2,
+      "games": 14,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Correa / Kapp",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 100,
+      "sets": 1,
+      "games": 10,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "14-10",
+    "parciales": "2-6 / 6-0 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-019",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona D",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Correa / Kapp",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Lozano / Cia",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 40,
+      "sets": 0,
+      "games": 6,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-6",
+    "parciales": "6-3 / 6-3",
+    "etiqueta": null,
+    "nota": "Lozano / Cia anotados en planilla como Lozano / Giménez.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-020",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Romano / Benac",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 200,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Ponce / Mansilla",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 100,
+      "sets": 1,
+      "games": 12,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-12",
+    "parciales": "6-1 / 3-6 / 7-5",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-021",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Alcorta / Araujo",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 200,
+      "sets": 2,
+      "games": 15,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Mussi / Garay",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 100,
+      "sets": 1,
+      "games": 12,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "15-12",
+    "parciales": "2-6 / 7-5 / 6-1",
+    "etiqueta": "Cruce inter-zona",
+    "nota": "Cruce interzonal entre Alcorta / Araujo (Zona D) y Mussi / Garay (Zona B).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-022",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Alderete / Viotti",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Sanchez / Terzano",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Cruce interzonal (WO): +300 pts (2-0, 12-0) para Alderete / Viotti (Zona D) y 0 pts para Sanchez / Terzano (Zona C).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-023",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Olivera / Danna",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 200,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Gassman / Arce",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 100,
+      "sets": 1,
+      "games": 13,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-13",
+    "parciales": "6-4 / 4-6 / 6-3",
+    "etiqueta": "Cruce inter-zona",
+    "nota": "Cruce interzonal entre Olivera / Danna (Zona C) y Gassman / Arce (Zona B).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-024",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Olivera / Danna",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Sanchez / Terzano",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Olivera / Danna y 0 pts para Sanchez / Terzano.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-025",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "Suma 6 Masculina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "Suma 6 Masculina"
+    ],
+    "ganador": {
+      "nombre": "Scrimini / Alonso",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 200,
+      "sets": 2,
+      "games": 18,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Abate / Vizcarra",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 100,
+      "sets": 1,
+      "games": 16,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "18-16",
+    "parciales": "6-3 / 5-7 / 7-6",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-026",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "Iniciadas Femenino",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "Iniciadas Femenino"
+    ],
+    "ganador": {
+      "nombre": "Leiva / Julian",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona A",
+      "puntos": 200,
+      "sets": 2,
+      "games": 11,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Ganem / Moreno",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona A",
+      "puntos": 100,
+      "sets": 1,
+      "games": 10,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "11-10",
+    "parciales": "4-6 / 6-4 / 10-4 (STB)",
+    "etiqueta": null,
+    "nota": "Definido por Super Tie-Break (10-4 en el 3er set; computa 1 game al ganador).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-027",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "Iniciadas Femenino",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "Iniciadas Femenino"
+    ],
+    "ganador": {
+      "nombre": "Muratore / Contardi",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Abate / Cia",
+      "categoriaActual": "BAJA",
+      "zonaActual": "",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": false
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Muratore / Contardi; Abate / Cia no figura en tabla actual.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-028",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "Iniciadas Femenino",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "Iniciadas Femenino"
+    ],
+    "ganador": {
+      "nombre": "Isnarde / Tevez",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Rocha / Tevez",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona E",
+      "puntos": 40,
+      "sets": 0,
+      "games": 2,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-2",
+    "parciales": "6-1 / 6-1",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-029",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "8va Femenina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Loto / Pedraza",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Yost / Nazar",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-030",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "8va Femenina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Loto / Pedraza",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Abate / Trejo",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 40,
+      "sets": 0,
+      "games": 6,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-6",
+    "parciales": "6-4 / 6-2",
+    "etiqueta": "Cruce inter-zona",
+    "nota": "Cruce interzonal entre Loto / Pedraza (Zona A) y Abate / Trejo (Zona C).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-031",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "8va Femenina",
+    "zonaJugada": "Zona F",
+    "categoriasInvolucradas": [
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Coman / Coman",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona F",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Suarez / Medina",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona F",
+      "puntos": 40,
+      "sets": 0,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-7",
+    "parciales": "6-3 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-032",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Micol / Chazarreta",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 200,
+      "sets": 2,
+      "games": 15,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Martinez / Larralde",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 100,
+      "sets": 1,
+      "games": 15,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "15-15",
+    "parciales": "2-6 / 7-5 / 6-4",
+    "etiqueta": "Cruce inter-zona",
+    "nota": "Cruce interzonal entre Micol / Chazarreta (Zona A) y Martinez / Larralde (Zona B).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-033",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Romano / Orellana",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Bertinat / Arias",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 40,
+      "sets": 0,
+      "games": 2,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-2",
+    "parciales": "6-1 / 6-1",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-034",
+    "fecha": 5,
+    "fechaLabel": "4 y 5 de Diciembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Destefani / Morales",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Argañaraz / Herrera",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 40,
+      "sets": 0,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-7",
+    "parciales": "6-4 / 6-3",
     "etiqueta": null,
     "nota": "",
     "computado": true,
