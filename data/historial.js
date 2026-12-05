@@ -3948,42 +3948,6 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F2-019",
-    "fecha": 2,
-    "fechaLabel": "13, 14 y 16 de Noviembre",
-    "categoriaJugada": "8va Masculina",
-    "zonaJugada": "Zona B",
-    "categoriasInvolucradas": [
-      "8va Masculina",
-      "7ma Masculina"
-    ],
-    "ganador": {
-      "nombre": "Ciappino / Ruiz",
-      "categoriaActual": "7ma Masculina",
-      "zonaActual": "Zona H",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "perdedor": {
-      "nombre": "Hrourzek / Azar",
-      "categoriaActual": "8va Masculina",
-      "zonaActual": "Zona B",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Partido pendiente",
-    "etiqueta": "Pendiente",
-    "nota": "Partido pendiente de Fecha 2.",
-    "computado": false,
-    "cronica": ""
-  },
-  {
     "id": "F2-020",
     "fecha": 2,
     "fechaLabel": "13, 14 y 16 de Noviembre",
@@ -5780,29 +5744,29 @@ window.HISTORIAL_PARTIDOS = [
       "8va Femenina"
     ],
     "ganador": {
-      "nombre": "Quevedo / Otrera",
-      "categoriaActual": "8va Femenina",
-      "zonaActual": "Zona E",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "perdedor": {
       "nombre": "Cruz / Sydow",
       "categoriaActual": "8va Femenina",
       "zonaActual": "Zona E",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
       "enTabla": true
     },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Partido pendiente",
-    "etiqueta": "Pendiente",
-    "nota": "Partido pendiente de Fecha 2.",
-    "computado": false,
+    "perdedor": {
+      "nombre": "Quevedo / Otrera",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 40,
+      "sets": 0,
+      "games": 3,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-3",
+    "parciales": "6-1 / 6-2",
+    "etiqueta": null,
+    "nota": "Disputado inicialmente bajo la dupla Ruiz / Sydow.",
+    "computado": true,
     "cronica": ""
   },
   {
@@ -6515,29 +6479,29 @@ window.HISTORIAL_PARTIDOS = [
       "8va Masculina"
     ],
     "ganador": {
-      "nombre": "Hrourzek / Azar",
-      "categoriaActual": "8va Masculina",
-      "zonaActual": "Zona B",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "perdedor": {
       "nombre": "Pont / Orrego",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona B",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
       "enTabla": true
     },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Partido pendiente",
-    "etiqueta": "Pendiente",
-    "nota": "Partido pendiente de Fecha 3.",
-    "computado": false,
+    "perdedor": {
+      "nombre": "Hrourzek / Azar",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-7",
+    "parciales": "6-3 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
     "cronica": ""
   },
   {
@@ -7533,26 +7497,26 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Ciappino / Ruiz",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona H",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
       "enTabla": true
     },
     "perdedor": {
       "nombre": "Veliz / Mansilla",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona H",
-      "puntos": 0,
+      "puntos": 40,
       "sets": 0,
-      "games": 0,
+      "games": 7,
       "enTabla": true
     },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Partido pendiente",
-    "etiqueta": "Pendiente",
-    "nota": "Partido pendiente de Fecha 3.",
-    "computado": false,
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-7",
+    "parciales": "6-3 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
     "cronica": ""
   },
   {
@@ -7635,29 +7599,29 @@ window.HISTORIAL_PARTIDOS = [
       "6ta Masculina"
     ],
     "ganador": {
-      "nombre": "Serrano / Serrano",
-      "categoriaActual": "6ta Masculina",
-      "zonaActual": "Zona A",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "perdedor": {
       "nombre": "Rovarini / Lludgar",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona A",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
       "enTabla": true
     },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Partido pendiente",
-    "etiqueta": "Pendiente",
-    "nota": "Partido pendiente de Fecha 3.",
-    "computado": false,
+    "perdedor": {
+      "nombre": "Serrano / Serrano",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 6,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-6",
+    "parciales": "6-4 / 6-2",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
     "cronica": ""
   },
   {
@@ -8895,29 +8859,29 @@ window.HISTORIAL_PARTIDOS = [
       "8va Femenina"
     ],
     "ganador": {
-      "nombre": "Barbero / Infante",
-      "categoriaActual": "8va Femenina",
-      "zonaActual": "Zona F",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "perdedor": {
       "nombre": "Cresimbeni / Orellano",
       "categoriaActual": "8va Femenina",
       "zonaActual": "Zona F",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
       "enTabla": true
     },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Partido pendiente",
-    "etiqueta": "Pendiente",
-    "nota": "Partido pendiente de Fecha 3.",
-    "computado": false,
+    "perdedor": {
+      "nombre": "Barbero / Infante",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona F",
+      "puntos": 40,
+      "sets": 0,
+      "games": 8,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-8",
+    "parciales": "6-4 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
     "cronica": ""
   },
   {
@@ -9143,26 +9107,26 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Romano / Orellana",
       "categoriaActual": "7ma Femenina",
       "zonaActual": "Zona E",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
       "enTabla": true
     },
     "perdedor": {
       "nombre": "Destefani / Morales",
       "categoriaActual": "7ma Femenina",
       "zonaActual": "Zona E",
-      "puntos": 0,
+      "puntos": 40,
       "sets": 0,
-      "games": 0,
+      "games": 9,
       "enTabla": true
     },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Partido pendiente",
-    "etiqueta": "Pendiente",
-    "nota": "Partido pendiente de Fecha 3.",
-    "computado": false,
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-9",
+    "parciales": "7-6 / 6-3",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
     "cronica": ""
   },
   {
@@ -11383,26 +11347,26 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Quevedo / Otrera",
       "categoriaActual": "8va Femenina",
       "zonaActual": "Zona E",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 200,
+      "sets": 2,
+      "games": 17,
       "enTabla": true
     },
     "perdedor": {
       "nombre": "Torres / Olivera",
       "categoriaActual": "8va Femenina",
       "zonaActual": "Zona E",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 100,
+      "sets": 1,
+      "games": 14,
       "enTabla": true
     },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Partido pendiente",
-    "etiqueta": "Pendiente",
-    "nota": "Partido pendiente de Fecha 4.",
-    "computado": false,
+    "setsMarcador": "2-1",
+    "gamesMarcador": "17-14",
+    "parciales": "4-6 / 7-6 / 6-2",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
     "cronica": ""
   },
   {
@@ -11765,29 +11729,29 @@ window.HISTORIAL_PARTIDOS = [
       "7ma Femenina"
     ],
     "ganador": {
-      "nombre": "Padula / Figueroa",
-      "categoriaActual": "7ma Femenina",
-      "zonaActual": "Zona E",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "perdedor": {
       "nombre": "Romano / Orellana",
       "categoriaActual": "7ma Femenina",
       "zonaActual": "Zona E",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
       "enTabla": true
     },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Partido pendiente",
-    "etiqueta": "Pendiente",
-    "nota": "Partido pendiente de Fecha 4.",
-    "computado": false,
+    "perdedor": {
+      "nombre": "Padula / Figueroa",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 40,
+      "sets": 0,
+      "games": 8,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-8",
+    "parciales": "6-3 / 7-5",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
     "cronica": ""
   },
   {
