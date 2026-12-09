@@ -102,7 +102,7 @@ window.HISTORIAL_PARTIDOS = [
     "gamesMarcador": "18-12",
     "parciales": "6-1 / 6-7 / 6-4",
     "etiqueta": "Ascenso",
-    "nota": "Disputado en Iniciados Masculino Zona A; ambas parejas ascendieron a 8va Masculina Zona H.",
+    "nota": "Disputado en Iniciados Masculino Zona A; ambas parejas ascendieron a 8va Masculina Zona H. Se mantiene el puntaje en la categoría actual al haber ascendido las 4 jugadoras/jugadores.",
     "computado": true,
     "cronica": ""
   },
@@ -225,10 +225,11 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Ruiz / Palmas",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona F",
-      "puntos": 300,
+      "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "perdedor": {
       "nombre": "Lescano / Galvan",
@@ -252,7 +253,7 @@ window.HISTORIAL_PARTIDOS = [
     "gamesMarcador": "12-5",
     "parciales": "6-2 / 6-3",
     "etiqueta": "Ascenso / Reglamentario",
-    "nota": "Jugado en Iniciados Masculino Zona C; Ruiz / Palmas ascendieron a 8va Zona F y Lescano / Galvan recibieron los 300 pts reglamentarios (2-0, 12-0) por ascenso del rival.",
+    "nota": "Jugado en Iniciados Masculino (Zona C); Ruiz / Palmas no computa este partido de Iniciados Masculino en su tabla actual (8va Masculina Zona F); Lescano / Galvan computa +300 pts reglamentarios (2-0, 12-0).",
     "computado": true,
     "cronica": ""
   },
@@ -340,10 +341,11 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Ramirez / Ludueña",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona H",
-      "puntos": 300,
+      "puntos": 0,
       "sets": 2,
       "games": 13,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "perdedor": {
       "nombre": "Galvan / Lezcano (ex Zona D)",
@@ -357,8 +359,8 @@ window.HISTORIAL_PARTIDOS = [
     "setsMarcador": "2-0",
     "gamesMarcador": "13-9",
     "parciales": "6-3 / 7-6",
-    "etiqueta": "Ascenso",
-    "nota": "Disputado en Iniciados Masculino (lunes 09/11); Ramirez / Ludueña ascendieron a 8va Masculina Zona H (no duplica PJ sobre Lescano / Galvan de Zona C).",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en Iniciados Masculino (Zona D); Ramirez / Ludueña no computa este partido de Iniciados Masculino en su tabla actual (8va Masculina Zona H).",
     "computado": true,
     "cronica": ""
   },
@@ -394,7 +396,7 @@ window.HISTORIAL_PARTIDOS = [
     "gamesMarcador": "13-9",
     "parciales": "6-4 / 7-5",
     "etiqueta": "Ascenso",
-    "nota": "Disputado en Iniciados Masculino (lunes 09/11); ambas parejas pasaron a integrar 8va Masculina Zona H.",
+    "nota": "Disputado en Iniciados Masculino (lunes 09/11); ambas parejas pasaron a integrar 8va Masculina Zona H. Se mantiene el puntaje en la categoría actual al haber ascendido las 4 jugadoras/jugadores.",
     "computado": true,
     "cronica": ""
   },
@@ -412,25 +414,35 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Bustamante / Escalada",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona H",
-      "puntos": 200,
+      "puntos": 0,
       "sets": 2,
       "games": 14,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "perdedor": {
       "nombre": "Ledesma / Sayago",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona A",
-      "puntos": 100,
+      "puntos": 300,
       "sets": 1,
       "games": 11,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "+300 pts (Regl.)",
+      "tablaOverride": {
+        "pg": 1,
+        "pp": 0,
+        "sf": 2,
+        "sc": 0,
+        "gf": 12,
+        "gc": 0
+      }
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "14-11",
     "parciales": "6-3 / 2-6 / 6-2",
-    "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Masculina Zona A (Ledesma / Sayago jugaron como Ledesma / Gomez E.); Bustamante / Escalada ascendieron a 7ma Zona H.",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en 8va Masculina (Zona A); Bustamante / Escalada no computa este partido de 8va Masculina en su tabla actual (7ma Masculina Zona H); Ledesma / Sayago recibe +300 pts reglamentarios (2-0, 12-0) por ascenso del rival.",
     "computado": true,
     "cronica": ""
   },
@@ -448,25 +460,35 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Veliz / Mansilla",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona H",
-      "puntos": 200,
+      "puntos": 0,
       "sets": 2,
       "games": 17,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "perdedor": {
       "nombre": "Carmona / Banegas",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona A",
-      "puntos": 100,
+      "puntos": 300,
       "sets": 1,
       "games": 15,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "+300 pts (Regl.)",
+      "tablaOverride": {
+        "pg": 1,
+        "pp": 0,
+        "sf": 2,
+        "sc": 0,
+        "gf": 12,
+        "gc": 0
+      }
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "17-15",
     "parciales": "4-6 / 7-6 / 6-3",
-    "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Masculina Zona A; Veliz / Mansilla vencieron y ascendieron a 7ma Masculina Zona H.",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en 8va Masculina (Zona A); Veliz / Mansilla no computa este partido de 8va Masculina en su tabla actual (7ma Masculina Zona H); Carmona / Banegas recibe +300 pts reglamentarios (2-0, 12-0) por ascenso del rival.",
     "computado": true,
     "cronica": ""
   },
@@ -765,25 +787,35 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Ruiz / Rojas",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona F",
-      "puntos": 300,
+      "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "perdedor": {
       "nombre": "Miranda / Alfaro",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona C",
-      "puntos": 40,
+      "puntos": 300,
       "sets": 0,
       "games": 4,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "+300 pts (Regl.)",
+      "tablaOverride": {
+        "pg": 1,
+        "pp": 0,
+        "sf": 2,
+        "sc": 0,
+        "gf": 12,
+        "gc": 0
+      }
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-4",
     "parciales": "6-3 / 6-1",
-    "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Masculina Zona D; Ruiz / Rojas vencieron y ascendieron a 7ma Zona F, mientras que Miranda / Alfaro pasaron a 8va Zona C.",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en 8va Masculina (Zona D); Ruiz / Rojas no computa este partido de 8va Masculina en su tabla actual (7ma Masculina Zona F); Miranda / Alfaro recibe +300 pts reglamentarios (2-0, 12-0) por ascenso del rival.",
     "computado": true,
     "cronica": ""
   },
@@ -872,25 +904,35 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Ferrando / Jimenez",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona E",
-      "puntos": 200,
+      "puntos": 0,
       "sets": 2,
       "games": 16,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "perdedor": {
       "nombre": "Ruiz / Schiava",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona A",
-      "puntos": 100,
+      "puntos": 300,
       "sets": 1,
       "games": 8,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "+300 pts (Regl.)",
+      "tablaOverride": {
+        "pg": 1,
+        "pp": 0,
+        "sf": 2,
+        "sc": 0,
+        "gf": 12,
+        "gc": 0
+      }
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "16-8",
     "parciales": "6-1 / 4-6 / 6-1",
-    "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Masculina Zona F; Ferrando / Jimenez ascendieron a 7ma Zona E y Ruiz / Schiava pasaron a 8va Zona A.",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en 8va Masculina (Zona F); Ferrando / Jimenez no computa este partido de 8va Masculina en su tabla actual (7ma Masculina Zona E); Ruiz / Schiava recibe +300 pts reglamentarios (2-0, 12-0) por ascenso del rival.",
     "computado": true,
     "cronica": ""
   },
@@ -908,25 +950,35 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Coria / Benac",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona H",
-      "puntos": 300,
+      "puntos": 0,
       "sets": 2,
       "games": 13,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "perdedor": {
       "nombre": "Montenegro T. / Elias",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona F",
-      "puntos": 40,
+      "puntos": 300,
       "sets": 0,
       "games": 9,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "+300 pts (Regl.)",
+      "tablaOverride": {
+        "pg": 1,
+        "pp": 0,
+        "sf": 2,
+        "sc": 0,
+        "gf": 12,
+        "gc": 0
+      }
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "13-9",
     "parciales": "7-5 / 6-4",
-    "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Masculina Zona F; Coria / Benac vencieron y pasaron a competir en 7ma Masculina Zona H.",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en 8va Masculina (Zona F); Coria / Benac no computa este partido de 8va Masculina en su tabla actual (7ma Masculina Zona H); Montenegro T. / Elias recibe +300 pts reglamentarios (2-0, 12-0) por ascenso del rival.",
     "computado": true,
     "cronica": ""
   },
@@ -944,25 +996,35 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Godoy / Torrez",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona H",
-      "puntos": 300,
+      "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "perdedor": {
       "nombre": "Almada / Cervera",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona F",
-      "puntos": 40,
+      "puntos": 300,
       "sets": 0,
       "games": 2,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "+300 pts (Regl.)",
+      "tablaOverride": {
+        "pg": 1,
+        "pp": 0,
+        "sf": 2,
+        "sc": 0,
+        "gf": 12,
+        "gc": 0
+      }
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-2",
     "parciales": "6-2 / 6-0",
-    "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Masculina Zona F; Godoy / Torrez ascendieron a 7ma Masculina Zona H.",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en 8va Masculina (Zona F); Godoy / Torrez no computa este partido de 8va Masculina en su tabla actual (7ma Masculina Zona H); Almada / Cervera recibe +300 pts reglamentarios (2-0, 12-0) por ascenso del rival.",
     "computado": true,
     "cronica": ""
   },
@@ -2256,8 +2318,8 @@ window.HISTORIAL_PARTIDOS = [
     "setsMarcador": "2-0",
     "gamesMarcador": "12-0",
     "parciales": "6-0 / 6-0",
-    "etiqueta": "Ascenso de rival",
-    "nota": "Ganem / Moreno vencieron 6-0 / 6-0 en Iniciadas Zona A; Abate / Trejo pasaron a competir en 8va Femenina Zona C.",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en Iniciadas Femenino (Zona A); Ganem / Moreno conserva sus +300 pts y marcador real (2-0, 12-0).",
     "computado": true,
     "cronica": ""
   },
@@ -2284,16 +2346,17 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Coman / Coman",
       "categoriaActual": "8va Femenina",
       "zonaActual": "Zona F",
-      "puntos": 40,
+      "puntos": 0,
       "sets": 0,
       "games": 4,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-4",
     "parciales": "6-1 / 6-3",
-    "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en Iniciadas Femenino Zona A; Coman / Coman ascendieron a 8va Femenina Zona F.",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en Iniciadas Femenino (Zona A); Coman / Coman no computa este partido de Iniciadas Femenino en su tabla actual (8va Femenina Zona F); Bustos / Filipi conserva sus +300 pts y marcador real (2-0, 12-4).",
     "computado": true,
     "cronica": ""
   },
@@ -2364,7 +2427,7 @@ window.HISTORIAL_PARTIDOS = [
     "gamesMarcador": "12-11",
     "parciales": "6-4 / 5-7 / 10-9 (STB)",
     "etiqueta": "Ascenso",
-    "nota": "Disputado en Iniciadas Femenino Zona B (STB 10-9); ambas parejas ascendieron a 8va Femenina Zona F.",
+    "nota": "Disputado en Iniciadas Femenino Zona B (STB 10-9); ambas parejas ascendieron a 8va Femenina Zona F. Se mantiene el puntaje en la categoría actual al haber ascendido las 4 jugadoras/jugadores.",
     "computado": true,
     "cronica": ""
   },
@@ -2496,16 +2559,17 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Paz / Bianchi",
       "categoriaActual": "7ma Femenina",
       "zonaActual": "Zona D",
-      "puntos": 40,
+      "puntos": 0,
       "sets": 0,
       "games": 5,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-5",
     "parciales": "6-3 / 6-2",
-    "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Femenina Zona A; Paz / Bianchi ascendieron a 7ma Femenina Zona D.",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en 8va Femenina (Zona A); Paz / Bianchi no computa este partido de 8va Femenina en su tabla actual (7ma Femenina Zona D); Figueroa / Leguizamon conserva sus +300 pts y marcador real (2-0, 12-5).",
     "computado": true,
     "cronica": ""
   },
@@ -2593,25 +2657,35 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Martinez / Romero",
       "categoriaActual": "8va Femenina",
       "zonaActual": "Zona B",
-      "puntos": 200,
+      "puntos": 300,
       "sets": 2,
       "games": 14,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "+300 pts (Regl.)",
+      "tablaOverride": {
+        "pg": 1,
+        "pp": 0,
+        "sf": 2,
+        "sc": 0,
+        "gf": 12,
+        "gc": 0
+      }
     },
     "perdedor": {
       "nombre": "Bertinat / Arias",
       "categoriaActual": "7ma Femenina",
       "zonaActual": "Zona E",
-      "puntos": 100,
+      "puntos": 0,
       "sets": 1,
       "games": 7,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "14-7",
     "parciales": "2-6 / 6-1 / 6-0",
-    "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Femenina Zona B; Martinez / Romero vencieron en 3 sets y Bertinat / Arias pasaron a competir en 7ma Femenina Zona E.",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en 8va Femenina (Zona B); Bertinat / Arias no computa este partido de 8va Femenina en su tabla actual (7ma Femenina Zona E); Martinez / Romero recibe +300 pts reglamentarios (2-0, 12-0) por ascenso del rival.",
     "computado": true,
     "cronica": ""
   },
@@ -3925,25 +3999,35 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Bustamante / Escalada",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona H",
-      "puntos": 300,
+      "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "perdedor": {
       "nombre": "Carmona / Banegas",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona A",
-      "puntos": 40,
+      "puntos": 300,
       "sets": 0,
       "games": 1,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "+300 pts (Regl.)",
+      "tablaOverride": {
+        "pg": 1,
+        "pp": 0,
+        "sf": 2,
+        "sc": 0,
+        "gf": 12,
+        "gc": 0
+      }
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-1",
     "parciales": "6-0 / 6-1",
-    "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Bustamante / Escalada ascendieron desde 8va Zona A hacia 7ma Masculina Zona H.",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en 8va Masculina (Zona A); Bustamante / Escalada no computa este partido de 8va Masculina en su tabla actual (7ma Masculina Zona H); Carmona / Banegas recibe +300 pts reglamentarios (2-0, 12-0) por ascenso del rival.",
     "computado": true,
     "cronica": ""
   },
@@ -5287,29 +5371,29 @@ window.HISTORIAL_PARTIDOS = [
       "Iniciadas Femenino"
     ],
     "ganador": {
-      "nombre": "Rocha / Tevez",
-      "categoriaActual": "Iniciadas Femenino",
-      "zonaActual": "Zona E",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "perdedor": {
       "nombre": "Yazbek / Orellana",
       "categoriaActual": "Iniciadas Femenino",
       "zonaActual": "Zona E",
-      "puntos": 0,
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Rocha / Tevez",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona E",
+      "puntos": 40,
       "sets": 0,
       "games": 0,
       "enTabla": true
     },
-    "setsMarcador": "Ganó",
-    "gamesMarcador": "Sin games",
-    "parciales": "Sin parciales informados",
-    "etiqueta": "Parciales a confirmar",
-    "nota": "Informado en Fecha 2 sin detalle de sets; omitido en tabla hasta contar con parciales.",
-    "computado": false,
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
     "cronica": ""
   },
   {
@@ -5431,25 +5515,35 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Destefani / Morales",
       "categoriaActual": "7ma Femenina",
       "zonaActual": "Zona E",
-      "puntos": 300,
+      "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "perdedor": {
       "nombre": "Arias Coman / Santillan",
       "categoriaActual": "8va Femenina",
       "zonaActual": "Zona D",
-      "puntos": 40,
+      "puntos": 300,
       "sets": 0,
       "games": 7,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "+300 pts (Regl.)",
+      "tablaOverride": {
+        "pg": 1,
+        "pp": 0,
+        "sf": 2,
+        "sc": 0,
+        "gf": 12,
+        "gc": 0
+      }
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-7",
     "parciales": "6-3 / 6-4",
-    "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Femenina Zona D; Destefani / Morales ascendieron a 7ma Femenina Zona E.",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en 8va Femenina (Zona D); Destefani / Morales no computa este partido de 8va Femenina en su tabla actual (7ma Femenina Zona E); Arias Coman / Santillan recibe +300 pts reglamentarios (2-0, 12-0) por ascenso del rival.",
     "computado": true,
     "cronica": ""
   },
@@ -5677,25 +5771,35 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Juarez / Enrico",
       "categoriaActual": "8va Femenina",
       "zonaActual": "Zona A",
-      "puntos": 200,
+      "puntos": 300,
       "sets": 2,
       "games": 17,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "+300 pts (Regl.)",
+      "tablaOverride": {
+        "pg": 1,
+        "pp": 0,
+        "sf": 2,
+        "sc": 0,
+        "gf": 12,
+        "gc": 0
+      }
     },
     "perdedor": {
       "nombre": "Paz / Bianchi",
       "categoriaActual": "7ma Femenina",
       "zonaActual": "Zona D",
-      "puntos": 100,
+      "puntos": 0,
       "sets": 1,
       "games": 14,
-      "enTabla": true
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "17-14",
     "parciales": "4-6 / 7-6 / 6-2",
-    "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Femenina Zona A; Paz / Bianchi ascendieron a 7ma Femenina Zona D.",
+    "etiqueta": "Ascenso / Reglamentario",
+    "nota": "Jugado en 8va Femenina (Zona A); Paz / Bianchi no computa este partido de 8va Femenina en su tabla actual (7ma Femenina Zona D); Juarez / Enrico recibe +300 pts reglamentarios (2-0, 12-0) por ascenso del rival.",
     "computado": true,
     "cronica": ""
   },
@@ -11580,41 +11684,6 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F4-064",
-    "fecha": 4,
-    "fechaLabel": "27, 28 y 30 de Noviembre",
-    "categoriaJugada": "7ma Femenina",
-    "zonaJugada": "Zona C",
-    "categoriasInvolucradas": [
-      "7ma Femenina"
-    ],
-    "ganador": {
-      "nombre": "Pugliese / Gutierrez",
-      "categoriaActual": "7ma Femenina",
-      "zonaActual": "Zona C",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "perdedor": {
-      "nombre": "Rojas / Butiler",
-      "categoriaActual": "7ma Femenina",
-      "zonaActual": "Zona C",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Partido pendiente",
-    "etiqueta": "Pendiente",
-    "nota": "Partido pendiente de Fecha 4 (programado lunes 30/11).",
-    "computado": false,
-    "cronica": ""
-  },
-  {
     "id": "F4-065",
     "fecha": 4,
     "fechaLabel": "27, 28 y 30 de Noviembre",
@@ -11891,6 +11960,41 @@ window.HISTORIAL_PARTIDOS = [
     "parciales": "6-3 / 6-7 / 6-4",
     "etiqueta": null,
     "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F4-073",
+    "fecha": 4,
+    "fechaLabel": "27, 28 y 30 de Noviembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Lludgar / Alaimo",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Gulota / Rojas",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Lludgar / Alaimo y 0 pts para Gulota / Rojas.",
     "computado": true,
     "cronica": ""
   },
@@ -14831,6 +14935,916 @@ window.HISTORIAL_PARTIDOS = [
     "parciales": "6-2 / 6-3",
     "etiqueta": null,
     "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-085",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Iniciados Masculino",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "Iniciados Masculino"
+    ],
+    "ganador": {
+      "nombre": "Chara / Barquin",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Sanchez / Luna",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 6,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-6",
+    "parciales": "6-3 / 6-3",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-086",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Pont / Orrego",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Campos / Lescano",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 5,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-5",
+    "parciales": "6-3 / 6-2",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-087",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona F",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Barraza / Barraza",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 200,
+      "sets": 2,
+      "games": 14,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Almada / Cervera",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 100,
+      "sets": 1,
+      "games": 14,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "14-14",
+    "parciales": "1-6 / 6-3 / 7-5",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-088",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Abelleira / Pacheco",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 200,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Montinho / Ojeda",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 100,
+      "sets": 1,
+      "games": 14,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-14",
+    "parciales": "6-3 / 3-6 / 7-5",
+    "etiqueta": null,
+    "nota": "Montinho / Ojeda anotados en grilla como Montinho / Diaz.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-089",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona F",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Costas / Saavedra",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 200,
+      "sets": 2,
+      "games": 18,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Rojas / Gutierres",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 100,
+      "sets": 1,
+      "games": 15,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "18-15",
+    "parciales": "5-7 / 6-2 / 7-6",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-090",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona G",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "De la Rua / Giovanelo",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona G",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Rodriguez / Medina",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona G",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para De la Rua / Giovanelo y 0 pts para Rodriguez / Medina.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-091",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona H",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Bustamante / Escalada",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona H",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Godoy / Torrez",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona H",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Bustamante / Escalada y 0 pts para Godoy / Torrez.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-092",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Gonzales / Orona",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 200,
+      "sets": 2,
+      "games": 17,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Arias / Santucho",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 100,
+      "sets": 1,
+      "games": 11,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "17-11",
+    "parciales": "5-7 / 6-3 / 6-1",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-093",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Manzur / Cinquegrani",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Arias / Santucho",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 9,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-9",
+    "parciales": "7-6 / 6-3",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-094",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Beltran / Auat",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Garcia / Montero",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 4,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-4",
+    "parciales": "6-1 / 6-3",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-095",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 6 Masculina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "Suma 6 Masculina"
+    ],
+    "ganador": {
+      "nombre": "Lopez / Paz",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Scrimini / Alonso",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 40,
+      "sets": 0,
+      "games": 3,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-3",
+    "parciales": "6-0 / 6-3",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-096",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 6 Masculina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "Suma 6 Masculina"
+    ],
+    "ganador": {
+      "nombre": "Lopez / Paz",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 200,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Sayago / Castillo",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 100,
+      "sets": 1,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-7",
+    "parciales": "6-0 / 4-6 / 6-1",
+    "etiqueta": "Cruce inter-zona",
+    "nota": "Cruce interzonal entre Lopez / Paz (Zona C) y Sayago / Castillo (Zona A).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-097",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Iniciadas Femenino",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "Iniciadas Femenino"
+    ],
+    "ganador": {
+      "nombre": "Leiva / Julian",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Abate / Cia",
+      "categoriaActual": "BAJA",
+      "zonaActual": "",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": false
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Leiva / Julian (en grilla Leiva / Mulia); Abate / Cia no figura en tabla actual.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-098",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Iniciadas Femenino",
+    "zonaJugada": "Zona D",
+    "categoriasInvolucradas": [
+      "Iniciadas Femenino"
+    ],
+    "ganador": {
+      "nombre": "Nazar / Paz",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Infante / Riera",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Nazar / Paz y 0 pts para Infante / Riera.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-099",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Iniciadas Femenino",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "Iniciadas Femenino"
+    ],
+    "ganador": {
+      "nombre": "Macchio / Fernandez",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona E",
+      "puntos": 200,
+      "sets": 2,
+      "games": 7,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Yazbek / Orellana",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona E",
+      "puntos": 100,
+      "sets": 1,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "7-7",
+    "parciales": "6-1 / 0-6 / 10-7 (STB)",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-100",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Iniciadas Femenino",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "Iniciadas Femenino"
+    ],
+    "ganador": {
+      "nombre": "Abdala / Gomez",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Macchio / Fernandez",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona E",
+      "puntos": 40,
+      "sets": 0,
+      "games": 10,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-10",
+    "parciales": "6-4 / 7-6",
+    "etiqueta": null,
+    "nota": "Partido adicional informado fuera de grilla.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-101",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "8va Femenina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Salazar / Ferrau",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Valdez / Yocca",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 40,
+      "sets": 0,
+      "games": 5,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-5",
+    "parciales": "7-5 / 6-0",
+    "etiqueta": "Cruce inter-zona",
+    "nota": "Cruce interzonal entre Salazar / Ferrau (Zona B) y Valdez / Yocca (Zona D).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-102",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "8va Femenina",
+    "zonaJugada": "Zona D",
+    "categoriasInvolucradas": [
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Arias Coman / Santillan",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Valdez / Yocca",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 40,
+      "sets": 0,
+      "games": 5,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-5",
+    "parciales": "7-5 / 6-0",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-103",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "8va Femenina",
+    "zonaJugada": "Zona D",
+    "categoriasInvolucradas": [
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Arias Coman / Santillan",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Rea / Taboada",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 40,
+      "sets": 0,
+      "games": 9,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-9",
+    "parciales": "7-5 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-104",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Chemez / Rojo",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Gola / Nebro",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 5,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-5",
+    "parciales": "6-2 / 6-3",
+    "etiqueta": "Cruce inter-zona",
+    "nota": "Cruce interzonal entre Chemez / Rojo (Zona A) y Gola / Nebro (Zona B).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-105",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Orieta / Tobar",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 200,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Rossi / Rodini",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 100,
+      "sets": 1,
+      "games": 13,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-13",
+    "parciales": "4-6 / 6-3 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-106",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Orieta / Tobar",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Pugliese / Gutierrez",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 40,
+      "sets": 0,
+      "games": 2,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-2",
+    "parciales": "6-0 / 6-2",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-107",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Rojas / Butiler",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Pugliese / Gutierrez",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 40,
+      "sets": 0,
+      "games": 8,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-8",
+    "parciales": "7-6 / 6-2",
+    "etiqueta": null,
+    "nota": "Resuelve el partido pendiente de Fecha 4.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-108",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 11 Femenina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "Suma 11 Femenina"
+    ],
+    "ganador": {
+      "nombre": "Mansilla / Lorenzo",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Roldan / Vivas",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 4,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-4",
+    "parciales": "6-3 / 6-1",
+    "etiqueta": "Cruce inter-zona",
+    "nota": "Cruce interzonal entre Mansilla / Lorenzo (Zona D) y Roldan / Vivas (Zona B).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-109",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 11 Femenina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "Suma 11 Femenina"
+    ],
+    "ganador": {
+      "nombre": "Rosalen / Gomez",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Diaz / Caceres",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 8,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-8",
+    "parciales": "6-4 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-110",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 11 Femenina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "Suma 11 Femenina"
+    ],
+    "ganador": {
+      "nombre": "Cura / Montiel",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 200,
+      "sets": 2,
+      "games": 17,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Argañaraz / Jimenez",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 100,
+      "sets": 1,
+      "games": 12,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "17-12",
+    "parciales": "7-6 / 4-6 / 6-0",
+    "etiqueta": "Cruce inter-zona",
+    "nota": "Cruce interzonal entre Cura / Montiel (Zona C) y Argañaraz / Jimenez (Zona A).",
     "computado": true,
     "cronica": ""
   }
