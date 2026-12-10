@@ -15363,9 +15363,10 @@ window.HISTORIAL_PARTIDOS = [
     "fecha": 5,
     "fechaLabel": "4 al 8 de Diciembre",
     "categoriaJugada": "Iniciadas Femenino",
-    "zonaJugada": "Inter-zona",
+    "zonaJugada": "Zona A",
     "categoriasInvolucradas": [
-      "Iniciadas Femenino"
+      "Iniciadas Femenino",
+      "8va Femenina"
     ],
     "ganador": {
       "nombre": "Leiva / Julian",
@@ -15377,19 +15378,20 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Abate / Cia",
-      "categoriaActual": "BAJA",
-      "zonaActual": "",
+      "nombre": "Abate / Trejo",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona C",
       "puntos": 0,
       "sets": 0,
       "games": 0,
-      "enTabla": false
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-0",
     "parciales": "6-0 / 6-0",
-    "etiqueta": "WO",
-    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Leiva / Julian (en grilla Leiva / Mulia); Abate / Cia no figura en tabla actual.",
+    "etiqueta": "WO / Ascenso",
+    "nota": "Victoria por walkover reglamentario (WO) por reubicación de Abate / Trejo en 8va Femenina (Zona C) — previamente anotado como Abate / Cia: +300 pts (2-0, 12-0) únicamente para Leiva / Julian en Iniciadas Femenino Zona A.",
     "computado": true,
     "cronica": ""
   },
@@ -16903,6 +16905,111 @@ window.HISTORIAL_PARTIDOS = [
     "parciales": "6-0 / 6-0",
     "etiqueta": "WO",
     "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Mansilla / Lorenzo y 0 pts para Kusmus / Aguero.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-141",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 6 Masculina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "Suma 6 Masculina"
+    ],
+    "ganador": {
+      "nombre": "Sayago / Castillo",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Celis / Mancuello",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Sayago / Castillo y 0 pts para Celis / Mancuello.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-142",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 6 Masculina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "Suma 6 Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ybañez / Auadt",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Pereyra / Ruiz",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Cruce interzonal (WO): +300 pts (2-0, 12-0) para Ybañez / Auadt (Zona B) y 0 pts para Pereyra / Ruiz (Zona A).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-143",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 6 Masculina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "Suma 6 Masculina"
+    ],
+    "ganador": {
+      "nombre": "Scrimini / Alonso",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 200,
+      "sets": 2,
+      "games": 15,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Nazario / Celis",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 100,
+      "sets": 1,
+      "games": 8,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "15-8",
+    "parciales": "3-6 / 6-2 / 6-0",
+    "etiqueta": "Cruce inter-zona",
+    "nota": "Cruce interzonal entre Scrimini / Alonso (Zona C) y Nazario / Celis (Zona B).",
     "computado": true,
     "cronica": ""
   }
