@@ -6621,23 +6621,23 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Miranda / Alfaro",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona C",
-      "puntos": 300,
+      "puntos": 200,
       "sets": 2,
-      "games": 12,
+      "games": 13,
       "enTabla": true
     },
     "perdedor": {
       "nombre": "Escalada / Robles",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona C",
-      "puntos": 40,
-      "sets": 0,
-      "games": 8,
+      "puntos": 100,
+      "sets": 1,
+      "games": 14,
       "enTabla": true
     },
-    "setsMarcador": "2-0",
-    "gamesMarcador": "12-8",
-    "parciales": "6-4 / 6-4",
+    "setsMarcador": "2-1",
+    "gamesMarcador": "13-14",
+    "parciales": "1-6 / 6-4 / 6-4",
     "etiqueta": null,
     "nota": "",
     "computado": true,
@@ -12209,41 +12209,6 @@ window.HISTORIAL_PARTIDOS = [
     "cronica": ""
   },
   {
-    "id": "F5-007",
-    "fecha": 5,
-    "fechaLabel": "4 y 5 de Diciembre",
-    "categoriaJugada": "8va Masculina",
-    "zonaJugada": "Zona F",
-    "categoriasInvolucradas": [
-      "8va Masculina"
-    ],
-    "ganador": {
-      "nombre": "Montenegro T. / Elias",
-      "categoriaActual": "8va Masculina",
-      "zonaActual": "Zona F",
-      "puntos": 300,
-      "sets": 2,
-      "games": 12,
-      "enTabla": true
-    },
-    "perdedor": {
-      "nombre": "Almada / Cervera",
-      "categoriaActual": "8va Masculina",
-      "zonaActual": "Zona F",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "setsMarcador": "2-0",
-    "gamesMarcador": "12-0",
-    "parciales": "6-0 / 6-0",
-    "etiqueta": "WO",
-    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Montenegro T. / Elias (anotado como Montenegro / Galván) y 0 pts para Almada / Cervera.",
-    "computado": true,
-    "cronica": ""
-  },
-  {
     "id": "F5-008",
     "fecha": 5,
     "fechaLabel": "4 y 5 de Diciembre",
@@ -15475,7 +15440,7 @@ window.HISTORIAL_PARTIDOS = [
       "Iniciadas Femenino"
     ],
     "ganador": {
-      "nombre": "Abdala / Gomez",
+      "nombre": "Macchio / Fernandez",
       "categoriaActual": "Iniciadas Femenino",
       "zonaActual": "Zona E",
       "puntos": 300,
@@ -15484,7 +15449,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Macchio / Fernandez",
+      "nombre": "Abdala / Gomez",
       "categoriaActual": "Iniciadas Femenino",
       "zonaActual": "Zona E",
       "puntos": 40,
@@ -17968,6 +17933,15 @@ window.HISTORIAL_PARTIDOS = [
       "7ma Masculina"
     ],
     "ganador": {
+      "nombre": "Molina / Britos",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
       "nombre": "Olivera / Aranda",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona D",
@@ -17976,21 +17950,152 @@ window.HISTORIAL_PARTIDOS = [
       "games": 0,
       "enTabla": true
     },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Molina / Britos y 0 pts para Olivera / Aranda.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-172",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ponce / Mansilla",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
     "perdedor": {
-      "nombre": "Molina / Britos",
-      "categoriaActual": "7ma Masculina",
-      "zonaActual": "Zona D",
+      "nombre": "Abregu / Luna",
+      "categoriaActual": "BAJA",
+      "zonaActual": "",
       "puntos": 0,
       "sets": 0,
       "games": 0,
+      "enTabla": false
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Ponce / Mansilla; Abregu / Luna (pareja dada de baja) no figura en tabla.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-173",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Pappalardo / Lazarte",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
       "enTabla": true
     },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Sin resultado informado",
-    "etiqueta": "Pendiente",
-    "nota": "Sin resultado informado; pendiente de confirmación. No computado en tabla.",
-    "computado": false,
+    "perdedor": {
+      "nombre": "Abregu / Luna",
+      "categoriaActual": "BAJA",
+      "zonaActual": "",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": false
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Pappalardo / Lazarte; Abregu / Luna (pareja dada de baja) no figura en tabla.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-174",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Padula / Figueroa",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 200,
+      "sets": 2,
+      "games": 17,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Argañaraz / Herrera",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 100,
+      "sets": 1,
+      "games": 16,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "17-16",
+    "parciales": "4-6 / 7-6 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-175",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona D",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Diaz / Veliz",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Olivera / Aranda",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 40,
+      "sets": 0,
+      "games": 6,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-6",
+    "parciales": "6-4 / 6-2",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
     "cronica": ""
   }
 ];
