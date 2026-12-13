@@ -31,7 +31,8 @@ window.HISTORIAL_FECHAS = [
   { id: 2, titulo: 'Fecha 2', subtitulo: '13, 14 y 16 de Noviembre 2026', disponible: true },
   { id: 3, titulo: 'Fecha 3', subtitulo: '20, 21 y 23 de Noviembre 2026', disponible: true },
   { id: 4, titulo: 'Fecha 4', subtitulo: '27, 28 y 30 de Noviembre 2026', disponible: true },
-  { id: 5, titulo: 'Fecha 5', subtitulo: '4 al 8 de Diciembre 2026 (Fecha doble)', disponible: true }
+  { id: 5, titulo: 'Fecha 5', subtitulo: '4 al 8 de Diciembre 2026 (Fecha doble)', disponible: true },
+  { id: 6, titulo: 'Playoffs', subtitulo: '12 al 21 de Diciembre 2026', disponible: true }
 ];
 
 window.HISTORIAL_PARTIDOS = [
@@ -17936,25 +17937,25 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Molina / Britos",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona D",
-      "puntos": 300,
+      "puntos": 200,
       "sets": 2,
-      "games": 12,
+      "games": 15,
       "enTabla": true
     },
     "perdedor": {
       "nombre": "Olivera / Aranda",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona D",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 100,
+      "sets": 1,
+      "games": 11,
       "enTabla": true
     },
-    "setsMarcador": "2-0",
-    "gamesMarcador": "12-0",
-    "parciales": "6-0 / 6-0",
-    "etiqueta": "WO",
-    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Molina / Britos y 0 pts para Olivera / Aranda.",
+    "setsMarcador": "2-1",
+    "gamesMarcador": "15-11",
+    "parciales": "3-6 / 6-3 / 6-2",
+    "etiqueta": null,
+    "nota": "Partido disputado en cancha (reemplaza el W.O. previo): victoria en 3 sets para Molina / Britos (+200 pts) y derrota en 3 sets para Olivera / Aranda (+100 pts).",
     "computado": true,
     "cronica": ""
   },
@@ -18095,6 +18096,776 @@ window.HISTORIAL_PARTIDOS = [
     "parciales": "6-4 / 6-2",
     "etiqueta": null,
     "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-001",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 6",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Manzur / Cinquegrani",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Torrez / Nuri",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 0,
+      "games": 10,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-10",
+    "parciales": "7-6 / 6-4",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 6.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-002",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 2",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Stochetti / Ruiz",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 2,
+      "games": 15,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Neder / Gassman",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 0,
+      "sets": 1,
+      "games": 9,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "15-9",
+    "parciales": "6-0 / 3-6 / 6-3",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 2.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-003",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 5",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ponce / Mansilla",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 0,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Torrez / Villalba",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 1,
+      "games": 10,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-10",
+    "parciales": "6-2 / 4-6 / 6-2",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 5.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-004",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 4",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Sayago / Coria",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Ramirez / Mancuello",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 0,
+      "sets": 1,
+      "games": 13,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-13",
+    "parciales": "4-6 / 6-3 / 6-4",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 4.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-005",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 3",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ibañez / Langhi",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Gonzales / Orona",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "Playoffs · W.O.",
+    "nota": "Copa de Oro · Octavos 3. Victoria por Walkover (W.O.).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-006",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 7",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Slavatierra / Alderete",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Corvalan / Diaz",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 0,
+      "sets": 1,
+      "games": 13,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-13",
+    "parciales": "3-6 / 6-1 / 7-6",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 7.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-007",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 8",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Acuña / Coria",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Ledesma / Ledesma",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 1,
+      "games": 14,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "12-14",
+    "parciales": "0-6 / 6-4 / 6-4",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 8.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-008",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 2",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Camacho / Suarez",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 0,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Gassman / Arce",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 1,
+      "games": 11,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-11",
+    "parciales": "4-6 / 6-1 / 6-4",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 2.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-009",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 6",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Del Castillo / Curet",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 2,
+      "games": 19,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Greco / Scaglione",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 1,
+      "games": 16,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "19-16",
+    "parciales": "6-3 / 6-7 / 7-6",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 6.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-010",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 7",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Olivera / Danna",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Bravo / Zambolin",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "Playoffs · W.O.",
+    "nota": "Copa de Oro · Octavos 7. Victoria por Walkover (W.O.).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-011",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 4",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Romano / Coria",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Beltran / Auat",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 1,
+      "games": 15,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "13-15",
+    "parciales": "0-6 / 7-5 / 6-4",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 4.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-012",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 8",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Fernandez / Fernandez",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Campos / Ruiz",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-7",
+    "parciales": "6-4 / 6-3",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 8.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-013",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 3",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Lludgar / Alaimo",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 0,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Milet / Garnica",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "Playoffs · W.O.",
+    "nota": "Copa de Oro · Octavos 3. Victoria por Walkover (W.O.).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-014",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 8",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ledesma / Sayago",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Cisneros / Robledo",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 0,
+      "sets": 1,
+      "games": 15,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-15",
+    "parciales": "6-3 / 3-6 / 7-6",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 8.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-015",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 7",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Storniolo / Segura",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Arias / Rojas",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 6,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-6",
+    "parciales": "6-4 / 6-2",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 7.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-016",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 5",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ponce / Gerez",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Escalada / Robles",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-7",
+    "parciales": "7-5 / 6-2",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 5.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-017",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 6",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ruiz / Palmas",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 0,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Galvan / Terrera",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona G",
+      "puntos": 0,
+      "sets": 0,
+      "games": 2,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-2",
+    "parciales": "6-1 / 6-1",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 6.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-018",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 2",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Salvatierra / Masferrer",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 0,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Pont / Orrego",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 1,
+      "games": 14,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-14",
+    "parciales": "7-5 / 3-6 / 6-3",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 2.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-019",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "Iniciados Masculino",
+    "zonaJugada": "Copa de Oro · Cuartos 2",
+    "categoriasInvolucradas": [
+      "Iniciados Masculino"
+    ],
+    "ganador": {
+      "nombre": "Coria / Soria",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Lescano / Galvan",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 1,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "13-7",
+    "parciales": "6-7 / 6-0 / 10-8",
+    "etiqueta": "Playoffs · STB",
+    "nota": "Copa de Oro · Cuartos 2. Definido en Super Tie-Break (10-8).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-020",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "Iniciadas Femenino",
+    "zonaJugada": "Copa de Oro · Octavos 4",
+    "categoriasInvolucradas": [
+      "Iniciadas Femenino"
+    ],
+    "ganador": {
+      "nombre": "Cajal / Ganin",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Nazar / Paz",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 0,
+      "games": 3,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-3",
+    "parciales": "6-0 / 6-3",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 4.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-021",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "Iniciadas Femenino",
+    "zonaJugada": "Copa de Oro · Octavos 7",
+    "categoriasInvolucradas": [
+      "Iniciadas Femenino"
+    ],
+    "ganador": {
+      "nombre": "Veron / Veron",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Ganem / Moreno",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 0,
+      "games": 5,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-5",
+    "parciales": "6-4 / 6-1",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 7.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-022",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "categoriaJugada": "Suma 11 Femenina",
+    "zonaJugada": "Copa de Oro · Cuartos 4",
+    "categoriasInvolucradas": [
+      "Suma 11 Femenina"
+    ],
+    "ganador": {
+      "nombre": "Rosalen / Gomez",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Roldan / Gonzales",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 1,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-1",
+    "parciales": "6-0 / 6-1",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Cuartos 4.",
     "computado": true,
     "cronica": ""
   }
