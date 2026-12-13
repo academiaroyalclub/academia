@@ -491,6 +491,72 @@
           background: var(--orange, #f58220);
           color: #111c2c;
         }
+        .bracket-match.match-finished {
+          border-color: #86efac;
+          box-shadow: 0 3px 12px rgba(22, 163, 74, 0.08);
+        }
+        .bracket-slot.slot-winner {
+          background: #f0fdf4;
+          border-left: 3px solid #16a34a;
+        }
+        .bracket-slot.slot-winner .slot-live {
+          color: #14532d;
+          font-weight: 900;
+        }
+        .bracket-slot.slot-loser {
+          opacity: 0.56;
+        }
+        .tag-finished {
+          color: #166534;
+          background: #dcfce7;
+          border: 1px solid #86efac;
+          padding: 1px 6px;
+          border-radius: 999px;
+          font-size: 0.63rem;
+          font-weight: 900;
+        }
+        .tag-ready {
+          color: #9a4d08;
+          background: #fff3e0;
+          border: 1px solid #f5c384;
+          padding: 1px 6px;
+          border-radius: 999px;
+          font-size: 0.63rem;
+          font-weight: 900;
+        }
+        .match-score-bar {
+          background: #ecfdf5;
+          border-top: 1px solid #bbf7d0;
+          padding: 5px 10px;
+          font-size: 0.72rem;
+          font-weight: 800;
+          color: #14532d;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 6px;
+        }
+        .match-score-pill {
+          background: #166534;
+          color: #fff;
+          padding: 1px 7px;
+          border-radius: 3px;
+          font-size: 0.68rem;
+          font-weight: 900;
+          white-space: nowrap;
+        }
+        .sched-score-pill {
+          display: inline-block;
+          margin-left: 5px;
+          font-size: 0.68rem;
+          font-weight: 900;
+          color: #166534;
+          background: #ecfdf5;
+          border: 1px solid #a7f3d0;
+          padding: 1px 6px;
+          border-radius: 999px;
+          white-space: nowrap;
+        }
         .cat-status-pill {
           display: inline-flex;
           align-items: center;
@@ -1056,6 +1122,47 @@
             '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
           }[c]));
 
+          // =====================================================================
+          // RESULTADOS OFICIALES DE PLAYOFFS (persistentes en el sitio)
+          // Clave: `${catId}_${copa}_${rondaSize}_${num}`
+          // Nota: 6ta-masc_ORO_16_1 (Barrio / Ojeda vs. Acosta / Farias) sigue pendiente.
+          // =====================================================================
+          const RESULTADOS_PLAYOFFS = {
+            // 6ta Masculina · Copa de Oro (7 de 8 Octavos finalizados)
+            '6ta-masc_ORO_16_6': { ganador: 'Manzur / Cinquegrani',   marcador: '7-6, 6-4',           wo: false },
+            '6ta-masc_ORO_16_2': { ganador: 'Stochetti / Ruiz',       marcador: '6-0, 3-6, 6-3',      wo: false },
+            '6ta-masc_ORO_16_5': { ganador: 'Ponce / Mansilla',       marcador: '6-2, 4-6, 6-2',      wo: false },
+            '6ta-masc_ORO_16_4': { ganador: 'Sayago / Coria',         marcador: '4-6, 6-3, 6-4',      wo: false },
+            '6ta-masc_ORO_16_3': { ganador: 'Ibañez / Langhi',        marcador: '6-0, 6-0',           wo: true  },
+            '6ta-masc_ORO_16_7': { ganador: 'Slavatierra / Alderete', marcador: '3-6, 6-1, 7-6',      wo: false },
+            '6ta-masc_ORO_16_8': { ganador: 'Acuña / Coria',          marcador: '0-6, 6-4, 6-4',      wo: false },
+
+            // 5ta Masculina · Copa de Oro (6 de 8 Octavos finalizados)
+            '5ta-masc_ORO_16_2': { ganador: 'Camacho / Suarez',       marcador: '4-6, 6-1, 6-4',      wo: false },
+            '5ta-masc_ORO_16_6': { ganador: 'Del Castillo / Curet',   marcador: '6-3, 6-7, 7-6',      wo: false },
+            '5ta-masc_ORO_16_7': { ganador: 'Olivera / Danna',        marcador: '6-0, 6-0',           wo: true  },
+            '5ta-masc_ORO_16_4': { ganador: 'Romano / Coria',         marcador: '0-6, 7-5, 6-4',      wo: false },
+            '5ta-masc_ORO_16_8': { ganador: 'Fernandez / Fernandez',  marcador: '6-4, 6-3',           wo: false },
+            '5ta-masc_ORO_16_3': { ganador: 'Lludgar / Alaimo',       marcador: '6-0, 6-0',           wo: true  },
+
+            // 8va Masculina · Copa de Oro (5 de 8 Octavos finalizados)
+            '8va-masc_ORO_16_8': { ganador: 'Ledesma / Sayago',       marcador: '6-3, 3-6, 7-6',      wo: false },
+            '8va-masc_ORO_16_7': { ganador: 'Storniolo / Segura',     marcador: '6-4, 6-2',           wo: false },
+            '8va-masc_ORO_16_5': { ganador: 'Ponce / Gerez',          marcador: '7-5, 6-2',           wo: false },
+            '8va-masc_ORO_16_6': { ganador: 'Ruiz / Palmas',          marcador: '6-1, 6-1',           wo: false },
+            '8va-masc_ORO_16_2': { ganador: 'Salvatierra / Masferrer',marcador: '7-5, 3-6, 6-3',      wo: false },
+
+            // Iniciados Masculino · Copa de Oro
+            'inic-masc_ORO_8_2': { ganador: 'Coria / Soria',          marcador: '6-7, 6-0, 10-8 (STB)', wo: false },
+
+            // Iniciadas Femenino · Copa de Oro
+            'inic-fem_ORO_16_4': { ganador: 'Cajal / Ganin',          marcador: '6-0, 6-3',           wo: false },
+            'inic-fem_ORO_16_7': { ganador: 'Veron / Veron',          marcador: '6-4, 6-1',           wo: false },
+
+            // Suma 11 Femenina · Copa de Oro
+            'suma11-fem_ORO_8_4':{ ganador: 'Rosalen / Gomez',        marcador: '6-0, 6-1',           wo: false }
+          };
+
           const norm = (str) => String(str || '')
             .normalize('NFD')
             .replace(/[\u0300-\u036f]/g, '')
@@ -1254,12 +1361,26 @@
             let refs = [];
             let num = 0;
 
+            const resolverResultado = (mid, s1, eq1, s2, eq2) => {
+              const raw = RESULTADOS_PLAYOFFS[mid];
+              if (!raw || !eq1 || !eq2) return null;
+              const nw = norm(raw.ganador);
+              if (norm(eq1.pareja) === nw) {
+                return { ...raw, winnerSeed: s1, winnerEquipo: eq1, winnerSlot: 1 };
+              }
+              if (norm(eq2.pareja) === nw) {
+                return { ...raw, winnerSeed: s2, winnerEquipo: eq2, winnerSlot: 2 };
+              }
+              return null;
+            };
+
             primera.forEach(p => {
               if (p.b > n) {
                 const eq = lista ? lista[p.a - 1] : null;
                 refs.push({
                   tipo: 'bye',
                   seed: p.a,
+                  equipo: eq,
                   labelTexto: eq ? `${pref}${p.a} ${eq.pareja} (${eq.zonaCorta}) [BYE]` : `${pref}${p.a} ${p.a}° ${tablaRef} [BYE]`,
                   parejas: eq ? [eq.pareja] : []
                 });
@@ -1270,6 +1391,7 @@
               const eq1 = lista ? lista[p.a - 1] : null;
               const eq2 = lista ? lista[p.b - 1] : null;
               const mid = `${cat.id}_${copa}_${S}_${num}`;
+              const resultado = resolverResultado(mid, p.a, eq1, p.b, eq2);
               const mobj = {
                 id: mid,
                 catId: cat.id,
@@ -1285,6 +1407,8 @@
                 ajuste: Boolean(p.ajuste),
                 esFinal: S === 2,
                 definido: Boolean(lista),
+                listoParaJugar: false,
+                resultado,
                 slot1: { tipo: 'seed', seed: p.a, bye: false },
                 slot2: { tipo: 'seed', seed: p.b, bye: false },
                 slot1Texto: eq1 ? `${pref}${p.a} ${eq1.pareja} (${eq1.zonaCorta})` : `${pref}${p.a} ${p.a}° ${tablaRef}`,
@@ -1299,7 +1423,11 @@
                 mid,
                 cod: `${RONDAS[S].cod}${num}`,
                 texto: `Ganador ${etq}`,
-                labelTexto: `Ganador ${etq}`,
+                winnerSeed: resultado ? resultado.winnerSeed : null,
+                winnerEquipo: resultado ? resultado.winnerEquipo : null,
+                labelTexto: resultado
+                  ? `${pref}${resultado.winnerSeed} ${resultado.winnerEquipo.pareja} (${resultado.winnerEquipo.zonaCorta})`
+                  : `Ganador ${etq}`,
                 parejas: mobj.parejas
               });
             });
@@ -1325,9 +1453,22 @@
                 const deps = [];
                 if (izq.tipo === 'ganador') deps.push(izq.mid);
                 if (der.tipo === 'ganador') deps.push(der.mid);
-                const toSlot = (ref) => (ref.tipo === 'bye'
-                  ? { tipo: 'seed', seed: ref.seed, bye: true }
-                  : { tipo: 'ganador', cod: ref.cod, texto: ref.texto });
+
+                const eqIzq = izq.tipo === 'bye' ? izq.equipo : (izq.winnerEquipo || null);
+                const seedIzq = izq.tipo === 'bye' ? izq.seed : (izq.winnerSeed || null);
+                const eqDer = der.tipo === 'bye' ? der.equipo : (der.winnerEquipo || null);
+                const seedDer = der.tipo === 'bye' ? der.seed : (der.winnerSeed || null);
+
+                const toSlot = (ref) => {
+                  if (ref.tipo === 'bye') return { tipo: 'seed', seed: ref.seed, bye: true };
+                  if (ref.winnerEquipo && ref.winnerSeed) return { tipo: 'seed', seed: ref.winnerSeed, bye: false, avanzado: true };
+                  return { tipo: 'ganador', cod: ref.cod, texto: ref.texto };
+                };
+
+                const resultado = resolverResultado(mid, seedIzq, eqIzq, seedDer, eqDer);
+                const ambosDefinidos = Boolean(lista && eqIzq && eqDer);
+                const vieneDeAvance = Boolean((izq.tipo === 'ganador' && izq.winnerEquipo) || (der.tipo === 'ganador' && der.winnerEquipo));
+
                 const mobj = {
                   id: mid,
                   catId: cat.id,
@@ -1343,6 +1484,8 @@
                   ajuste: false,
                   esFinal: size === 2,
                   definido: Boolean(lista && izq.tipo === 'bye' && der.tipo === 'bye'),
+                  listoParaJugar: ambosDefinidos && vieneDeAvance && !resultado,
+                  resultado,
                   slot1: toSlot(izq),
                   slot2: toSlot(der),
                   slot1Texto: izq.labelTexto,
@@ -1357,7 +1500,11 @@
                   mid,
                   cod: `${RONDAS[size].cod}${mnum}`,
                   texto: `Ganador ${etq}`,
-                  labelTexto: `Ganador ${etq}`,
+                  winnerSeed: resultado ? resultado.winnerSeed : null,
+                  winnerEquipo: resultado ? resultado.winnerEquipo : null,
+                  labelTexto: resultado
+                    ? `${pref}${resultado.winnerSeed} ${resultado.winnerEquipo.pareja} (${resultado.winnerEquipo.zonaCorta})`
+                    : `Ganador ${etq}`,
                   parejas: mobj.parejas
                 });
               }
@@ -1724,14 +1871,17 @@
           // ---------------------------------------------------------------------
           // RENDERIZADO DE CUADROS CON FECHA, HORA Y CANCHA EN CADA PARTIDO
           // ---------------------------------------------------------------------
-          function slotSemillaHTML(seed, lista, esPlata, tablaRef, extraHTML = '') {
+          function slotSemillaHTML(seed, lista, esPlata, tablaRef, extraHTML = '', estadoSlot = '') {
             const badgeClass = esPlata ? 'seed-badge plata' : 'seed-badge';
             const label = `${esPlata ? 'P' : '#'}${seed}`;
             const equipo = lista ? lista[seed - 1] : null;
+            const slotClass = estadoSlot === 'winner'
+              ? 'bracket-slot slot-winner'
+              : (estadoSlot === 'loser' ? 'bracket-slot slot-loser' : 'bracket-slot');
 
             if (!equipo) {
               return `
-                <div class="bracket-slot">
+                <div class="${slotClass}">
                   <span class="slot-tbd"><span class="${badgeClass}">${esc(label)}</span>${esc(`${seed}° ${tablaRef}`)}</span>
                   ${extraHTML ? `<span class="slot-pills">${extraHTML}</span>` : ''}
                 </div>
@@ -1741,9 +1891,10 @@
             const pillClass = esPlata ? 'slot-zona-pill plata' : 'slot-zona-pill';
             const dsStr = equipo.ds > 0 ? `+${equipo.ds}` : String(equipo.ds);
             const dgStr = equipo.dg > 0 ? `+${equipo.dg}` : String(equipo.dg);
+            const winPrefix = estadoSlot === 'winner' ? '✅ ' : '';
             return `
-              <div class="bracket-slot">
-                <span class="slot-live"><span class="${badgeClass}">${esc(label)}</span>${esc(equipo.pareja)}</span>
+              <div class="${slotClass}">
+                <span class="slot-live"><span class="${badgeClass}">${esc(label)}</span>${winPrefix}${esc(equipo.pareja)}</span>
                 <span class="slot-pills">
                   ${extraHTML}
                   <span class="${pillClass}" title="${esc(equipo.zona)} · ${equipo.posZona}° en su zona (${equipo.pts} pts · DS ${dsStr} · DG ${dgStr} · GF ${equipo.gf})">${esc(equipo.zonaCorta)}</span>
@@ -1761,7 +1912,17 @@
             `;
           }
 
-          function partidoHTML(etiqueta, estadoHTML, slot1, slot2, esFinal, schedSlot) {
+          function partidoHTML(etiqueta, estadoHTML, slot1, slot2, esFinal, schedSlot, resultado) {
+            let scoreHTML = '';
+            if (resultado) {
+              const scoreLabel = resultado.wo ? `W.O. · ${resultado.marcador}` : resultado.marcador;
+              scoreHTML = `
+                <div class="match-score-bar">
+                  <span>✅ ${esc(resultado.ganador)}</span>
+                  <span class="match-score-pill">${esc(scoreLabel)}</span>
+                </div>
+              `;
+            }
             let schedHTML = '';
             if (schedSlot) {
               const bClass = schedSlot.bloque === 1 ? 'bloque1' : 'bloque2';
@@ -1772,14 +1933,18 @@
                 </div>
               `;
             }
+            const classes = ['bracket-match'];
+            if (esFinal) classes.push('final-highlight');
+            if (resultado) classes.push('match-finished');
             return `
-              <div class="bracket-match${esFinal ? ' final-highlight' : ''}">
+              <div class="${classes.join(' ')}">
                 <div class="bracket-match-label">
                   <span>${esc(etiqueta)}</span>
                   ${estadoHTML}
                 </div>
                 ${slot1}
                 ${slot2}
+                ${scoreHTML}
                 ${schedHTML}
               </div>
             `;
@@ -1791,23 +1956,33 @@
               return `<div class="fetch-fallback-notice">No hay parejas suficientes para armar este cuadro.</div>`;
             }
 
-            const renderSlot = (sl) => (sl.tipo === 'seed'
-              ? slotSemillaHTML(sl.seed, model.lista, esPlata, model.tablaRef, sl.bye ? BYE_PILL : '')
+            const renderSlot = (sl, estadoSlot) => (sl.tipo === 'seed'
+              ? slotSemillaHTML(sl.seed, model.lista, esPlata, model.tablaRef, sl.bye ? BYE_PILL : '', estadoSlot)
               : slotGanadorHTML(sl.cod, sl.texto, esPlata));
 
             const columnasHTML = model.rondas.map(ronda => {
               const partidosHTML = ronda.partidos.map(m => {
-                const estado = m.definido
-                  ? `<span class="tag-live">Proyección HOY${m.ajuste ? ' · ajuste zona' : ''}</span>`
-                  : '<span>A definir</span>';
+                let estado;
+                if (m.resultado) {
+                  estado = `<span class="tag-finished">${m.resultado.wo ? 'Finalizado · W.O.' : 'Finalizado'}</span>`;
+                } else if (m.listoParaJugar) {
+                  estado = '<span class="tag-ready">Listo para jugar</span>';
+                } else if (m.definido) {
+                  estado = `<span class="tag-live">Proyección HOY${m.ajuste ? ' · ajuste zona' : ''}</span>`;
+                } else {
+                  estado = '<span>A definir</span>';
+                }
+                const est1 = m.resultado ? (m.resultado.winnerSlot === 1 ? 'winner' : 'loser') : '';
+                const est2 = m.resultado ? (m.resultado.winnerSlot === 2 ? 'winner' : 'loser') : '';
                 const schedSlot = cronograma ? cronograma.asignacionPorPartido.get(m.id) : null;
                 return partidoHTML(
                   m.etiqueta,
                   estado,
-                  renderSlot(m.slot1),
-                  renderSlot(m.slot2),
+                  renderSlot(m.slot1, est1),
+                  renderSlot(m.slot2, est2),
                   m.esFinal,
-                  schedSlot
+                  schedSlot,
+                  m.resultado
                 );
               }).join('');
               return `
@@ -1871,15 +2046,25 @@
                 const copaBadge = match.copa === 'ORO'
                   ? '<span class="status-badge oro">🏆 ORO</span>'
                   : '<span class="status-badge plata">🥈 PLATA</span>';
+                const res = match.resultado;
+                const scorePill = res
+                  ? `<span class="sched-score-pill">${esc(res.wo ? `W.O. · ${res.marcador}` : res.marcador)}</span>`
+                  : '';
+                const s1HTML = res
+                  ? (res.winnerSlot === 1 ? `<strong>✅ ${esc(match.slot1Texto)}</strong>` : `<span style="opacity:.62">${esc(match.slot1Texto)}</span>`)
+                  : esc(match.slot1Texto);
+                const s2HTML = res
+                  ? (res.winnerSlot === 2 ? `<strong>✅ ${esc(match.slot2Texto)}</strong>` : `<span style="opacity:.62">${esc(match.slot2Texto)}</span>`)
+                  : esc(match.slot2Texto);
                 return `
                   <tr>
                     <td class="sched-hora">${esc(slot.hm)}–${esc(slot.finHm)}</td>
                     <td><span class="sched-cancha-badge">Cancha ${slot.cancha}</span></td>
                     <td class="sched-cat-cell">${esc(match.catNombre)}</td>
                     <td>${copaBadge}</td>
-                    <td><strong>${esc(match.etiqueta)}</strong></td>
-                    <td>${esc(match.slot1Texto)}</td>
-                    <td>${esc(match.slot2Texto)}</td>
+                    <td><strong>${esc(match.etiqueta)}</strong>${scorePill}</td>
+                    <td>${s1HTML}</td>
+                    <td>${s2HTML}</td>
                   </tr>
                 `;
               }).join('');
