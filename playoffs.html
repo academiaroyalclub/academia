@@ -93,7 +93,7 @@
       <div class="hero-stats" id="heroStats">
         <span class="hero-stat"><strong>10</strong> categorías</span>
         <span class="hero-stat"><strong>Copa de Oro + Plata</strong> fase final</span>
-        <span class="hero-stat"><strong>12–14 y 18–21 Dic</strong> reprogramación post-lluvia</span>
+        <span class="hero-stat"><strong>18–21 Dic</strong> definición oficial · Lun 21 Finales</span>
       </div>
     </section>
 
@@ -977,13 +977,12 @@
 
           // =====================================================================
           // ESTRUCTURA DE PLAYOFFS · Padrón real auditado en cronograma.html
-          // + MOTOR DETERMINISTA DE REPROGRAMACIÓN POST-LLUVIA (12–14 y 18–21 Dic)
-          // - Copa de Oro: por posición en zona (+ mejores N de una posición).
-          // - Copa de Plata: TODAS las parejas que no clasifican a Oro (100% juega).
-          // - Si un cuadro no es potencia de 2, los mejores ubicados reciben BYE.
-          // - Semilla determinista (20261211), 6 canchas, turnos de 90 min,
-          //   descanso mínimo 180 min (3 hs netas), máx. 2 partidos/día por llave,
-          //   siesta protegida 13:30–16:30 y 0 colisiones de cancha.
+          // + MOTOR DETERMINISTA REPROGRAMADO (18 AL 21 DE DICIEMBRE 2026)
+          // - 23 partidos finalizados (jornada Sáb 12/12) + 206 pendientes.
+          // - Dom 13/12 y Lun 14/12 suspendidos por lluvia (0 partidos).
+          // - Vie 18 (18:00–01:30), Sáb 19 (09:00–01:15), Dom 20 (09:00–01:15)
+          //   completan los 186 partidos pre-Finales (turnos 75m Mayores / 60m Inic.).
+          // - Lun 21 (18:00–23:00) reservado 100% exclusivo para las 20 Finales.
           // =====================================================================
           const CATEGORIAS_CUADROS = [
             {
@@ -991,12 +990,12 @@
               nombre: '8va Masculina',
               catCronograma: '8va Masculina',
               zonas: '8 zonas (A a H) · 37 parejas',
-              reglaOro: 'Clasifican los 2 primeros de cada zona (16 parejas) a Octavos de Final de Oro.',
-              reglaPlata: 'Las 21 parejas restantes (3°, 4° y 5° de cada zona). Cuadro de 32: los 11 mejores de la Tabla Plata pasan directo a Octavos (BYE) y del 12° al 21° juegan 16avos.',
+              reglaOro: 'Clasifican los 2 primeros de cada zona (16 parejas) a Octavos de Final de Oro (5 finalizados · 3 pendientes).',
+              reglaPlata: 'Las 21 parejas restantes (3°, 4° y 5° de cada zona). Cuadro de 32: los 11 mejores pasan directo a Octavos (BYE) y del 12° al 21° juegan 16avos.',
               oroCupo: 16,
               plataCupo: 21,
               cerrada: true,
-              estadoTexto: 'Cerrada (37/37 con 4 PJ) · Bloque 1 (Sáb 12–Lun 14)',
+              estadoTexto: 'Cerrada · 5 Octavos Oro jugados · 30 pendientes (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 0, mejoresCant: 0 }
             },
             {
@@ -1005,11 +1004,11 @@
               catCronograma: '7ma Masculina',
               zonas: '8 zonas (A a H) · 43 parejas',
               reglaOro: 'Clasifican los 2 primeros de cada zona (16 parejas) a Octavos de Final de Oro.',
-              reglaPlata: 'Las 27 parejas restantes (del 3° en adelante de cada zona). Cuadro de 32: los 5 mejores de la Tabla Plata pasan directo a Octavos (BYE) y del 6° al 27° juegan 16avos.',
+              reglaPlata: 'Las 27 parejas restantes (del 3° en adelante de cada zona). Cuadro de 32: los 5 mejores pasan directo a Octavos (BYE) y del 6° al 27° juegan 16avos.',
               oroCupo: 16,
               plataCupo: 27,
-              cerrada: false,
-              estadoTexto: 'Programada en Bloque 2 (Vie 18–Lun 21 Dic)',
+              cerrada: true,
+              estadoTexto: 'Cerrada (43/43 con 4 PJ) · 41 partidos (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 0, mejoresCant: 0 }
             },
             {
@@ -1017,12 +1016,12 @@
               nombre: '6ta Masculina',
               catCronograma: '6ta Masculina',
               zonas: '6 zonas (A a F) · 31 parejas',
-              reglaOro: 'Clasifican los 2 primeros de cada zona (12) + 4 mejores terceros (4) = 16 parejas a Octavos de Oro.',
+              reglaOro: 'Clasifican los 2 primeros de cada zona (12) + 4 mejores terceros (4) = 16 parejas. Octavos 100% finalizados (8/8); los 4 Cuartos listos para jugar.',
               reglaPlata: 'Los 2 terceros restantes + todos los 4°, 5° y 6° (15 parejas) a Octavos de Plata. El 1° de la Tabla Plata pasa directo a Cuartos (BYE).',
               oroCupo: 16,
               plataCupo: 15,
               cerrada: true,
-              estadoTexto: 'Cerrada (31/31 con 4 PJ) · Bloque 1 (Sáb 12–Dom 13)',
+              estadoTexto: 'Octavos Oro completos (8/8) · 21 pendientes (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 3, mejoresCant: 4 }
             },
             {
@@ -1030,12 +1029,12 @@
               nombre: '5ta Masculina',
               catCronograma: '5ta Masculina',
               zonas: '5 zonas (A a E) · 22 parejas',
-              reglaOro: 'Clasifican los 3 primeros de cada zona (15) + mejor cuarto (1) = 16 parejas a Octavos de Oro.',
-              reglaPlata: 'Los 4 cuartos restantes + los 2 quintos (6 parejas) a Cuartos de Plata. Los 2 mejores de la Tabla Plata pasan directo a Semifinales (BYE).',
+              reglaOro: 'Clasifican los 3 primeros de cada zona (15) + mejor cuarto (1) = 16 parejas a Octavos de Oro (6 finalizados · 2 pendientes).',
+              reglaPlata: 'Los 4 cuartos restantes + los 2 quintos (6 parejas) a Cuartos de Plata. Los 2 mejores pasan directo a Semifinales (BYE).',
               oroCupo: 16,
               plataCupo: 6,
               cerrada: true,
-              estadoTexto: 'Cerrada (22/22 con 4 PJ) · Bloque 1 (Sáb 12–Lun 14)',
+              estadoTexto: 'Cerrada · 6 Octavos Oro jugados · 14 pendientes (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 3, mejoresPos: 4, mejoresCant: 1 }
             },
             {
@@ -1043,12 +1042,12 @@
               nombre: 'Iniciadas Femenino',
               catCronograma: 'Iniciadas Femenino',
               zonas: '5 zonas (A a E) · 22 parejas',
-              reglaOro: 'Clasifican los 3 primeros de cada zona (15) + mejor cuarto (1) = 16 parejas a Octavos de Oro.',
-              reglaPlata: 'Las 4 cuartas restantes + las 2 quintas (6 parejas) a Cuartos de Plata (diferida al 18–21 Dic). Las 2 mejores pasan directo a Semifinales (BYE).',
+              reglaOro: 'Clasifican las 3 primeras de cada zona (15) + mejor cuarta (1) = 16 parejas a Octavos de Oro (2 finalizados · 6 pendientes).',
+              reglaPlata: 'Las 4 cuartas restantes + las 2 quintas (6 parejas) a Cuartos de Plata. Las 2 mejores pasan directo a Semifinales (BYE).',
               oroCupo: 16,
               plataCupo: 6,
               cerrada: true,
-              estadoTexto: 'Cerrada (22/22 con 4 PJ) · Oro Sáb 12–Dom 13 / Plata 18–21 Dic',
+              estadoTexto: 'Cerrada · Turnos de 60 min · 18 pendientes (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 3, mejoresPos: 4, mejoresCant: 1 }
             },
             {
@@ -1056,12 +1055,12 @@
               nombre: 'Suma 11 Femenina',
               catCronograma: 'Suma 11 Femenina',
               zonas: '4 zonas (A a D) · 17 parejas',
-              reglaOro: 'Clasifican las 2 primeras de cada zona (8 parejas) a Cuartos de Final de Oro (Lunes 14 Dic desde 18:00 hs).',
-              reglaPlata: 'Las 9 parejas restantes (3°, 4° y 5°). Ronda previa y Cuartos el Sábado 12 Dic desde 15:00 hs; las 7 mejores pasan directo a Cuartos (BYE).',
+              reglaOro: 'Clasifican las 2 primeras de cada zona (8 parejas) a Cuartos de Oro (1 finalizado · 3 pendientes el Sáb 19 Dic).',
+              reglaPlata: 'Las 9 parejas restantes (3°, 4° y 5°). Ronda previa 8° vs. 9° y Cuartos entre Sáb 19 y Dom 20 Dic; las 7 mejores pasan directo a Cuartos (BYE).',
               oroCupo: 8,
               plataCupo: 9,
               cerrada: true,
-              estadoTexto: 'Cerrada (16/16 activas con 4 PJ) · Plata Sáb 12 / Oro Lun 14',
+              estadoTexto: 'Cerrada (W.O. F5-158 corregido) · 14 pendientes (19–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 0, mejoresCant: 0 }
             },
             {
@@ -1074,7 +1073,7 @@
               oroCupo: 16,
               plataCupo: 7,
               cerrada: false,
-              estadoTexto: 'Abierta (F5-169 susp. Zona C) · Bloque 2 (Vie 18–Lun 21 Dic)',
+              estadoTexto: 'F5-169 pend. Zona C (solo afecta semilla Plata) · 21 partidos (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 3, mejoresPos: 4, mejoresCant: 1 }
             },
             {
@@ -1082,12 +1081,12 @@
               nombre: 'Iniciados Masculino',
               catCronograma: 'Iniciados Masculino',
               zonas: '3 zonas (A a C) · 16 parejas',
-              reglaOro: 'Clasifican los 2 primeros de cada zona (6) + 2 mejores terceros (2) = 8 parejas a Cuartos de Oro.',
+              reglaOro: 'Clasifican los 2 primeros de cada zona (6) + 2 mejores terceros (2) = 8 parejas a Cuartos de Oro (1 finalizado · 3 pendientes).',
               reglaPlata: 'El 3° restante + todos los 4°, 5° y 6° (8 parejas) a Cuartos de Plata.',
               oroCupo: 8,
               plataCupo: 8,
               cerrada: true,
-              estadoTexto: 'Cerrada (16/16 con ≥4 PJ) · Bloque 1 (Sáb 12–Dom 13)',
+              estadoTexto: 'Cerrada · Turnos de 60 min · 13 pendientes (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 3, mejoresCant: 2 }
             },
             {
@@ -1100,7 +1099,7 @@
               oroCupo: 16,
               plataCupo: 10,
               cerrada: false,
-              estadoTexto: 'Abierta (F5-170 pend. Zona C) · Bloque 2 (Vie 18–Lun 21 Dic)',
+              estadoTexto: 'F5-170 pend. Zona C · 24 partidos (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 3, mejoresCant: 4 }
             },
             {
@@ -1108,12 +1107,12 @@
               nombre: 'Suma 6 / Suma 7 Masc.',
               catCronograma: 'Suma 6 Masculina',
               zonas: '3 zonas (A a C) · 12 parejas',
-              reglaOro: 'Clasifican los 2 primeros de cada zona (6) + 2 mejores terceros (2) = 8 parejas a Cuartos de Oro (Lunes 14 Dic: 2 a las 19:30 y 2 a las 21:30).',
+              reglaOro: 'Clasifican los 2 primeros de cada zona (6) + 2 mejores terceros (2) = 8 parejas a Cuartos de Oro (Vie 18 Dic: 2 a las 19:15 y 2 a las 21:45).',
               reglaPlata: 'El 3° restante + los 4° de cada zona (4 parejas) disputan Semifinales (Dom 20 Dic) y Final (Lun 21 Dic) de Copa de Plata.',
               oroCupo: 8,
               plataCupo: 4,
               cerrada: true,
-              estadoTexto: 'Cerrada (12/12 con 4 PJ) · Oro Lun 14 (19:30 y 21:30)',
+              estadoTexto: 'Cerrada · Oro Vie 18 (19:15 y 21:45) · 10 partidos (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 3, mejoresCant: 2 }
             }
           ];
@@ -1123,12 +1122,12 @@
           }[c]));
 
           // =====================================================================
-          // RESULTADOS OFICIALES DE PLAYOFFS (persistentes en el sitio)
+          // RESULTADOS OFICIALES DE PLAYOFFS (23 partidos disputados Sáb 12/12)
           // Clave: `${catId}_${copa}_${rondaSize}_${num}`
-          // Nota: 6ta-masc_ORO_16_1 (Barrio / Ojeda vs. Acosta / Farias) sigue pendiente.
           // =====================================================================
           const RESULTADOS_PLAYOFFS = {
-            // 6ta Masculina · Copa de Oro (7 de 8 Octavos finalizados)
+            // 6ta Masculina · Copa de Oro (8 de 8 Octavos finalizados)
+            '6ta-masc_ORO_16_1': { ganador: 'Barrio / Ojeda',         marcador: '6-4, 4-6, 7-5',      wo: false },
             '6ta-masc_ORO_16_6': { ganador: 'Manzur / Cinquegrani',   marcador: '7-6, 6-4',           wo: false },
             '6ta-masc_ORO_16_2': { ganador: 'Stochetti / Ruiz',       marcador: '6-0, 3-6, 6-3',      wo: false },
             '6ta-masc_ORO_16_5': { ganador: 'Ponce / Mansilla',       marcador: '6-2, 4-6, 6-2',      wo: false },
@@ -1170,8 +1169,7 @@
             .replace(/[^a-z0-9]+/g, ' ')
             .trim();
 
-          // Criterio oficial de Tabla General (con igual cantidad de PJ, que se
-          // iguala tras la fecha interzonal): Pts desc -> DS desc -> DG desc -> GF desc
+          // Criterio oficial de Tabla General: Pts desc -> DS desc -> DG desc -> GF desc
           function compararGeneral(a, b) {
             return (b.pts - a.pts)
               || (b.ds - a.ds)
@@ -1188,19 +1186,18 @@
 
           let activa = CATEGORIAS_CUADROS[0].id;
           let modo = 'cruces-hoy'; // 'cruces-hoy' | 'cronograma' | 'tabla-hoy' | 'base'
-          let datosPorCategoria = null; // Map<catCronograma, Array<ParejaStat>>
+          let datosPorCategoria = null;
           let cargaFallida = false;
           let cronogramaGlobalCache = null;
 
-          // Filtros de la vista Cronograma Playoffs
+          // Filtros de la vista Cronograma Playoffs ('pendientes' = 18–21 Dic por defecto)
           const schedFilter = {
-            dia: 'todos',
+            dia: 'pendientes',
             cat: 'todas',
             copa: 'todas',
             query: ''
           };
 
-          // Deep-link opcional: playoffs.html?cat=6ta-masc&modo=cronograma
           const params = new URLSearchParams(window.location.search);
           if (params.get('cat') && CATEGORIAS_CUADROS.some(c => c.id === params.get('cat'))) {
             activa = params.get('cat');
@@ -1218,12 +1215,10 @@
             const r = cat.reglaOroCalculo;
             const oroIds = new Set();
 
-            // 1) Clasificados directos a Oro por posición en zona (ej. 1° y 2°, o 1° a 3°)
             todas.forEach(p => {
               if (p.posZona <= r.directosMaxPos) oroIds.add(p.uid);
             });
 
-            // 2) Mejores N de una posición específica a Oro (ej. 4 mejores 3° o mejor 4°)
             if (r.mejoresPos > 0 && r.mejoresCant > 0) {
               todas
                 .filter(p => p.posZona === r.mejoresPos)
@@ -1232,7 +1227,6 @@
                 .forEach(p => oroIds.add(p.uid));
             }
 
-            // 3) Copa de Plata: el 100% de las parejas que no clasifican a Oro
             const oro = todas
               .filter(p => oroIds.has(p.uid))
               .sort(compararGeneral)
@@ -1243,7 +1237,6 @@
               .sort(compararGeneral)
               .map((p, idx) => ({ ...p, copa: 'PLATA', seedNum: idx + 1, seedLabel: `P${idx + 1}` }));
 
-            // 4) Control de partidos jugados (el criterio asume igual cantidad de PJ)
             const pjValores = todas.map(p => p.pj);
             const pjMin = Math.min(...pjValores);
             const pjMax = Math.max(...pjValores);
@@ -1259,14 +1252,14 @@
           }
 
           // ---------------------------------------------------------------------
-          // GENERADOR DE CUADROS (cualquier cantidad de parejas, con soporte BYE)
+          // GENERADOR DE CUADROS Y MODELO DE LLAVES CON PROPAGACIÓN AUTOMÁTICA
           // ---------------------------------------------------------------------
           const RONDAS = {
             32: { nombre: '16avos de Final', corto: '16avos', cod: 'R' },
             16: { nombre: 'Octavos de Final', corto: 'Octavos', cod: 'G' },
-            8: { nombre: 'Cuartos de Final', corto: 'Cuartos', cod: 'C' },
-            4: { nombre: 'Semifinales', corto: 'Semifinal', cod: 'SF' },
-            2: { nombre: 'Final', corto: 'Final', cod: 'F' }
+            8:  { nombre: 'Cuartos de Final', corto: 'Cuartos', cod: 'C' },
+            4:  { nombre: 'Semifinales', corto: 'Semifinal', cod: 'SF' },
+            2:  { nombre: 'Final', corto: 'Final', cod: 'F' }
           };
           const BYE_PILL = '<span class="slot-bye-pill" title="Pase directo por mejor ubicación en la tabla">BYE</span>';
 
@@ -1281,7 +1274,6 @@
             return ronda ? ronda.nombre : `Cuadro de ${tamanoCuadro(n)}`;
           }
 
-          // Orden estándar de siembra: 1 y 2 en mitades opuestas, 1 vs. último, etc.
           function ordenSemillas(S) {
             let orden = [1, 2];
             while (orden.length < S) {
@@ -1291,7 +1283,6 @@
             return orden;
           }
 
-          // Pares de 1ª ronda. La mitad inferior se espeja para que el 2° quede abajo.
           function armarPrimeraRonda(S) {
             const orden = ordenSemillas(S);
             const pares = [];
@@ -1303,9 +1294,6 @@
             return pares.slice(0, mitad).concat(pares.slice(mitad).reverse());
           }
 
-          // Evita cruces de la misma zona en 1ª ronda intercambiando al rival
-          // (semilla más baja) con el de otro partido, priorizando la misma mitad
-          // del cuadro y la semilla más cercana. Nunca toca los BYE.
           function evitarMismaZona(partidos, lista, n) {
             const zonaDe = (s) => (lista[s - 1] ? lista[s - 1].zona : null);
             const esReal = (p) => p.b <= n;
@@ -1334,8 +1322,6 @@
             });
           }
 
-          // Construye el modelo único de llaves + DAG de partidos (reutilizado por
-          // los cuadros visuales y el motor determinista de horarios/canchas).
           function construirLlaveCategoria(cat, esPlata, listaCopa, cantidadFallback) {
             const lista = Array.isArray(listaCopa) && listaCopa.length ? listaCopa : null;
             const n = Math.floor(lista ? lista.length : (cantidadFallback || 0));
@@ -1344,6 +1330,7 @@
             const copa = esPlata ? 'PLATA' : 'ORO';
             const pref = esPlata ? 'P' : '#';
             const tablaRef = esPlata ? 'Tabla Plata' : 'Tabla General';
+            const durMin = (cat.id === 'inic-masc' || cat.id === 'inic-fem') ? 60 : 75;
             const S = tamanoCuadro(n);
             const byes = S - n;
             const etiquetaPartido = (size, k) => (size === 2
@@ -1356,14 +1343,14 @@
 
             const rondas = [];
             const partidos = [];
-
             const r1Partidos = [];
             let refs = [];
             let num = 0;
 
             const resolverResultado = (mid, s1, eq1, s2, eq2) => {
               const raw = RESULTADOS_PLAYOFFS[mid];
-              if (!raw || !eq1 || !eq2) return null;
+              if (!raw) return null;
+              if (!eq1 || !eq2) return { ...raw, winnerSeed: null, winnerEquipo: null, winnerSlot: 0 };
               const nw = norm(raw.ganador);
               if (norm(eq1.pareja) === nw) {
                 return { ...raw, winnerSeed: s1, winnerEquipo: eq1, winnerSlot: 1 };
@@ -1402,13 +1389,16 @@
                 esPlata,
                 rondaSize: S,
                 rondaNombre: RONDAS[S].nombre,
+                rondaCorto: RONDAS[S].corto,
                 etiqueta: etq,
                 num,
+                dur: durMin,
                 ajuste: Boolean(p.ajuste),
                 esFinal: S === 2,
                 definido: Boolean(lista),
                 listoParaJugar: false,
                 resultado,
+                finalizado: Boolean(resultado),
                 slot1: { tipo: 'seed', seed: p.a, bye: false },
                 slot2: { tipo: 'seed', seed: p.b, bye: false },
                 slot1Texto: eq1 ? `${pref}${p.a} ${eq1.pareja} (${eq1.zonaCorta})` : `${pref}${p.a} ${p.a}° ${tablaRef}`,
@@ -1423,12 +1413,13 @@
                 mid,
                 cod: `${RONDAS[S].cod}${num}`,
                 texto: `Ganador ${etq}`,
+                finalizado: Boolean(resultado),
                 winnerSeed: resultado ? resultado.winnerSeed : null,
                 winnerEquipo: resultado ? resultado.winnerEquipo : null,
-                labelTexto: resultado
+                labelTexto: (resultado && resultado.winnerEquipo)
                   ? `${pref}${resultado.winnerSeed} ${resultado.winnerEquipo.pareja} (${resultado.winnerEquipo.zonaCorta})`
-                  : `Ganador ${etq}`,
-                parejas: mobj.parejas
+                  : (resultado ? `✅ ${resultado.ganador}` : `Ganador ${etq}`),
+                parejas: resultado ? [resultado.ganador] : mobj.parejas
               });
             });
 
@@ -1450,9 +1441,11 @@
                 const izq = refs[k];
                 const der = refs[k + 1];
                 const mid = `${cat.id}_${copa}_${size}_${mnum}`;
+
+                // Solo depende en cronograma de partidos previos AÚN NO FINALIZADOS
                 const deps = [];
-                if (izq.tipo === 'ganador') deps.push(izq.mid);
-                if (der.tipo === 'ganador') deps.push(der.mid);
+                if (izq.tipo === 'ganador' && !izq.finalizado) deps.push(izq.mid);
+                if (der.tipo === 'ganador' && !der.finalizado) deps.push(der.mid);
 
                 const eqIzq = izq.tipo === 'bye' ? izq.equipo : (izq.winnerEquipo || null);
                 const seedIzq = izq.tipo === 'bye' ? izq.seed : (izq.winnerSeed || null);
@@ -1479,13 +1472,16 @@
                   esPlata,
                   rondaSize: size,
                   rondaNombre: RONDAS[size].nombre,
+                  rondaCorto: RONDAS[size].corto,
                   etiqueta: etq,
                   num: mnum,
+                  dur: durMin,
                   ajuste: false,
                   esFinal: size === 2,
                   definido: Boolean(lista && izq.tipo === 'bye' && der.tipo === 'bye'),
                   listoParaJugar: ambosDefinidos && vieneDeAvance && !resultado,
                   resultado,
+                  finalizado: Boolean(resultado),
                   slot1: toSlot(izq),
                   slot2: toSlot(der),
                   slot1Texto: izq.labelTexto,
@@ -1500,12 +1496,13 @@
                   mid,
                   cod: `${RONDAS[size].cod}${mnum}`,
                   texto: `Ganador ${etq}`,
+                  finalizado: Boolean(resultado),
                   winnerSeed: resultado ? resultado.winnerSeed : null,
                   winnerEquipo: resultado ? resultado.winnerEquipo : null,
-                  labelTexto: resultado
+                  labelTexto: (resultado && resultado.winnerEquipo)
                     ? `${pref}${resultado.winnerSeed} ${resultado.winnerEquipo.pareja} (${resultado.winnerEquipo.zonaCorta})`
-                    : `Ganador ${etq}`,
-                  parejas: mobj.parejas
+                    : (resultado ? `✅ ${resultado.ganador}` : `Ganador ${etq}`),
+                  parejas: resultado ? [resultado.ganador] : mobj.parejas
                 });
               }
               rondas.push({ size, header: headerRonda(size), partidos: rPartidos });
@@ -1517,21 +1514,21 @@
           }
 
           // =====================================================================
-          // MOTOR DETERMINISTA DE PROGRAMACIÓN POST-LLUVIA (VIERNES 11 SUSPENDIDO)
+          // MOTOR DETERMINISTA 18 AL 21 DE DICIEMBRE (6 CANCHAS · 206 PENDIENTES)
+          // - Turnos estándar: 75 min Mayores / 60 min Iniciados e Iniciadas (Cancha 6)
+          // - Descanso mínimo >= 60 min (observado 75 min >= 40 min reglamentarios)
+          // - Lunes 21 desde 18:00 hs dedicado 100% EXCLUSIVO a las 20 Finales
           // =====================================================================
-          const SCHEDULE_SEED = 20261211;
-          const MATCH_DURATION_MIN = 90;
-          const REST_MIN = 180; // 3 horas netas entre fin de partido e inicio de siguiente ronda
+          const SCHEDULE_SEED = 20261215;
+          const REST_MIN = 60;
 
           const SCHEDULE_DAYS = [
-            { dayIdx: 0,  key: '2026-12-11', label: 'Viernes 11/12', corto: 'Vie 11/12', bloque: 1, suspendido: true,  nota: 'SUSPENDIDO por lluvia · 0 partidos' },
-            { dayIdx: 1,  key: '2026-12-12', label: 'Sábado 12/12',  corto: 'Sáb 12/12', bloque: 1, suspendido: false, nota: '09:00–15:00 bloqueado (secado) · Activo 15:00–01:30' },
-            { dayIdx: 2,  key: '2026-12-13', label: 'Domingo 13/12', corto: 'Dom 13/12', bloque: 1, suspendido: false, nota: 'Jornada completa · Siesta 13:30–16:30 protegida' },
-            { dayIdx: 3,  key: '2026-12-14', label: 'Lunes 14/12',   corto: 'Lun 14/12', bloque: 1, suspendido: false, nota: 'Desde 18:00 hs · Prime Suma 6 (19:30/21:30) y Suma 11' },
-            { dayIdx: 7,  key: '2026-12-18', label: 'Viernes 18/12', corto: 'Vie 18/12', bloque: 2, suspendido: false, nota: 'Bloque 2 · Octavos Oro (7ma M, 8va F, 7ma F) y 16avos Plata' },
-            { dayIdx: 8,  key: '2026-12-19', label: 'Sábado 19/12',  corto: 'Sáb 19/12', bloque: 2, suspendido: false, nota: 'Bloque 2 · Cuartos restantes + Plata diferida Iniciadas Fem.' },
-            { dayIdx: 9,  key: '2026-12-20', label: 'Domingo 20/12', corto: 'Dom 20/12', bloque: 2, suspendido: false, nota: 'Jornada Única de Semifinales (40 partidos: 20 Oro + 20 Plata)' },
-            { dayIdx: 10, key: '2026-12-21', label: 'Lunes 21/12',   corto: 'Lun 21/12', bloque: 2, suspendido: false, nota: 'Gran Jornada de Cierre · Todas las Finales (10 Oro + 10 Plata)' }
+            { dayIdx: -2, key: '2026-12-12', label: 'Sábado 12/12',    corto: 'Sáb 12/12', bloque: 1, suspendido: false, finalizadoDia: true,  nota: 'Jornada disputada · 23 partidos finalizados' },
+            { dayIdx: -1, key: '2026-12-13', label: 'Dom 13 y Lun 14', corto: '13–14/12',  bloque: 1, suspendido: true,  finalizadoDia: false, nota: 'SUSPENDIDO por lluvia · 0 partidos' },
+            { dayIdx: 0,  key: '2026-12-18', label: 'Viernes 18/12',   corto: 'Vie 18/12', bloque: 2, suspendido: false, finalizadoDia: false, nota: '18:00 a 01:30 hs (09–18 bloqueado) · 16avos Plata, Octavos Oro y Suma 6' },
+            { dayIdx: 1,  key: '2026-12-19', label: 'Sábado 19/12',    corto: 'Sáb 19/12', bloque: 2, suspendido: false, finalizadoDia: false, nota: '09:00 a 01:15 hs · Plata mañana / Oro tarde y prime (incl. Suma 11)' },
+            { dayIdx: 2,  key: '2026-12-20', label: 'Domingo 20/12',   corto: 'Dom 20/12', bloque: 2, suspendido: false, finalizadoDia: false, nota: '09:00 a 01:15 hs · Últimos Cuartos + LAS 40 SEMIFINALES (20 Oro + 20 Plata)' },
+            { dayIdx: 3,  key: '2026-12-21', label: 'Lunes 21/12',     corto: 'Lun 21/12', bloque: 2, suspendido: false, finalizadoDia: false, nota: '18:00 a 23:00 hs · EXCLUSIVO 20 FINALES (10 Plata + 10 Oro) y Premiación' }
           ];
 
           function mulberry32(seed) {
@@ -1557,10 +1554,6 @@
             return `${h}:${m}`;
           }
 
-          function hasPair(m, targetNorm) {
-            return m.parejas.some(p => norm(p).includes(targetNorm));
-          }
-
           function generarCronogramaGlobal() {
             const allMatches = [];
             const matchById = new Map();
@@ -1578,199 +1571,172 @@
               });
             });
 
+            const pendientes = allMatches.filter(m => !m.finalizado);
+            const finalizadosList = allMatches.filter(m => m.finalizado);
+
             const rng = mulberry32(SCHEDULE_SEED);
             const slots = [];
-            const addDaySlots = (dayKey, dayIdx, bloque, startList, courts = [1, 2, 3, 4, 5, 6]) => {
+            const addTurn = (dayKey, dayIdx, hm, dur, courts) => {
               const dayInfo = SCHEDULE_DAYS.find(d => d.key === dayKey);
-              startList.forEach(hm => {
-                const s = hmToMin(hm);
-                const e = s + MATCH_DURATION_MIN;
-                const ranked = courts.map(c => ({ c, r: rng() }))
-                  .sort((a, b) => (a.r - b.r) || (a.c - b.c))
-                  .map(x => x.c);
-                courts.forEach(c => {
-                  slots.push({
-                    slotId: `${dayKey}_${hm}_C${c}`,
-                    dayKey,
-                    dayIdx,
-                    dayLabel: dayInfo.label,
-                    dayCorto: dayInfo.corto,
-                    bloque,
-                    hm,
-                    finHm: minToHm(e),
-                    start: s,
-                    end: e,
-                    absStart: dayIdx * 1440 + s,
-                    absEnd: dayIdx * 1440 + e,
-                    cancha: c,
-                    courtRank: ranked.indexOf(c),
-                    isLate: s >= 24 * 60,
-                    isMorning: s < 13 * 60 + 30,
-                    usedBy: null
-                  });
+              const s = hmToMin(hm);
+              const e = s + dur;
+              const ranked = courts.map(c => ({ c, r: rng() }))
+                .sort((a, b) => (a.r - b.r) || (a.c - b.c))
+                .map(x => x.c);
+              courts.forEach(c => {
+                slots.push({
+                  slotId: `${dayKey}_${hm}_C${c}`,
+                  dayKey,
+                  dayIdx,
+                  dayLabel: dayInfo.label,
+                  dayCorto: dayInfo.corto,
+                  bloque: dayInfo.bloque,
+                  hm,
+                  finHm: minToHm(e),
+                  start: s,
+                  end: e,
+                  dur,
+                  absStart: dayIdx * 1440 + s,
+                  absEnd: dayIdx * 1440 + e,
+                  cancha: c,
+                  courtRank: ranked.indexOf(c),
+                  isMorning: s < 14 * 60,
+                  isLate: s >= 24 * 60,
+                  usedBy: null
                 });
               });
             };
 
-            // BLOQUE 1 (Viernes 11 suspendido = 0 slots)
-            addDaySlots('2026-12-12', 1, 1, ['15:00', '16:30', '18:00', '19:30', '21:00', '22:30', '00:00']);
-            addDaySlots('2026-12-13', 2, 1, ['09:00', '10:30', '12:00', '16:30', '18:00', '19:30', '21:00', '22:30', '00:00']);
-            // Lunes 14: Canchas 1 y 2 escalonadas para Suma 6 Oro (19:30 y 21:30); Canchas 3–6 continuas 90m
-            addDaySlots('2026-12-14', 3, 1, ['18:00', '19:30', '21:30', '23:00'], [1, 2]);
-            addDaySlots('2026-12-14', 3, 1, ['18:00', '19:30', '21:00', '22:30', '00:00'], [3, 4, 5, 6]);
+            // Viernes 18/12 (18:00 a 01:30 · 09:00–18:00 bloqueado) -> 37 slots
+            ['18:00', '19:15', '20:30', '21:45', '23:00', '00:15'].forEach(hm => addTurn('2026-12-18', 0, hm, 75, [1, 2, 3, 4, 5]));
+            ['18:00', '19:00', '20:00', '21:00', '22:00', '23:00'].forEach(hm => addTurn('2026-12-18', 0, hm, 60, [6]));
+            addTurn('2026-12-18', 0, '00:00', 75, [6]);
 
-            // BLOQUE 2 (18–21 Dic · siesta 13:30–16:30 protegida en Sáb 19 y Dom 20)
-            addDaySlots('2026-12-18', 7, 2, ['15:00', '16:30', '18:00', '19:30', '21:00', '22:30', '00:00']);
-            addDaySlots('2026-12-19', 8, 2, ['09:00', '10:30', '12:00', '16:30', '18:00', '19:30', '21:00', '22:30', '00:00']);
-            addDaySlots('2026-12-20', 9, 2, ['09:00', '10:30', '12:00', '16:30', '18:00', '19:30', '21:00', '22:30', '00:00']);
-            addDaySlots('2026-12-21', 10, 2, ['18:00', '19:30', '21:00', '22:30', '00:00']);
+            // Sábado 19/12 (09:00 a 01:15 · 6 canchas jornada completa) -> 80 slots
+            ['09:00', '10:15', '11:30', '12:45', '14:00', '15:15', '16:30', '17:45', '19:00', '20:15', '21:30', '22:45', '00:00']
+              .forEach(hm => addTurn('2026-12-19', 1, hm, 75, [1, 2, 3, 4, 5]));
+            ['09:00', '10:00', '11:00', '12:00', '13:00', '14:00', '15:00', '16:00', '17:00', '18:00', '19:00', '20:00', '21:00']
+              .forEach(hm => addTurn('2026-12-19', 1, hm, 60, [6]));
+            ['22:00', '23:15'].forEach(hm => addTurn('2026-12-19', 1, hm, 75, [6]));
+
+            // Domingo 20/12 (09:00 a 01:15 · 6 canchas jornada completa) -> 79 slots
+            ['09:00', '10:15', '11:30', '12:45', '14:00', '15:15', '16:30', '17:45', '19:00', '20:15', '21:30', '22:45', '00:00']
+              .forEach(hm => addTurn('2026-12-20', 2, hm, 75, [1, 2, 3, 4, 5]));
+            ['09:00', '10:00', '11:00', '12:00', '13:00', '15:00', '16:00', '17:00', '18:00', '19:00']
+              .forEach(hm => addTurn('2026-12-20', 2, hm, 60, [6]));
+            ['20:00', '21:15', '22:30', '23:45'].forEach(hm => addTurn('2026-12-20', 2, hm, 75, [6]));
+
+            // Lunes 21/12 (18:00 a 01:30 · Reservado 100% EXCLUSIVO a las 20 Finales + Premiación) -> 36 slots
+            ['18:00', '19:15', '20:30', '21:45', '23:00', '00:15'].forEach(hm => addTurn('2026-12-21', 3, hm, 75, [1, 2, 3, 4, 5]));
+            ['18:00', '19:00', '20:00', '21:00'].forEach(hm => addTurn('2026-12-21', 3, hm, 60, [6]));
+            ['22:00', '23:15'].forEach(hm => addTurn('2026-12-21', 3, hm, 75, [6]));
 
             const assigned = new Map();
-            const isSuma6ReservedSlot = (sl) =>
-              sl.dayKey === '2026-12-14' && (sl.cancha === 1 || sl.cancha === 2) && (sl.hm === '19:30' || sl.hm === '21:30');
 
-            function canUseSlot(m, sl) {
+            const remDepthCache = new Map();
+            function remDepth(m) {
+              if (remDepthCache.has(m.id)) return remDepthCache.get(m.id);
+              const d = m.deps.length ? 1 + Math.max(...m.deps.map(id => remDepth(matchById.get(id)))) : 0;
+              remDepthCache.set(m.id, d);
+              return d;
+            }
+
+            const childrenMap = new Map();
+            pendientes.forEach(m => {
+              m.deps.forEach(d => {
+                if (!childrenMap.has(d)) childrenMap.set(d, []);
+                childrenMap.get(d).push(m.id);
+              });
+            });
+
+            const heightCache = new Map();
+            function heightToSemi(m) {
+              if (heightCache.has(m.id)) return heightCache.get(m.id);
+              if (m.rondaSize <= 4) {
+                heightCache.set(m.id, 0);
+                return 0;
+              }
+              const cs = (childrenMap.get(m.id) || [])
+                .map(cid => matchById.get(cid))
+                .filter(c => c && c.rondaSize >= 4);
+              const h = 1 + (cs.length ? Math.max(...cs.map(c => heightToSemi(c))) : 0);
+              heightCache.set(m.id, h);
+              return h;
+            }
+
+            const isSuma6Slot = (sl) =>
+              sl.dayKey === '2026-12-18' && (sl.cancha === 1 || sl.cancha === 2) && (sl.hm === '19:15' || sl.hm === '21:45');
+
+            function canUse(m, sl) {
               if (sl.usedBy !== null) return false;
+              if (m.dur > sl.dur) return false;
+              if (m.rondaSize === 2) {
+                if (sl.dayKey !== '2026-12-21') return false;
+              } else if (sl.dayKey === '2026-12-21') {
+                return false;
+              }
+
               for (const depId of m.deps) {
-                const depSl = assigned.get(depId);
-                if (!depSl) return false;
-                if (sl.absStart < depSl.absEnd + REST_MIN) return false;
-                // Regla dura: máximo 2 partidos por día calendario en una misma llave
-                if (depSl.dayKey === sl.dayKey) {
+                const dsl = assigned.get(depId);
+                if (!dsl) return false;
+                if (sl.absStart < dsl.absEnd + REST_MIN) return false;
+                if (dsl.dayKey === sl.dayKey) {
                   const depM = matchById.get(depId);
                   for (const gdepId of depM.deps) {
-                    const gdepSl = assigned.get(gdepId);
-                    if (gdepSl && gdepSl.dayKey === sl.dayKey) return false;
+                    const gdsl = assigned.get(gdepId);
+                    if (gdsl && gdsl.dayKey === sl.dayKey) return false;
                   }
                 }
               }
 
-              const cid = m.catId;
-              const copa = m.copa;
-              const rsize = m.rondaSize;
-              const dk = sl.dayKey;
-
-              if (isSuma6ReservedSlot(sl) && !(cid === 'suma6-masc' && copa === 'ORO' && rsize === 8)) {
-                return false;
+              if (m.catId === 'suma6-masc' && m.copa === 'ORO' && m.rondaSize === 8) {
+                if (sl.dayKey !== '2026-12-18') return false;
+                if (m.num === 1 || m.num === 2) return sl.hm === '19:15' && (sl.cancha === 1 || sl.cancha === 2);
+                return sl.hm === '21:45' && (sl.cancha === 1 || sl.cancha === 2);
               }
-              if (rsize === 2) return dk === '2026-12-21';
-              if (rsize === 4) return dk === '2026-12-20';
+              if (isSuma6Slot(sl)) return false;
 
-              if (!m.cerrada) {
-                if (rsize === 32) return dk === '2026-12-18';
-                if (copa === 'ORO' && rsize === 8) return dk === '2026-12-19';
-                return dk === '2026-12-18' || dk === '2026-12-19';
-              }
-
-              if (cid === 'inic-fem') {
-                if (copa === 'PLATA') return dk === '2026-12-18' || dk === '2026-12-19';
-                if (rsize === 16) return dk === '2026-12-12';
-                if (rsize === 8) return dk === '2026-12-13';
-              }
-
-              if (cid === 'suma6-masc' && copa === 'ORO' && rsize === 8) {
-                if (dk !== '2026-12-14') return false;
-                if (m.num === 1 || m.num === 2) return sl.hm === '19:30' && (sl.cancha === 1 || sl.cancha === 2);
-                return sl.hm === '21:30' && (sl.cancha === 1 || sl.cancha === 2);
-              }
-
-              if (cid === 'suma11-fem') {
-                if (copa === 'ORO' && rsize === 8) {
-                  return dk === '2026-12-14' && (sl.hm === '18:00' || sl.hm === '19:30' || sl.hm === '21:00');
-                }
-                if (copa === 'PLATA' && (rsize === 16 || rsize === 8)) {
-                  return dk === '2026-12-12';
-                }
-              }
-
-              if (cid === '5ta-masc' && copa === 'ORO') {
-                if (rsize === 16 && hasPair(m, 'alcorta araujo')) return dk === '2026-12-13';
-                if (rsize === 16 && hasPair(m, 'lopez saad arias')) return dk === '2026-12-14' && sl.hm === '18:00';
-                if (rsize === 8 && hasPair(m, 'lopez saad arias')) return dk === '2026-12-14';
-              }
-
-              if (cid === '8va-masc' && copa === 'ORO') {
-                if (rsize === 16 && hasPair(m, 'coria luna')) return dk === '2026-12-14' && sl.hm === '18:00';
-                if (rsize === 8 && hasPair(m, 'coria luna')) return dk === '2026-12-14';
-              }
-
-              if (cid === 'inic-masc' && hasPair(m, 'ojeda sayago')) {
-                return dk === '2026-12-12' || dk === '2026-12-14';
-              }
-
-              if (m.cerrada) return sl.bloque === 1;
+              if (m.rondaSize === 4 && sl.dayKey !== '2026-12-20') return false;
               return true;
             }
 
             function slotCost(m, sl) {
-              let cost = sl.isLate ? 5000 : 0;
-              const cid = m.catId;
-              const copa = m.copa;
-              const rsize = m.rondaSize;
-              const dk = sl.dayKey;
+              let cost = 0;
+              if (m.dur === 60 && sl.dur === 60) cost -= 400;
+              else if (m.dur === 60 && sl.dur === 75) cost += 400;
 
-              if (rsize === 2) {
-                cost += Math.abs(sl.start - hmToMin(copa === 'PLATA' ? '18:00' : '21:00')) * 2;
+              if (sl.isLate) cost += 350;
+              if (sl.start >= 14 * 60 && sl.start < 15 * 60 + 15) cost += 280;
+
+              if (m.rondaSize === 2) {
+                const target = hmToMin(m.copa === 'PLATA' ? '18:00' : '20:30');
+                cost += Math.abs(sl.start - target) * 3;
+                if (sl.start >= hmToMin('23:00')) cost += 5000;
                 return [cost, sl.absStart, sl.courtRank];
               }
-              if (rsize === 4) {
-                if (copa === 'PLATA') {
-                  cost += (sl.isMorning ? 0 : 300) + sl.start;
+
+              if (m.rondaSize === 4) {
+                if (m.copa === 'PLATA') {
+                  cost += (sl.isMorning ? 0 : 200) + Math.floor(sl.start / 3);
                 } else {
-                  cost += (sl.isMorning ? 400 : 0) + Math.abs(sl.start - hmToMin('19:30'));
+                  cost += (sl.isMorning ? 500 : 0) + Math.abs(sl.start - hmToMin('20:15'));
                 }
                 return [cost, sl.absStart, sl.courtRank];
               }
-              if (copa === 'ORO') {
-                if (sl.isMorning) cost += 600;
-                if (cid === 'suma11-fem' && dk === '2026-12-14') {
-                  cost += (sl.hm === '19:30' || sl.hm === '21:00') ? 0 : 120;
+
+              if (m.copa === 'ORO') {
+                if (sl.isMorning) cost += 450;
+                if (m.catId === 'suma11-fem' && m.rondaSize === 8) {
+                  cost += (sl.dayKey === '2026-12-18' && (sl.hm === '19:15' || sl.hm === '20:30')) ? 0 : 150;
                 }
-                if (cid === 'inic-masc' && hasPair(m, 'ojeda sayago')) {
-                  cost += dk === '2026-12-12' ? 0 : 50;
-                }
-                cost += sl.dayIdx * 120 + Math.floor(Math.abs(sl.start - hmToMin('19:30')) / 3);
+                cost += sl.dayIdx * 1200 + Math.floor(Math.abs(sl.start - hmToMin('19:15')) / 4);
               } else {
-                if (sl.isMorning) cost -= 150;
-                cost += sl.dayIdx * 90 + Math.floor((sl.start - hmToMin('09:00')) / 5);
+                if (sl.isMorning) cost -= 180;
+                const dayW = m.rondaSize === 32 ? 1500 : 1100;
+                cost += sl.dayIdx * dayW + Math.floor((sl.start - hmToMin('09:00')) / 5);
               }
               return [cost, sl.absStart, sl.courtRank];
             }
-
-            const depthCache = new Map();
-            function depth(m) {
-              if (depthCache.has(m.id)) return depthCache.get(m.id);
-              const d = m.deps.length ? 1 + Math.max(...m.deps.map(id => depth(matchById.get(id)))) : 0;
-              depthCache.set(m.id, d);
-              return d;
-            }
-
-            function isPinned(m) {
-              if (m.catId === 'suma6-masc' && m.copa === 'ORO' && m.rondaSize === 8) return true;
-              if (m.catId === 'suma11-fem' && m.rondaSize >= 8) return true;
-              if (m.catId === 'inic-fem' && m.copa === 'ORO' && m.rondaSize >= 8) return true;
-              if (m.rondaSize >= 8 && (
-                hasPair(m, 'lopez saad arias') || hasPair(m, 'coria luna') ||
-                hasPair(m, 'alcorta araujo') || hasPair(m, 'ojeda sayago')
-              )) return true;
-              if (!m.cerrada && m.rondaSize === 32) return true;
-              return false;
-            }
-
-            const pinnedIds = new Set();
-            function markPinnedWithDeps(m) {
-              if (pinnedIds.has(m.id)) return;
-              pinnedIds.add(m.id);
-              m.deps.forEach(d => markPinnedWithDeps(matchById.get(d)));
-            }
-            allMatches.forEach(m => { if (isPinned(m)) markPinnedWithDeps(m); });
-
-            const phaseOf = (m) => {
-              if (m.rondaSize === 2) return 4;
-              if (m.rondaSize === 4) return 3;
-              if (pinnedIds.has(m.id)) return 0;
-              return m.copa === 'ORO' ? 1 : 2;
-            };
 
             const cmpTuple = (a, b) => {
               for (let i = 0; i < a.length; i += 1) {
@@ -1779,16 +1745,29 @@
               return 0;
             };
 
-            const orderedMatches = allMatches.slice().sort((a, b) => cmpTuple(
-              [phaseOf(a), depth(a), isPinned(a) ? 0 : 1, a.copa === 'ORO' ? 0 : 1, -a.rondaSize, a.catId, a.num],
-              [phaseOf(b), depth(b), isPinned(b) ? 0 : 1, b.copa === 'ORO' ? 0 : 1, -b.rondaSize, b.catId, b.num]
-            ));
+            const priorityTuple = (m) => {
+              let phase;
+              if (m.rondaSize === 2) phase = 3;
+              else if (m.rondaSize === 4) phase = 2;
+              else phase = (m.catId === 'suma6-masc' && m.copa === 'ORO' && m.rondaSize === 8) ? 0 : 1;
+              return [
+                phase,
+                remDepth(m),
+                -heightToSemi(m),
+                m.dur === 60 ? 0 : 1,
+                m.copa === 'ORO' ? 0 : 1,
+                -m.rondaSize,
+                m.catId,
+                m.num
+              ];
+            };
 
-            orderedMatches.forEach(m => {
+            const ordered = pendientes.slice().sort((a, b) => cmpTuple(priorityTuple(a), priorityTuple(b)));
+            ordered.forEach(m => {
               let best = null;
               let bestScore = null;
               for (const sl of slots) {
-                if (!canUseSlot(m, sl)) continue;
+                if (!canUse(m, sl)) continue;
                 const sc = slotCost(m, sl);
                 if (!best || cmpTuple(sc, bestScore) < 0) {
                   best = sl;
@@ -1801,7 +1780,7 @@
               }
             });
 
-            // Auto-verificación en tiempo real (colisiones de cancha + descanso)
+            // Auto-verificación en tiempo real (0 choques de cancha y descanso >= 40 min)
             const byDayCourt = new Map();
             assigned.forEach((sl, mid) => {
               const k = `${sl.dayKey}|${sl.cancha}`;
@@ -1815,9 +1794,10 @@
                 if (arr[i].end > arr[i + 1].start) colisiones += 1;
               }
             });
+
             let violacionesDescanso = 0;
             let minDescansoMin = Infinity;
-            allMatches.forEach(m => {
+            pendientes.forEach(m => {
               const sl = assigned.get(m.id);
               if (!sl) return;
               m.deps.forEach(depId => {
@@ -1825,27 +1805,38 @@
                 if (!dsl) return;
                 const gap = sl.absStart - dsl.absEnd;
                 if (gap < minDescansoMin) minDescansoMin = gap;
-                if (gap < REST_MIN) violacionesDescanso += 1;
+                if (gap < 40) violacionesDescanso += 1;
               });
             });
 
             const porDia = SCHEDULE_DAYS.map(d => {
+              if (d.finalizadoDia) {
+                const partidosFin = finalizadosList.map(m => ({
+                  match: m,
+                  slot: { dayKey: d.key, dayCorto: d.corto, hm: 'Finalizado', finHm: '', cancha: null, finalizadoSlot: true }
+                }));
+                const oroCount = partidosFin.filter(x => x.match.copa === 'ORO').length;
+                return {
+                  ...d,
+                  capacidadTotal: partidosFin.length,
+                  usados: partidosFin.length,
+                  oroCount,
+                  plataCount: partidosFin.length - oroCount,
+                  partidos: partidosFin
+                };
+              }
               const daySlots = slots.filter(s => s.dayKey === d.key);
               const usedSlots = daySlots.filter(s => s.usedBy !== null);
               const partidosDia = usedSlots
                 .map(sl => ({ match: matchById.get(sl.usedBy), slot: sl }))
                 .sort((a, b) => (a.slot.start - b.slot.start) || (a.slot.cancha - b.slot.cancha));
               const oroCount = partidosDia.filter(x => x.match.copa === 'ORO').length;
-              const plataCount = partidosDia.length - oroCount;
-              const lateCount = usedSlots.filter(s => s.isLate).length;
               return {
                 ...d,
                 capacidadTotal: daySlots.length,
-                capacidadSinMadrugada: daySlots.filter(s => !s.isLate).length,
                 usados: partidosDia.length,
                 oroCount,
-                plataCount,
-                lateCount,
+                plataCount: partidosDia.length - oroCount,
                 partidos: partidosDia
               };
             });
@@ -1853,6 +1844,8 @@
             return {
               asignacionPorPartido: assigned,
               totalPartidos: allMatches.length,
+              finalizadosCount: finalizadosList.length,
+              pendientesCount: pendientes.length,
               programados: assigned.size,
               colisiones,
               violacionesDescanso,
@@ -1869,7 +1862,7 @@
           }
 
           // ---------------------------------------------------------------------
-          // RENDERIZADO DE CUADROS CON FECHA, HORA Y CANCHA EN CADA PARTIDO
+          // RENDERIZADO DE CUADROS CON FECHA, HORA, CANCHA Y RESULTADOS
           // ---------------------------------------------------------------------
           function slotSemillaHTML(seed, lista, esPlata, tablaRef, extraHTML = '', estadoSlot = '') {
             const badgeClass = esPlata ? 'seed-badge plata' : 'seed-badge';
@@ -1924,8 +1917,15 @@
               `;
             }
             let schedHTML = '';
-            if (schedSlot) {
-              const bClass = schedSlot.bloque === 1 ? 'bloque1' : 'bloque2';
+            if (resultado) {
+              schedHTML = `
+                <div class="match-schedule-bar">
+                  <span>🗓️ Disputado · Sáb 12/12</span>
+                  <span class="match-schedule-cancha" style="background:#166534">Finalizado</span>
+                </div>
+              `;
+            } else if (schedSlot) {
+              const bClass = schedSlot.dayKey === '2026-12-21' ? 'bloque1' : 'bloque2';
               schedHTML = `
                 <div class="match-schedule-bar ${bClass}">
                   <span>🗓️ ${esc(schedSlot.dayCorto)} · ${esc(schedSlot.hm)}–${esc(schedSlot.finHm)}</span>
@@ -2007,34 +2007,46 @@
             const qNorm = norm(schedFilter.query);
 
             const dayCardsHTML = `
-              <button type="button" class="sched-day-card ${schedFilter.dia === 'todos' ? 'active' : ''}" data-sched-dia="todos">
-                <span class="sched-day-kicker">Vista completa</span>
-                <span class="sched-day-title">Todos los días</span>
-                <span class="sched-day-meta">${crono.programados} partidos · 7 jornadas</span>
+              <button type="button" class="sched-day-card ${schedFilter.dia === 'pendientes' ? 'active' : ''}" data-sched-dia="pendientes">
+                <span class="sched-day-kicker">Finde 18–21 Dic</span>
+                <span class="sched-day-title">Pendientes (${crono.programados})</span>
+                <span class="sched-day-meta">Vie 18 a Lun 21 · 6 canchas</span>
               </button>
-              ${crono.porDia.map(d => `
-                <button type="button" class="sched-day-card ${d.suspendido ? 'suspendido' : ''} ${schedFilter.dia === d.key ? 'active' : ''}" data-sched-dia="${d.key}" ${d.suspendido ? 'disabled' : ''}>
-                  <span class="sched-day-kicker">${d.suspendido ? 'Lluvia · Suspendido' : `Bloque ${d.bloque}`}</span>
-                  <span class="sched-day-title">${esc(d.label)}</span>
-                  <span class="sched-day-meta">${d.suspendido ? '0 partidos' : `${d.usados} partidos (${d.oroCount} Oro · ${d.plataCount} Plata)`}</span>
-                </button>
-              `).join('')}
+              ${crono.porDia.map(d => {
+                const kicker = d.suspendido
+                  ? 'Lluvia · Suspendido'
+                  : (d.finalizadoDia ? 'Ya disputados' : (d.key === '2026-12-21' ? 'Jornada de Cierre' : 'Finde 18–21 Dic'));
+                const meta = d.suspendido
+                  ? '0 partidos'
+                  : `${d.usados} partidos (${d.oroCount} Oro · ${d.plataCount} Plata)`;
+                return `
+                  <button type="button" class="sched-day-card ${d.suspendido ? 'suspendido' : ''} ${schedFilter.dia === d.key ? 'active' : ''}" data-sched-dia="${d.key}" ${d.suspendido ? 'disabled' : ''}>
+                    <span class="sched-day-kicker">${kicker}</span>
+                    <span class="sched-day-title">${esc(d.label)}</span>
+                    <span class="sched-day-meta">${meta}</span>
+                  </button>
+                `;
+              }).join('')}
             `;
 
             const catOptions = [
               `<option value="todas"${schedFilter.cat === 'todas' ? ' selected' : ''}>Todas las categorías (10)</option>`,
-              ...CATEGORIAS_CUADROS.map(c => `<option value="${esc(c.id)}"${schedFilter.cat === c.id ? ' selected' : ''}>${esc(c.nombre)}${c.cerrada ? '' : ' (Bloque 2)'}</option>`)
+              ...CATEGORIAS_CUADROS.map(c => `<option value="${esc(c.id)}"${schedFilter.cat === c.id ? ' selected' : ''}>${esc(c.nombre)}</option>`)
             ].join('');
 
             let totalVisibles = 0;
-            const diasFiltrados = crono.porDia.filter(d => !d.suspendido && (schedFilter.dia === 'todos' || schedFilter.dia === d.key));
+            const diasFiltrados = crono.porDia.filter(d => {
+              if (d.suspendido) return false;
+              if (schedFilter.dia === 'pendientes') return !d.finalizadoDia;
+              return schedFilter.dia === d.key;
+            });
 
             const tablasHTML = diasFiltrados.map(d => {
               const items = d.partidos.filter(({ match, slot }) => {
                 if (schedFilter.cat !== 'todas' && match.catId !== schedFilter.cat) return false;
                 if (schedFilter.copa !== 'todas' && match.copa !== schedFilter.copa) return false;
                 if (qNorm) {
-                  const hay = norm(`${match.catNombre} ${match.copa} ${match.etiqueta} ${match.slot1Texto} ${match.slot2Texto} cancha ${slot.cancha} ${slot.hm}`);
+                  const hay = norm(`${match.catNombre} ${match.copa} ${match.etiqueta} ${match.slot1Texto} ${match.slot2Texto} ${slot.cancha ? `cancha ${slot.cancha}` : ''} ${slot.hm}`);
                   if (!hay.includes(qNorm)) return false;
                 }
                 return true;
@@ -2056,10 +2068,14 @@
                 const s2HTML = res
                   ? (res.winnerSlot === 2 ? `<strong>✅ ${esc(match.slot2Texto)}</strong>` : `<span style="opacity:.62">${esc(match.slot2Texto)}</span>`)
                   : esc(match.slot2Texto);
+                const horaTxt = slot.finalizadoSlot ? 'Sáb 12/12' : `${slot.hm}–${slot.finHm}`;
+                const canchaHTML = slot.finalizadoSlot
+                  ? '<span class="sched-cancha-badge" style="background:#ecfdf5;color:#166534">Finalizado</span>'
+                  : `<span class="sched-cancha-badge">Cancha ${slot.cancha} (${slot.dur}m)</span>`;
                 return `
                   <tr>
-                    <td class="sched-hora">${esc(slot.hm)}–${esc(slot.finHm)}</td>
-                    <td><span class="sched-cancha-badge">Cancha ${slot.cancha}</span></td>
+                    <td class="sched-hora">${esc(horaTxt)}</td>
+                    <td>${canchaHTML}</td>
                     <td class="sched-cat-cell">${esc(match.catNombre)}</td>
                     <td>${copaBadge}</td>
                     <td><strong>${esc(match.etiqueta)}</strong>${scorePill}</td>
@@ -2069,10 +2085,14 @@
                 `;
               }).join('');
 
+              const ocupTxt = d.finalizadoDia
+                ? `${d.usados} encuentros ya disputados`
+                : `${esc(d.nota)} · Ocupación: ${d.usados}/${d.capacidadTotal} slots`;
+
               return `
                 <div class="sched-day-heading">
                   <span>📅 ${esc(d.label)} — ${items.length} partido${items.length === 1 ? '' : 's'}</span>
-                  <small>${esc(d.nota)} · Ocupación total: ${d.usados}/${d.capacidadSinMadrugada} turnos (00:00 libre)</small>
+                  <small>${ocupTxt}</small>
                 </div>
                 <div class="sched-table-wrap">
                   <table class="sched-table">
@@ -2093,18 +2113,16 @@
               `;
             }).join('');
 
-            const minRestHours = (crono.minDescansoMin / 60).toFixed(1).replace('.', ',');
-
             return `
               <div class="rain-banner">
-                <strong>Reprogramación oficial post-lluvia:</strong> Viernes 11/12 <strong>SUSPENDIDO</strong> (0 partidos) · Sábado 12/12 bloqueado de 09:00 a 15:00 por secado de canchas (arranque estricto 15:00 hs) · <strong>Siesta protegida 13:30–16:30</strong> en jornadas completas (0 partidos) · <strong>Trasnoche 00:00–01:30</strong> libre de reserva.<br>
-                <strong>Bloque 1 (12–14 Dic):</strong> 7 categorías cerradas listas en Semifinales (Oro priorizado; Plata de Iniciadas Fem. diferida al 18–21 Dic) · <strong>Bloque 2 (18–21 Dic):</strong> 7ma Masc., 8va Fem. y 7ma Fem., <strong>todas las Semifinales el Domingo 20/12</strong> y <strong>todas las Finales el Lunes 21/12</strong>.
+                <strong>Reprogramación integral (Martes 15/12):</strong> Tras las suspensiones climáticas del Domingo 13/12 y Lunes 14/12 (0 partidos), se contabilizan <strong>${crono.finalizadosCount} partidos finalizados</strong> (Sábado 12/12) y se reprograman los <strong>${crono.pendientesCount} encuentros pendientes</strong> en 6 canchas del <strong>Viernes 18 al Lunes 21 de Diciembre</strong>.<br>
+                <strong>Turnos estándar:</strong> 75 min Mayores (Super Tie-Break en 3er set de rondas previas de Plata) y 60 min Iniciados/Iniciadas (Cancha 6) · <strong>Vie 18 (desde 18:00), Sáb 19 y Dom 20:</strong> completan los 186 partidos hasta Semifinales · <strong>Lunes 21 (18:00 a 23:00):</strong> dedicado <strong>100% exclusivo a las 20 Finales</strong> y premiación de cierre.
               </div>
 
               <div class="sched-stats-strip">
-                <span><strong>${crono.programados}/${crono.totalPartidos}</strong> partidos programados</span>
+                <span><strong>${crono.programados}/${crono.pendientesCount}</strong> pendientes programados (+ <strong>${crono.finalizadosCount}</strong> finalizados = <strong>${crono.totalPartidos}</strong>)</span>
                 <span>· <strong>${crono.colisiones}</strong> choques de cancha</span>
-                <span>· Descanso mínimo entre rondas: <strong>${minRestHours} hs netas</strong></span>
+                <span>· Descanso mínimo real entre rondas: <strong>${crono.minDescansoMin} min</strong> (mín. reglam. 40 min)</span>
                 <span>· Semilla determinista: <strong>#${SCHEDULE_SEED}</strong></span>
                 <span>· Mostrando: <strong>${totalVisibles}</strong> partido${totalVisibles === 1 ? '' : 's'}</span>
               </div>
@@ -2229,10 +2247,10 @@
 
             if (modo === 'cruces-hoy' || modo === 'tabla-hoy') {
               const otroModo = modo === 'cruces-hoy' ? 'cronograma' : 'cruces-hoy';
-              const otroTexto = modo === 'cruces-hoy' ? '📅 Ver Cronograma Completo →' : '⚡ Ver Cruces Proyectados HOY →';
+              const otroTexto = modo === 'cruces-hoy' ? '📅 Ver Cronograma 18–21 Dic →' : '⚡ Ver Cruces Proyectados HOY →';
               noticeEl.innerHTML = `
                 <div class="sim-warning">
-                  <span>⚠️ Reprogramación post-lluvia activa (Vie 11 suspendido): las 7 categorías cerradas juegan en el <strong>Bloque 1 (12–14 Dic)</strong> y el resto en el <strong>Bloque 2 (18–21 Dic)</strong>.</span>
+                  <span>⚠️ Reprogramación oficial 18–21 Dic activa (Dom 13 y Lun 14 suspendidos): <strong>23 partidos finalizados</strong> y <strong>206 pendientes</strong> en 6 canchas (Lunes 21 exclusivo Finales).</span>
                   <button type="button" class="sim-switch-inline" id="quickSwitchModo" data-target="${otroModo}">${otroTexto}</button>
                 </div>
               `;
@@ -2432,7 +2450,7 @@
                   <span class="hero-stat"><strong>${CATEGORIAS_CUADROS.length}</strong> categorías</span>
                   <span class="hero-stat"><strong>${totalZonas}</strong> zonas en juego</span>
                   <span class="hero-stat"><strong>${totalParejas}</strong> parejas computadas</span>
-                  <span class="hero-stat"><strong>12–14 y 18–21 Dic</strong> reprogramación post-lluvia</span>
+                  <span class="hero-stat"><strong>18–21 Dic</strong> definición oficial · Lun 21 Finales</span>
                 `;
               }
             } catch (err) {
