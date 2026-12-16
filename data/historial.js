@@ -32,7 +32,7 @@ window.HISTORIAL_FECHAS = [
   { id: 3, titulo: 'Fecha 3', subtitulo: '20, 21 y 23 de Noviembre 2026', disponible: true },
   { id: 4, titulo: 'Fecha 4', subtitulo: '27, 28 y 30 de Noviembre 2026', disponible: true },
   { id: 5, titulo: 'Fecha 5', subtitulo: '4 al 8 de Diciembre 2026 (Fecha doble)', disponible: true },
-  { id: 6, titulo: 'Playoffs', subtitulo: '12 al 21 de Diciembre 2026', disponible: true }
+  { id: 6, titulo: 'Playoffs', subtitulo: '12 y 18 al 21 de Diciembre 2026', disponible: true }
 ];
 
 window.HISTORIAL_PARTIDOS = [
@@ -17491,7 +17491,7 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Palavecino / Tula",
       "categoriaActual": "Suma 11 Femenina",
       "zonaActual": "Zona B",
-      "puntos": 40,
+      "puntos": 0,
       "sets": 0,
       "games": 0,
       "enTabla": true
@@ -17499,8 +17499,8 @@ window.HISTORIAL_PARTIDOS = [
     "setsMarcador": "2-0",
     "gamesMarcador": "12-0",
     "parciales": "6-0 / 6-0",
-    "etiqueta": "Cruce inter-zona",
-    "nota": "Cruce interzonal disputado entre Mussi / Suarez (Zona D) y Palavecino / Tula (Zona B).",
+    "etiqueta": "WO",
+    "nota": "Cruce interzonal: victoria por no presentación (W.O.): +300 pts (2-0, 12-0) para Mussi / Suarez y 0 pts para Palavecino / Tula.",
     "computado": true,
     "cronica": ""
   },
@@ -18102,7 +18102,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-001",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "6ta Masculina",
     "zonaJugada": "Copa de Oro · Octavos 6",
     "categoriasInvolucradas": [
@@ -18115,7 +18115,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 13,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Torrez / Nuri",
@@ -18124,7 +18125,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 0,
       "games": 10,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "13-10",
@@ -18137,7 +18139,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-002",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "6ta Masculina",
     "zonaJugada": "Copa de Oro · Octavos 2",
     "categoriasInvolucradas": [
@@ -18150,7 +18152,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 15,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Neder / Gassman",
@@ -18159,7 +18162,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 1,
       "games": 9,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "15-9",
@@ -18172,7 +18176,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-003",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "6ta Masculina",
     "zonaJugada": "Copa de Oro · Octavos 5",
     "categoriasInvolucradas": [
@@ -18185,7 +18189,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 16,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Torrez / Villalba",
@@ -18194,7 +18199,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 1,
       "games": 10,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "16-10",
@@ -18207,7 +18213,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-004",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "6ta Masculina",
     "zonaJugada": "Copa de Oro · Octavos 4",
     "categoriasInvolucradas": [
@@ -18220,7 +18226,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 16,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Ramirez / Mancuello",
@@ -18229,7 +18236,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 1,
       "games": 13,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "16-13",
@@ -18242,7 +18250,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-005",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "6ta Masculina",
     "zonaJugada": "Copa de Oro · Octavos 3",
     "categoriasInvolucradas": [
@@ -18255,7 +18263,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica (WO)"
     },
     "perdedor": {
       "nombre": "Gonzales / Orona",
@@ -18264,7 +18273,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 0,
       "games": 0,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "W.O."
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-0",
@@ -18277,7 +18287,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-006",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "6ta Masculina",
     "zonaJugada": "Copa de Oro · Octavos 7",
     "categoriasInvolucradas": [
@@ -18290,7 +18300,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 16,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Corvalan / Diaz",
@@ -18299,7 +18310,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 1,
       "games": 13,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "16-13",
@@ -18312,7 +18324,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-007",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "6ta Masculina",
     "zonaJugada": "Copa de Oro · Octavos 8",
     "categoriasInvolucradas": [
@@ -18325,7 +18337,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Ledesma / Ledesma",
@@ -18334,7 +18347,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 1,
       "games": 14,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "12-14",
@@ -18347,7 +18361,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-008",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "5ta Masculina",
     "zonaJugada": "Copa de Oro · Octavos 2",
     "categoriasInvolucradas": [
@@ -18360,7 +18374,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 16,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Gassman / Arce",
@@ -18369,7 +18384,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 1,
       "games": 11,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "16-11",
@@ -18382,7 +18398,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-009",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "5ta Masculina",
     "zonaJugada": "Copa de Oro · Octavos 6",
     "categoriasInvolucradas": [
@@ -18395,7 +18411,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 19,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Greco / Scaglione",
@@ -18404,7 +18421,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 1,
       "games": 16,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "19-16",
@@ -18417,7 +18435,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-010",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "5ta Masculina",
     "zonaJugada": "Copa de Oro · Octavos 7",
     "categoriasInvolucradas": [
@@ -18430,7 +18448,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica (WO)"
     },
     "perdedor": {
       "nombre": "Bravo / Zambolin",
@@ -18439,7 +18458,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 0,
       "games": 0,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "W.O."
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-0",
@@ -18452,7 +18472,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-011",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "5ta Masculina",
     "zonaJugada": "Copa de Oro · Octavos 4",
     "categoriasInvolucradas": [
@@ -18465,7 +18485,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 13,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Beltran / Auat",
@@ -18474,7 +18495,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 1,
       "games": 15,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "13-15",
@@ -18487,7 +18509,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-012",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "5ta Masculina",
     "zonaJugada": "Copa de Oro · Octavos 8",
     "categoriasInvolucradas": [
@@ -18500,7 +18522,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Campos / Ruiz",
@@ -18509,7 +18532,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 0,
       "games": 7,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-7",
@@ -18522,7 +18546,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-013",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "5ta Masculina",
     "zonaJugada": "Copa de Oro · Octavos 3",
     "categoriasInvolucradas": [
@@ -18535,7 +18559,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica (WO)"
     },
     "perdedor": {
       "nombre": "Milet / Garnica",
@@ -18544,7 +18569,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 0,
       "games": 0,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "W.O."
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-0",
@@ -18557,7 +18583,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-014",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "8va Masculina",
     "zonaJugada": "Copa de Oro · Octavos 8",
     "categoriasInvolucradas": [
@@ -18570,7 +18596,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 16,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Cisneros / Robledo",
@@ -18579,7 +18606,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 1,
       "games": 15,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "16-15",
@@ -18592,7 +18620,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-015",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "8va Masculina",
     "zonaJugada": "Copa de Oro · Octavos 7",
     "categoriasInvolucradas": [
@@ -18605,7 +18633,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Arias / Rojas",
@@ -18614,7 +18643,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 0,
       "games": 6,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-6",
@@ -18627,7 +18657,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-016",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "8va Masculina",
     "zonaJugada": "Copa de Oro · Octavos 5",
     "categoriasInvolucradas": [
@@ -18640,7 +18670,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 13,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Escalada / Robles",
@@ -18649,7 +18680,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 0,
       "games": 7,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "13-7",
@@ -18662,7 +18694,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-017",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "8va Masculina",
     "zonaJugada": "Copa de Oro · Octavos 6",
     "categoriasInvolucradas": [
@@ -18675,7 +18707,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Galvan / Terrera",
@@ -18684,7 +18717,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 0,
       "games": 2,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-2",
@@ -18697,7 +18731,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-018",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "8va Masculina",
     "zonaJugada": "Copa de Oro · Octavos 2",
     "categoriasInvolucradas": [
@@ -18710,7 +18744,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 16,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Pont / Orrego",
@@ -18719,7 +18754,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 1,
       "games": 14,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "16-14",
@@ -18732,7 +18768,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-019",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "Iniciados Masculino",
     "zonaJugada": "Copa de Oro · Cuartos 2",
     "categoriasInvolucradas": [
@@ -18745,7 +18781,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 13,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Lescano / Galvan",
@@ -18754,7 +18791,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 1,
       "games": 7,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-1",
     "gamesMarcador": "13-7",
@@ -18767,7 +18805,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-020",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "Iniciadas Femenino",
     "zonaJugada": "Copa de Oro · Octavos 4",
     "categoriasInvolucradas": [
@@ -18780,7 +18818,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Nazar / Paz",
@@ -18789,7 +18828,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 0,
       "games": 3,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-3",
@@ -18802,7 +18842,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-021",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "Iniciadas Femenino",
     "zonaJugada": "Copa de Oro · Octavos 7",
     "categoriasInvolucradas": [
@@ -18815,7 +18855,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Ganem / Moreno",
@@ -18824,7 +18865,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 0,
       "games": 5,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-5",
@@ -18837,7 +18879,7 @@ window.HISTORIAL_PARTIDOS = [
   {
     "id": "PO-022",
     "fecha": 6,
-    "fechaLabel": "Playoffs (12 al 21 de Diciembre)",
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
     "categoriaJugada": "Suma 11 Femenina",
     "zonaJugada": "Copa de Oro · Cuartos 4",
     "categoriasInvolucradas": [
@@ -18850,7 +18892,8 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 2,
       "games": 12,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
     },
     "perdedor": {
       "nombre": "Roldan / Gonzales",
@@ -18859,13 +18902,51 @@ window.HISTORIAL_PARTIDOS = [
       "puntos": 0,
       "sets": 0,
       "games": 1,
-      "enTabla": true
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-1",
     "parciales": "6-0 / 6-1",
     "etiqueta": "Playoffs",
     "nota": "Copa de Oro · Cuartos 4.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-023",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (12 y 18 al 21 de Diciembre)",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 1",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Barrio / Ojeda",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 2,
+      "games": 17,
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
+    },
+    "perdedor": {
+      "nombre": "Acosta / Farias",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 0,
+      "sets": 1,
+      "games": 15,
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "17-15",
+    "parciales": "6-4 / 4-6 / 7-5",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 1.",
     "computado": true,
     "cronica": ""
   }
