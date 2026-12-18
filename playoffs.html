@@ -1034,7 +1034,7 @@
               oroCupo: 16,
               plataCupo: 6,
               cerrada: true,
-              estadoTexto: 'Cerrada · Octavos 5 Jue 17 (19:30 C6) · 14 pendientes',
+              estadoTexto: 'Cerrada · 6 Octavos Oro jugados · 14 pendientes (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 3, mejoresPos: 4, mejoresCant: 1 }
             },
             {
@@ -1055,12 +1055,12 @@
               nombre: 'Suma 11 Femenina',
               catCronograma: 'Suma 11 Femenina',
               zonas: '4 zonas (A a D) · 17 parejas',
-              reglaOro: 'Clasifican las 2 primeras de cada zona (8 parejas) a Cuartos de Oro (1 finalizado · Cuartos 1 Jue 17 22:00 C6 · 2 el Sáb 19 Dic).',
+              reglaOro: 'Clasifican las 2 primeras de cada zona (8 parejas) a Cuartos de Oro (1 finalizado · 3 pendientes el Sáb 19 Dic).',
               reglaPlata: 'Las 9 parejas restantes (3°, 4° y 5°). Ronda previa 8° vs. 9° y Cuartos entre Sáb 19 y Dom 20 Dic; las 7 mejores pasan directo a Cuartos (BYE).',
               oroCupo: 8,
               plataCupo: 9,
               cerrada: true,
-              estadoTexto: 'Cerrada · Cuartos 1 Jue 17 (22:00 C6) · 14 pendientes',
+              estadoTexto: 'Cerrada (W.O. F5-158 corregido) · 14 pendientes (19–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 0, mejoresCant: 0 }
             },
             {
@@ -1072,8 +1072,8 @@
               reglaPlata: 'Las 4 cuartas restantes + las 3 quintas (7 parejas) a Cuartos de Plata. La 1° de la Tabla Plata pasa directo a Semifinales (BYE).',
               oroCupo: 16,
               plataCupo: 7,
-              cerrada: true,
-              estadoTexto: 'Cerrada (23/23 con 4 PJ) · 21 partidos (18–21 Dic)',
+              cerrada: false,
+              estadoTexto: 'F5-169 pend. Zona C (solo afecta semilla Plata) · 21 partidos (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 3, mejoresPos: 4, mejoresCant: 1 }
             },
             {
@@ -1099,7 +1099,7 @@
               oroCupo: 16,
               plataCupo: 10,
               cerrada: false,
-              estadoTexto: 'Cierre Zona C Jue 17 (23:00 C3) · 24 partidos (19–21 Dic)',
+              estadoTexto: 'F5-170 pend. Zona C · 24 partidos (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 3, mejoresCant: 4 }
             },
             {
@@ -1107,12 +1107,12 @@
               nombre: 'Suma 6 / Suma 7 Masc.',
               catCronograma: 'Suma 6 Masculina',
               zonas: '3 zonas (A a C) · 12 parejas',
-              reglaOro: 'Clasifican los 2 primeros de cada zona (6) + 2 mejores terceros (2) = 8 parejas a Cuartos de Oro (1 el Jue 17 23:00 C6 y 3 el Vie 18: 19:15 y 21:45).',
+              reglaOro: 'Clasifican los 2 primeros de cada zona (6) + 2 mejores terceros (2) = 8 parejas a Cuartos de Oro (Vie 18 Dic: 2 a las 19:15 y 2 a las 21:45).',
               reglaPlata: 'El 3° restante + los 4° de cada zona (4 parejas) disputan Semifinales (Dom 20 Dic) y Final (Lun 21 Dic) de Copa de Plata.',
               oroCupo: 8,
               plataCupo: 4,
               cerrada: true,
-              estadoTexto: 'Cerrada · Cuartos Oro Jue 17 y Vie 18 · 10 partidos',
+              estadoTexto: 'Cerrada · Oro Vie 18 (19:15 y 21:45) · 10 partidos (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 3, mejoresCant: 2 }
             }
           ];
@@ -1514,7 +1514,7 @@
           }
 
           // =====================================================================
-          // MOTOR DETERMINISTA 18 AL 21 DE DICIEMBRE + 4 ADELANTOS JUEVES 17/12
+          // MOTOR DETERMINISTA 18 AL 21 DE DICIEMBRE (6 CANCHAS · 206 PENDIENTES)
           // - Turnos estándar: 75 min Mayores / 60 min Iniciados e Iniciadas (Cancha 6)
           // - Descanso mínimo >= 60 min (observado 75 min >= 40 min reglamentarios)
           // - Lunes 21 desde 18:00 hs dedicado 100% EXCLUSIVO a las 20 Finales
@@ -1523,11 +1523,10 @@
           const REST_MIN = 60;
 
           const SCHEDULE_DAYS = [
-            { dayIdx: -3, key: '2026-12-12', label: 'Sábado 12/12',    corto: 'Sáb 12/12', bloque: 1, suspendido: false, finalizadoDia: true,  nota: 'Jornada disputada · 23 partidos finalizados' },
-            { dayIdx: -2, key: '2026-12-13', label: 'Dom 13 y Lun 14', corto: '13–14/12',  bloque: 1, suspendido: true,  finalizadoDia: false, nota: 'SUSPENDIDO por lluvia · 0 partidos' },
-            { dayIdx: -1, key: '2026-12-17', label: 'Jueves 17/12',    corto: 'Jue 17/12', bloque: 2, suspendido: false, finalizadoDia: false, nota: 'Adelantos puntuales Cancha 6 (19:30, 22:00 y 23:00) + Cierre Zona C 8va Fem en Cancha 3 (23:00)' },
-            { dayIdx: 0,  key: '2026-12-18', label: 'Viernes 18/12',   corto: 'Vie 18/12', bloque: 2, suspendido: false, finalizadoDia: false, nota: '18:00 a 01:30 hs (09–18 bloqueado) · 16avos Plata, Octavos Oro, Suma 6 e Iniciados/as' },
-            { dayIdx: 1,  key: '2026-12-19', label: 'Sábado 19/12',    corto: 'Sáb 19/12', bloque: 2, suspendido: false, finalizadoDia: false, nota: '09:00 a 01:15 hs · Plata mañana / Oro tarde y prime' },
+            { dayIdx: -2, key: '2026-12-12', label: 'Sábado 12/12',    corto: 'Sáb 12/12', bloque: 1, suspendido: false, finalizadoDia: true,  nota: 'Jornada disputada · 23 partidos finalizados' },
+            { dayIdx: -1, key: '2026-12-13', label: 'Dom 13 y Lun 14', corto: '13–14/12',  bloque: 1, suspendido: true,  finalizadoDia: false, nota: 'SUSPENDIDO por lluvia · 0 partidos' },
+            { dayIdx: 0,  key: '2026-12-18', label: 'Viernes 18/12',   corto: 'Vie 18/12', bloque: 2, suspendido: false, finalizadoDia: false, nota: '18:00 a 01:30 hs (09–18 bloqueado) · 16avos Plata, Octavos Oro y Suma 6' },
+            { dayIdx: 1,  key: '2026-12-19', label: 'Sábado 19/12',    corto: 'Sáb 19/12', bloque: 2, suspendido: false, finalizadoDia: false, nota: '09:00 a 01:15 hs · Plata mañana / Oro tarde y prime (incl. Suma 11)' },
             { dayIdx: 2,  key: '2026-12-20', label: 'Domingo 20/12',   corto: 'Dom 20/12', bloque: 2, suspendido: false, finalizadoDia: false, nota: '09:00 a 01:15 hs · Últimos Cuartos + LAS 40 SEMIFINALES (20 Oro + 20 Plata)' },
             { dayIdx: 3,  key: '2026-12-21', label: 'Lunes 21/12',     corto: 'Lun 21/12', bloque: 2, suspendido: false, finalizadoDia: false, nota: '18:00 a 23:00 hs · EXCLUSIVO 20 FINALES (10 Plata + 10 Oro) y Premiación' }
           ];
@@ -1577,15 +1576,13 @@
 
             const rng = mulberry32(SCHEDULE_SEED);
             const slots = [];
-            const addTurn = (dayKey, dayIdx, hm, dur, courts, special = false) => {
+            const addTurn = (dayKey, dayIdx, hm, dur, courts) => {
               const dayInfo = SCHEDULE_DAYS.find(d => d.key === dayKey);
               const s = hmToMin(hm);
               const e = s + dur;
-              const ranked = special
-                ? courts.slice()
-                : courts.map(c => ({ c, r: rng() }))
-                    .sort((a, b) => (a.r - b.r) || (a.c - b.c))
-                    .map(x => x.c);
+              const ranked = courts.map(c => ({ c, r: rng() }))
+                .sort((a, b) => (a.r - b.r) || (a.c - b.c))
+                .map(x => x.c);
               courts.forEach(c => {
                 slots.push({
                   slotId: `${dayKey}_${hm}_C${c}`,
@@ -1610,12 +1607,6 @@
               });
             };
 
-            // Jueves 17/12 (únicamente los 3 adelantos puntuales de Playoffs en Cancha 6;
-            // el 4° encuentro del jueves es el cierre de Zona C de 8va Fem en Cancha 3 a las 23:00 hs)
-            addTurn('2026-12-17', -1, '19:30', 90, [6], true);
-            addTurn('2026-12-17', -1, '22:00', 60, [6], true);
-            addTurn('2026-12-17', -1, '23:00', 90, [6], true);
-
             // Viernes 18/12 (18:00 a 01:30 · 09:00–18:00 bloqueado) -> 37 slots
             ['18:00', '19:15', '20:30', '21:45', '23:00', '00:15'].forEach(hm => addTurn('2026-12-18', 0, hm, 75, [1, 2, 3, 4, 5]));
             ['18:00', '19:00', '20:00', '21:00', '22:00', '23:00'].forEach(hm => addTurn('2026-12-18', 0, hm, 60, [6]));
@@ -1639,26 +1630,6 @@
             ['18:00', '19:15', '20:30', '21:45', '23:00', '00:15'].forEach(hm => addTurn('2026-12-21', 3, hm, 75, [1, 2, 3, 4, 5]));
             ['18:00', '19:00', '20:00', '21:00'].forEach(hm => addTurn('2026-12-21', 3, hm, 60, [6]));
             ['22:00', '23:15'].forEach(hm => addTurn('2026-12-21', 3, hm, 75, [6]));
-
-            const PINNED_EXACT = {
-              '5ta-masc_ORO_16_5':  '2026-12-17|19:30|6',
-              'suma11-fem_ORO_8_1': '2026-12-17|22:00|6',
-              'suma6-masc_ORO_8_2': '2026-12-17|23:00|6',
-              'suma6-masc_ORO_8_1': '2026-12-18|19:15|2',
-              'suma6-masc_ORO_8_3': '2026-12-18|21:45|2',
-              'suma6-masc_ORO_8_4': '2026-12-18|21:45|1',
-              '7ma-fem_ORO_16_2':   '2026-12-18|23:00|4'
-            };
-            const pinnedTargetSet = new Set(Object.values(PINNED_EXACT));
-
-            const RESTRICTED_IDS = new Set([
-              '7ma-masc_ORO_16_6',
-              '6ta-masc_PLATA_16_2',
-              '7ma-masc_ORO_16_5',
-              '8va-masc_PLATA_16_1',
-              'inic-fem_ORO_16_3',
-              'inic-masc_ORO_8_1'
-            ]);
 
             const assigned = new Map();
 
@@ -1693,13 +1664,11 @@
               return h;
             }
 
+            const isSuma6Slot = (sl) =>
+              sl.dayKey === '2026-12-18' && (sl.cancha === 1 || sl.cancha === 2) && (sl.hm === '19:15' || sl.hm === '21:45');
+
             function canUse(m, sl) {
               if (sl.usedBy !== null) return false;
-              const tup = `${sl.dayKey}|${sl.hm}|${sl.cancha}`;
-              const pin = PINNED_EXACT[m.id];
-              if (pin) return tup === pin;
-              if (pinnedTargetSet.has(tup) || sl.dayKey === '2026-12-17') return false;
-
               if (m.dur > sl.dur) return false;
               if (m.rondaSize === 2) {
                 if (sl.dayKey !== '2026-12-21') return false;
@@ -1720,42 +1689,18 @@
                 }
               }
 
+              if (m.catId === 'suma6-masc' && m.copa === 'ORO' && m.rondaSize === 8) {
+                if (sl.dayKey !== '2026-12-18') return false;
+                if (m.num === 1 || m.num === 2) return sl.hm === '19:15' && (sl.cancha === 1 || sl.cancha === 2);
+                return sl.hm === '21:45' && (sl.cancha === 1 || sl.cancha === 2);
+              }
+              if (isSuma6Slot(sl)) return false;
+
               if (m.rondaSize === 4 && sl.dayKey !== '2026-12-20') return false;
-              if (m.catId === '8va-fem' && sl.dayKey === '2026-12-18') return false;
-
-              if (m.id === '7ma-masc_ORO_16_6') {
-                return sl.dayKey === '2026-12-19' && sl.start >= hmToMin('00:00');
-              }
-              if (m.id === '6ta-masc_PLATA_16_2') {
-                return sl.dayKey === '2026-12-18' && sl.start >= hmToMin('22:15');
-              }
-              if (m.id === '7ma-masc_ORO_16_5') {
-                return sl.dayKey === '2026-12-18' && sl.start >= hmToMin('23:00');
-              }
-              if (m.id === '8va-masc_PLATA_16_1') {
-                return tup === '2026-12-19|10:15|4';
-              }
-              if (tup === '2026-12-19|10:15|4') return false;
-
-              if (m.id === 'inic-fem_ORO_16_3') {
-                return sl.dayKey === '2026-12-18' && sl.cancha === 6 && sl.start >= hmToMin('22:00');
-              }
-              if (m.id === 'inic-masc_ORO_8_1') {
-                return sl.dayKey === '2026-12-18' && sl.cancha === 6 && sl.start >= hmToMin('18:00');
-              }
-
               return true;
             }
 
             function slotCost(m, sl) {
-              if (PINNED_EXACT[m.id]) return [0, sl.absStart, sl.courtRank];
-              if (m.id === '7ma-masc_ORO_16_6' || m.id === '7ma-masc_ORO_16_5' || m.id === 'inic-fem_ORO_16_3' || m.id === '6ta-masc_PLATA_16_2') {
-                return [-sl.start, sl.courtRank, 0];
-              }
-              if (m.id === 'inic-masc_ORO_8_1') {
-                return [Math.abs(sl.start - hmToMin('21:00')), sl.courtRank, 0];
-              }
-
               let cost = 0;
               if (m.dur === 60 && sl.dur === 60) cost -= 400;
               else if (m.dur === 60 && sl.dur === 75) cost += 400;
@@ -1802,15 +1747,12 @@
 
             const priorityTuple = (m) => {
               let phase;
-              if (PINNED_EXACT[m.id]) phase = 0;
-              else if (m.rondaSize === 2) phase = 3;
+              if (m.rondaSize === 2) phase = 3;
               else if (m.rondaSize === 4) phase = 2;
-              else phase = 1;
-              const isRest = RESTRICTED_IDS.has(m.id) ? 0 : 1;
+              else phase = (m.catId === 'suma6-masc' && m.copa === 'ORO' && m.rondaSize === 8) ? 0 : 1;
               return [
-                remDepth(m),
                 phase,
-                isRest,
+                remDepth(m),
                 -heightToSemi(m),
                 m.dur === 60 ? 0 : 1,
                 m.copa === 'ORO' ? 0 : 1,
@@ -1838,33 +1780,6 @@
               }
             });
 
-            // 4° partido del Jueves 17/12: Cierre Zona C de 8va Femenina (F5-170) en Cancha 3 a las 23:00 hs (90 min)
-            const extraJuevesZonaC = {
-              match: {
-                id: '8va-fem_ZONA_C_F5-170',
-                catId: '8va-fem',
-                catNombre: '8va Femenina',
-                catCrono: '8va Femenina',
-                copa: 'ZONA',
-                etiqueta: 'Cierre Zona C',
-                slot1Texto: 'Muño / Olivares (Z.C)',
-                slot2Texto: 'Abate / Trejo (Z.C)',
-                resultado: null,
-                finalizado: false
-              },
-              slot: {
-                dayKey: '2026-12-17',
-                dayCorto: 'Jue 17/12',
-                hm: '23:00',
-                finHm: '00:30',
-                start: hmToMin('23:00'),
-                end: hmToMin('23:00') + 90,
-                dur: 90,
-                cancha: 3,
-                finalizadoSlot: false
-              }
-            };
-
             // Auto-verificación en tiempo real (0 choques de cancha y descanso >= 40 min)
             const byDayCourt = new Map();
             assigned.forEach((sl, mid) => {
@@ -1872,8 +1787,6 @@
               if (!byDayCourt.has(k)) byDayCourt.set(k, []);
               byDayCourt.get(k).push({ start: sl.start, end: sl.end, mid });
             });
-            byDayCourt.set('2026-12-17|3', [{ start: extraJuevesZonaC.slot.start, end: extraJuevesZonaC.slot.end, mid: extraJuevesZonaC.match.id }]);
-
             let colisiones = 0;
             byDayCourt.forEach(arr => {
               arr.sort((a, b) => a.start - b.start);
@@ -1909,28 +1822,21 @@
                   usados: partidosFin.length,
                   oroCount,
                   plataCount: partidosFin.length - oroCount,
-                  zonaCount: 0,
                   partidos: partidosFin
                 };
               }
               const daySlots = slots.filter(s => s.dayKey === d.key);
               const usedSlots = daySlots.filter(s => s.usedBy !== null);
               const partidosDia = usedSlots
-                .map(sl => ({ match: matchById.get(sl.usedBy), slot: sl }));
-              if (d.key === '2026-12-17') {
-                partidosDia.push(extraJuevesZonaC);
-              }
-              partidosDia.sort((a, b) => (a.slot.start - b.slot.start) || (a.slot.cancha - b.slot.cancha));
+                .map(sl => ({ match: matchById.get(sl.usedBy), slot: sl }))
+                .sort((a, b) => (a.slot.start - b.slot.start) || (a.slot.cancha - b.slot.cancha));
               const oroCount = partidosDia.filter(x => x.match.copa === 'ORO').length;
-              const zonaCount = partidosDia.filter(x => x.match.copa === 'ZONA').length;
-              const capTot = d.key === '2026-12-17' ? daySlots.length + 1 : daySlots.length;
               return {
                 ...d,
-                capacidadTotal: capTot,
+                capacidadTotal: daySlots.length,
                 usados: partidosDia.length,
                 oroCount,
-                plataCount: partidosDia.length - oroCount - zonaCount,
-                zonaCount,
+                plataCount: partidosDia.length - oroCount,
                 partidos: partidosDia
               };
             });
@@ -2102,19 +2008,17 @@
 
             const dayCardsHTML = `
               <button type="button" class="sched-day-card ${schedFilter.dia === 'pendientes' ? 'active' : ''}" data-sched-dia="pendientes">
-                <span class="sched-day-kicker">Jue 17 + Finde 18–21 Dic</span>
-                <span class="sched-day-title">Pendientes (${crono.programados + 1})</span>
-                <span class="sched-day-meta">206 Playoffs + 1 Cierre Zona C</span>
+                <span class="sched-day-kicker">Finde 18–21 Dic</span>
+                <span class="sched-day-title">Pendientes (${crono.programados})</span>
+                <span class="sched-day-meta">Vie 18 a Lun 21 · 6 canchas</span>
               </button>
               ${crono.porDia.map(d => {
                 const kicker = d.suspendido
                   ? 'Lluvia · Suspendido'
-                  : (d.finalizadoDia ? 'Ya disputados' : (d.key === '2026-12-21' ? 'Jornada de Cierre' : (d.key === '2026-12-17' ? 'Adelantos Confirmados' : 'Finde 18–21 Dic')));
+                  : (d.finalizadoDia ? 'Ya disputados' : (d.key === '2026-12-21' ? 'Jornada de Cierre' : 'Finde 18–21 Dic'));
                 const meta = d.suspendido
                   ? '0 partidos'
-                  : (d.zonaCount
-                      ? `${d.usados} partidos (${d.oroCount} Oro · ${d.zonaCount} Zona C)`
-                      : `${d.usados} partidos (${d.oroCount} Oro · ${d.plataCount} Plata)`);
+                  : `${d.usados} partidos (${d.oroCount} Oro · ${d.plataCount} Plata)`;
                 return `
                   <button type="button" class="sched-day-card ${d.suspendido ? 'suspendido' : ''} ${schedFilter.dia === d.key ? 'active' : ''}" data-sched-dia="${d.key}" ${d.suspendido ? 'disabled' : ''}>
                     <span class="sched-day-kicker">${kicker}</span>
@@ -2153,9 +2057,7 @@
               const rows = items.map(({ match, slot }) => {
                 const copaBadge = match.copa === 'ORO'
                   ? '<span class="status-badge oro">🏆 ORO</span>'
-                  : (match.copa === 'ZONA'
-                      ? '<span class="status-badge" style="background:#e0f2fe;color:#0369a1;border:1px solid #bae6fd">📋 ZONA C</span>'
-                      : '<span class="status-badge plata">🥈 PLATA</span>');
+                  : '<span class="status-badge plata">🥈 PLATA</span>';
                 const res = match.resultado;
                 const scorePill = res
                   ? `<span class="sched-score-pill">${esc(res.wo ? `W.O. · ${res.marcador}` : res.marcador)}</span>`
@@ -2213,8 +2115,8 @@
 
             return `
               <div class="rain-banner">
-                <strong>Reprogramación oficial actualizada (Jueves 17/12):</strong> Se incorporan los <strong>4 encuentros fijados para el Jueves 17/12</strong> (3 adelantos de Playoffs en Cancha 6 + cierre de Zona C de 8va Fem. en Cancha 3), el cierre de Zona C de 7ma Fem. (Mié 16/12) y la reacomodación de restricciones horarias reportadas, completando los <strong>${crono.pendientesCount} partidos pendientes de Playoffs</strong> del <strong>Viernes 18 al Lunes 21 de Diciembre</strong> en 6 canchas.<br>
-                <strong>Turnos estándar:</strong> 75 min Mayores y 60 min Iniciados/Iniciadas (Cancha 6) · <strong>Vie 18 (desde 18:00), Sáb 19 y Dom 20:</strong> completan todas las rondas hasta Semifinales · <strong>Lunes 21 (18:00 a 23:00):</strong> dedicado <strong>100% exclusivo a las 20 Finales</strong> y premiación de cierre.
+                <strong>Reprogramación integral (Martes 15/12):</strong> Tras las suspensiones climáticas del Domingo 13/12 y Lunes 14/12 (0 partidos), se contabilizan <strong>${crono.finalizadosCount} partidos finalizados</strong> (Sábado 12/12) y se reprograman los <strong>${crono.pendientesCount} encuentros pendientes</strong> en 6 canchas del <strong>Viernes 18 al Lunes 21 de Diciembre</strong>.<br>
+                <strong>Turnos estándar:</strong> 75 min Mayores (Super Tie-Break en 3er set de rondas previas de Plata) y 60 min Iniciados/Iniciadas (Cancha 6) · <strong>Vie 18 (desde 18:00), Sáb 19 y Dom 20:</strong> completan los 186 partidos hasta Semifinales · <strong>Lunes 21 (18:00 a 23:00):</strong> dedicado <strong>100% exclusivo a las 20 Finales</strong> y premiación de cierre.
               </div>
 
               <div class="sched-stats-strip">
