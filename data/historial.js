@@ -32,7 +32,7 @@ window.HISTORIAL_FECHAS = [
   { id: 3, titulo: 'Fecha 3', subtitulo: '20, 21 y 23 de Noviembre 2026', disponible: true },
   { id: 4, titulo: 'Fecha 4', subtitulo: '27, 28 y 30 de Noviembre 2026', disponible: true },
   { id: 5, titulo: 'Fecha 5', subtitulo: '4 al 8 de Diciembre 2026 (Fecha doble)', disponible: true },
-  { id: 6, titulo: 'Playoffs', subtitulo: '12 y 18 al 21 de Diciembre 2026', disponible: true }
+  { id: 6, titulo: 'Playoffs', subtitulo: '12, 17 y 18 al 21 de Diciembre 2026', disponible: true }
 ];
 
 window.HISTORIAL_PARTIDOS = [
@@ -17867,26 +17867,26 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Abalos / Demarchi",
       "categoriaActual": "7ma Femenina",
       "zonaActual": "Zona C",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
       "enTabla": true
     },
     "perdedor": {
       "nombre": "Pugliese / Gutierrez",
       "categoriaActual": "7ma Femenina",
       "zonaActual": "Zona C",
-      "puntos": 0,
+      "puntos": 40,
       "sets": 0,
-      "games": 0,
+      "games": 8,
       "enTabla": true
     },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "6-3 (suspendido)",
-    "etiqueta": "Suspendido",
-    "nota": "Suspendido tras el primer set (6-3); pendiente de finalizar. No computado en tabla.",
-    "computado": false,
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-8",
+    "parciales": "6-4 / 6-4",
+    "etiqueta": null,
+    "nota": "Completado el miércoles 16/12: Abalos / Demarchi 6-4, 6-4 (+300 pts; Pugliese / Gutierrez +40 pts). Cierre de Zona C.",
+    "computado": true,
     "cronica": ""
   },
   {
@@ -17899,29 +17899,29 @@ window.HISTORIAL_PARTIDOS = [
       "8va Femenina"
     ],
     "ganador": {
-      "nombre": "Abate / Trejo",
-      "categoriaActual": "8va Femenina",
-      "zonaActual": "Zona C",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
-      "enTabla": true
-    },
-    "perdedor": {
       "nombre": "Muño / Olivares",
       "categoriaActual": "8va Femenina",
       "zonaActual": "Zona C",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 200,
+      "sets": 2,
+      "games": 15,
       "enTabla": true
     },
-    "setsMarcador": "vs.",
-    "gamesMarcador": "Sin games",
-    "parciales": "Suspendido sin marcador",
-    "etiqueta": "Suspendido",
-    "nota": "Partido suspendido sin marcador; pendiente de reprogramación. No computado en tabla.",
-    "computado": false,
+    "perdedor": {
+      "nombre": "Abate / Trejo",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 100,
+      "sets": 1,
+      "games": 10,
+      "enTabla": true
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "15-10",
+    "parciales": "3-6 / 6-1 / 6-3",
+    "etiqueta": null,
+    "nota": "Completado el jueves 17/12: Muño / Olivares 3-6, 6-1, 6-3 (+200 pts; Abate / Trejo +100 pts). Cierre oficial de 8va Femenina.",
+    "computado": true,
     "cronica": ""
   },
   {
@@ -18947,6 +18947,154 @@ window.HISTORIAL_PARTIDOS = [
     "parciales": "6-4 / 4-6 / 7-5",
     "etiqueta": "Playoffs",
     "nota": "Copa de Oro · Octavos 1.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-024",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (Jueves 17 de Diciembre)",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 5",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Lopez Saad / Arias",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
+    },
+    "perdedor": {
+      "nombre": "Garcia / Montero",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 1,
+      "games": 16,
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-16",
+    "parciales": "3-6 / 7-6 / 6-4",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 5 (Jue 17/12) — Clasifica a Cuartos de Final.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-025",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (Jueves 17 de Diciembre)",
+    "categoriaJugada": "Suma 11 Femenina",
+    "zonaJugada": "Copa de Oro · Cuartos 1",
+    "categoriasInvolucradas": [
+      "Suma 11 Femenina"
+    ],
+    "ganador": {
+      "nombre": "Palavecino / Tula",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
+    },
+    "perdedor": {
+      "nombre": "Mussi / Suarez",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 0,
+      "games": 9,
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-9",
+    "parciales": "7-5 / 6-4",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Cuartos 1 (Jue 17/12) — Clasifica a Semifinales.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-026",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (Jueves 17 de Diciembre)",
+    "categoriaJugada": "Suma 6 Masculina",
+    "zonaJugada": "Copa de Oro · Cuartos 2",
+    "categoriasInvolucradas": [
+      "Suma 6 Masculina"
+    ],
+    "ganador": {
+      "nombre": "Bolomo / Bolomo",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
+    },
+    "perdedor": {
+      "nombre": "Sayago / Castillo",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 0,
+      "games": 7,
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-7",
+    "parciales": "6-4 / 6-3",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Cuartos 2 (Jue 17/12) — Clasifica a Semifinales.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-027",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (Jueves 17 de Diciembre)",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Copa de Plata · 16avos 4",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Campos / Lescano",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
+    },
+    "perdedor": {
+      "nombre": "Bravo / Cejas",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 6,
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-6",
+    "parciales": "6-3 / 6-3",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Plata · 16avos 4 (Jue 17/12) — Clasifica a Octavos de Plata.",
     "computado": true,
     "cronica": ""
   }
