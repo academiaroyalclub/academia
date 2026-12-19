@@ -995,7 +995,7 @@
               oroCupo: 16,
               plataCupo: 21,
               cerrada: true,
-              estadoTexto: 'Cerrada · 6 partidos jugados · 29 pendientes (18–21 Dic)',
+              estadoTexto: 'Cerrada · 8 partidos jugados · 27 pendientes (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 0, mejoresCant: 0 }
             },
             {
@@ -1003,12 +1003,12 @@
               nombre: '7ma Masculina',
               catCronograma: '7ma Masculina',
               zonas: '8 zonas (A a H) · 43 parejas',
-              reglaOro: 'Clasifican los 2 primeros de cada zona (16 parejas) a Octavos de Final de Oro.',
+              reglaOro: 'Clasifican los 2 primeros de cada zona (16 parejas) a Octavos de Final de Oro (1 finalizado · 7 pendientes).',
               reglaPlata: 'Las 27 parejas restantes (del 3° en adelante de cada zona). Cuadro de 32: los 5 mejores pasan directo a Octavos (BYE) y del 6° al 27° juegan 16avos.',
               oroCupo: 16,
               plataCupo: 27,
               cerrada: true,
-              estadoTexto: 'Cerrada (43/43 con 4 PJ) · 41 partidos (18–21 Dic)',
+              estadoTexto: 'Cerrada · 1 Octavos Oro jugado · 40 pendientes (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 0, mejoresCant: 0 }
             },
             {
@@ -1029,12 +1029,12 @@
               nombre: '5ta Masculina',
               catCronograma: '5ta Masculina',
               zonas: '5 zonas (A a E) · 22 parejas',
-              reglaOro: 'Clasifican los 3 primeros de cada zona (15) + mejor cuarto (1) = 16 parejas a Octavos de Oro (7 finalizados · 1 pendiente).',
+              reglaOro: 'Clasifican los 3 primeros de cada zona (15) + mejor cuarto (1) = 16 parejas. Octavos 100% finalizados (8/8); los 4 Cuartos listos para jugar.',
               reglaPlata: 'Los 4 cuartos restantes + los 2 quintos (6 parejas) a Cuartos de Plata. Los 2 mejores pasan directo a Semifinales (BYE).',
               oroCupo: 16,
               plataCupo: 6,
               cerrada: true,
-              estadoTexto: 'Cerrada · 7 Octavos Oro jugados · 13 pendientes (18–21 Dic)',
+              estadoTexto: 'Octavos Oro completos (8/8) · 12 pendientes (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 3, mejoresPos: 4, mejoresCant: 1 }
             },
             {
@@ -1094,12 +1094,12 @@
               nombre: '8va Femenina',
               catCronograma: '8va Femenina',
               zonas: '6 zonas (A a F) · 26 parejas',
-              reglaOro: 'Clasifican las 2 primeras de cada zona (12) + 4 mejores terceras (4) = 16 parejas a Octavos de Oro.',
+              reglaOro: 'Clasifican las 2 primeras de cada zona (12) + 4 mejores terceras (4) = 16 parejas a Octavos de Oro (1 finalizado · 7 pendientes).',
               reglaPlata: 'Las 2 terceras restantes + todas las 4° y 5° (10 parejas). Las 6 mejores pasan directo a Cuartos (BYE); 7° vs. 10° y 8° vs. 9° juegan Octavos.',
               oroCupo: 16,
               plataCupo: 10,
               cerrada: true,
-              estadoTexto: 'Cerrada (26/26 con 4 PJ) · 24 partidos (18–21 Dic)',
+              estadoTexto: 'Cerrada · 1 Octavos Oro jugado · 23 pendientes (18–21 Dic)',
               reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 3, mejoresCant: 4 }
             },
             {
@@ -1165,7 +1165,14 @@
             // Resultados Jueves 17/12 (5ta Masc., Suma 6 Masc. y 8va Masc. Plata)
             '5ta-masc_ORO_16_5':   { ganador: 'Lopez Saad / Arias',     marcador: '3-6, 7-6, 6-4',      wo: false, dia: 'Jue 17/12', jueves17: true },
             'suma6-masc_ORO_8_2':  { ganador: 'Bolomo / Bolomo',        marcador: '6-4, 6-3',           wo: false, dia: 'Jue 17/12', jueves17: true },
-            '8va-masc_PLATA_32_4': { ganador: 'Campos / Lescano',       marcador: '6-3, 6-3',           wo: false, dia: 'Jue 17/12', jueves17: true }
+            '8va-masc_PLATA_32_4': { ganador: 'Campos / Lescano',       marcador: '6-3, 6-3',           wo: false, dia: 'Jue 17/12', jueves17: true },
+
+            // Lote complementario confirmado (7ma Masc., 8va Fem., 5ta Masc. y 8va Masc. Plata)
+            '7ma-masc_ORO_16_4':   { ganador: 'Omill / Cisneros',       marcador: '6-4, 4-6, 6-4',      wo: false, dia: 'Vie 18/Sáb 19', jueves17: true },
+            '8va-fem_ORO_16_2':    { ganador: 'Toloza / Miranda',       marcador: '6-2, 4-6, 6-4',      wo: false, dia: 'Vie 18/Sáb 19', jueves17: true },
+            '5ta-masc_ORO_16_1':   { ganador: 'Ledesma / Delgado',      marcador: '4-6, 6-1, 6-1',      wo: false, dia: 'Vie 18/12',     jueves17: true },
+            '8va-masc_PLATA_32_3': { ganador: 'Navarro / Infante',      marcador: 'Clasificado',        wo: false, dia: 'Vie 18/12',     jueves17: true },
+            '8va-masc_PLATA_16_4': { ganador: 'Navarro / Infante',      marcador: '6-4, 6-4',           wo: false, dia: 'Vie 18/Sáb 19', jueves17: true }
           };
 
           const norm = (str) => String(str || '')
@@ -1538,7 +1545,7 @@
           const REST_MIN = 60;
 
           const SCHEDULE_DAYS = [
-            { dayIdx: -2, key: '2026-12-12', label: 'Finalizados (Sáb 12 y Jue 17)', corto: 'Finalizados', bloque: 1, suspendido: false, finalizadoDia: true,  nota: 'Encuentros ya disputados · 27 partidos finalizados (23 Sáb 12/12 + 4 Jue 17/12)' },
+            { dayIdx: -2, key: '2026-12-12', label: 'Finalizados (32)', corto: 'Finalizados', bloque: 1, suspendido: false, finalizadoDia: true,  nota: 'Encuentros ya disputados · 32 partidos finalizados' },
             { dayIdx: -1, key: '2026-12-13', label: 'Dom 13 y Lun 14', corto: '13–14/12',  bloque: 1, suspendido: true,  finalizadoDia: false, nota: 'SUSPENDIDO por lluvia · 0 partidos' },
             { dayIdx: 0,  key: '2026-12-18', label: 'Viernes 18/12',   corto: 'Vie 18/12', bloque: 2, suspendido: false, finalizadoDia: false, nota: '18:00 a 01:30 hs (09–18 bloqueado) · 16avos Plata, Octavos Oro y Suma 6' },
             { dayIdx: 1,  key: '2026-12-19', label: 'Sábado 19/12',    corto: 'Sáb 19/12', bloque: 2, suspendido: false, finalizadoDia: false, nota: '09:00 a 01:15 hs · Plata mañana / Oro tarde y prime (incl. Suma 11)' },
@@ -2418,7 +2425,7 @@
 
           async function cargarDatosCronograma() {
             try {
-              const resp = await fetch('cronograma.html?v=20261218a', { cache: 'no-store' });
+              const resp = await fetch('cronograma.html?v=20261219a', { cache: 'no-store' });
               if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
               const htmlText = await resp.text();
               const doc = new DOMParser().parseFromString(htmlText, 'text/html');
