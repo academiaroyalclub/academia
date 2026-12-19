@@ -19097,5 +19097,153 @@ window.HISTORIAL_PARTIDOS = [
     "nota": "Copa de Plata · 16avos 4 (Jue 17/12) — Clasifica a Octavos de Plata.",
     "computado": true,
     "cronica": ""
+  },
+  {
+    "id": "PO-028",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (18 y 19 de Diciembre)",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 4",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Omill / Cisneros",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
+    },
+    "perdedor": {
+      "nombre": "Diaz / Veliz",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 1,
+      "games": 14,
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-14",
+    "parciales": "6-4 / 4-6 / 6-4",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 4 — Clasifica a Cuartos de Final.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-029",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (18 y 19 de Diciembre)",
+    "categoriaJugada": "8va Femenina",
+    "zonaJugada": "Copa de Oro · Octavos 2",
+    "categoriasInvolucradas": [
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Toloza / Miranda",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
+    },
+    "perdedor": {
+      "nombre": "Quevedo / Otrera",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 0,
+      "sets": 1,
+      "games": 12,
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-12",
+    "parciales": "6-2 / 4-6 / 6-4",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 2 — Clasifica a Cuartos de Final.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-030",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (18 de Diciembre)",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Copa de Oro · Octavos 1",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ledesma / Delgado",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 0,
+      "sets": 2,
+      "games": 16,
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
+    },
+    "perdedor": {
+      "nombre": "Alcorta / Araujo",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 1,
+      "games": 8,
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
+    },
+    "setsMarcador": "2-1",
+    "gamesMarcador": "16-8",
+    "parciales": "4-6 / 6-1 / 6-1",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Oro · Octavos 1 — Clasifica a Cuartos de Final (Octavos completos 8/8).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "PO-031",
+    "fecha": 6,
+    "fechaLabel": "Playoffs (18 y 19 de Diciembre)",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Copa de Plata · Octavos 4",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Navarro / Infante",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true,
+      "puntosLabel": "Clasifica"
+    },
+    "perdedor": {
+      "nombre": "Barraza / Barraza",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 0,
+      "sets": 0,
+      "games": 8,
+      "enTabla": true,
+      "puntosLabel": "Playoffs"
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-8",
+    "parciales": "6-4 / 6-4",
+    "etiqueta": "Playoffs",
+    "nota": "Copa de Plata · Octavos 4 — Clasifica a Cuartos de Plata.",
+    "computado": true,
+    "cronica": ""
   }
 ];
